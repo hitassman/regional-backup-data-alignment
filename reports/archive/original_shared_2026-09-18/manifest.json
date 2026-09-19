@@ -1,0 +1,25 @@
+{
+  "scope": "Original shared data, no energy overlay, no new optimization",
+  "last_feasible": 888,
+  "first_failure": 889,
+  "integer_upper": 888,
+  "exact_upper_recomputed_and_matches_archive": true,
+  "decimal_replay_rerun": true,
+  "baseline_archival_all_work": 515,
+  "source_schedule_sha256": "8a95be047291cd36c8c8e58d99e69c4605631e43d0877c3fab5732f3303f1499",
+  "presentation_source_sha256": "b8738c3702a513fcc26e1067d022a19d6349320cdc4266452a28aff5645e576b",
+  "files": {
+    "evaluation.json": "7638343aa6d5128975cfa2d67abbfa58babdc0244437cf99a05888f989031c52",
+    "schedule.csv": "8a95be047291cd36c8c8e58d99e69c4605631e43d0877c3fab5732f3303f1499",
+    "timeline.csv": "4fa991ebfe4bac992fb5ce777b8fc31c38ac91d58a97322d9699d7d457007c87",
+    "validation.json": "4d7ac0c611cd32cb4adec65b5772b0840e04a1a1e098a125b29a8880fbf6fe69",
+    "讲解稿.md": "6a23a194349c7221aa3238a96e7493ec0d50f9fc7bb4ff9929792c8b3631a119",
+    "证据\\888分钟最优性证明.md": "48f76c06006028d5f5e7192e91f26c308aa7a0b3cd2e4bbfb192662f05da4f01",
+    "证据\\constructor_0.log": "77740455339f8715e860a734f0d25b4750fb433873c518aaeb173375b3b540cd",
+    "证据\\decimal_replay_audit.json": "842b5655636e09797c0d49911007a909d32eb6954fba6d185445a2b07ec5cabe",
+    "证据\\exact_upper_bound.json": "ce2ce24a0e3dca7ecb04d46e53df13c9389cacaac1106be30fc9859f9f448494",
+    "证据\\search_audit.json": "d87bcfbd0c28ccae227685c47d75929d63b909ce5fb670bdb667cedbd2c0065b",
+    "证据\\summary.json": "53223bc663072004bb42e365efdad30e9021f7b8850494e11ba6ef9b373ed817",
+    "评估器.html": "80e5a3e61cf86473724cd0fb6dd4fa274c0949fecddf1f9a345be164a8bc79e6"
+  }
+}
