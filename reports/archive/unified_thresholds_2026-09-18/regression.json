@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "cases": [
+    "proportional frozen weights",
+    "inclusive threshold equality",
+    "weak holdings released",
+    "all-zero equal split",
+    "no receiver pool retained in both engines",
+    "old original schedule stays 888/889"
+  ],
+  "original_replay_agreement": {
+    "identical_discrete_trajectory": true,
+    "max_traffic_difference": 1.7053025658242404e-13,
+    "max_min_energy_difference": 6.938893903907228e-18,
+    "max_depletion_minute_difference": 1.1368683772161603e-13
+  }
+}

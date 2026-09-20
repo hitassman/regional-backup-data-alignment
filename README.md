@@ -66,3 +66,10 @@ regional-backup-data-alignment/
 3. 数据变更应在 commit message 中注明修改表、字段、原因和依据。
 4. 对齐结果必须注明所使用的数据版本和规则口径；基础数据或口径变化后，应重新生成相关对齐结果。
 5. 历史求解结果不因当前数据更新而覆盖或删除，应在 `reports/archive/` 中保留其数据版本与规则说明。
+
+## 2026-09-18 CSV回放与PRB工具（快照归档）
+
+- [工具README及CSV格式](tools/replay_evaluator_2026-09-18/README.md)：上传日程、四档门槛、PRB统计与CSV导出。
+- [四组实验与离线回放](reports/archive/unified_thresholds_2026-09-18/README.md)：888/888/888/883分钟，−95组未证明最优。
+
+该工具使用自带的9月18日数据与规则快照，**不是当前data/current口径的评估器**。此PR不修改当前数据和规则；快照成绩不能替代当前版本重算。

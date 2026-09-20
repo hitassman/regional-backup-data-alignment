@@ -1,0 +1,26 @@
+{
+  "threshold_dBm": -95,
+  "rule_version": "meeting-2026-09-18-nonbase-unified-rsrp-v1",
+  "total_demand_GB": 430.3171413144279,
+  "restored_nonbase_GB": 77.50085357666016,
+  "pre_schedule_suspended_GB": 0.0,
+  "old_schedule_last_feasible_minute": 454,
+  "best_last_feasible_minute": 883,
+  "first_failure_minute": 884,
+  "valid_integer_upper_bound": 888,
+  "gap_minutes": 5,
+  "integer_optimality_proved": false,
+  "coverage_necessary_bound": null,
+  "independent_replay": {
+    "identical_discrete_trajectory": true,
+    "max_traffic_difference": 2.2737367544323206e-13,
+    "max_min_energy_difference": 2.0816681711721685e-17,
+    "max_depletion_minute_difference": 5.684341886080802e-14
+  },
+  "total_seconds": 85.86873350001406,
+  "search_budget_seconds": 60.0,
+  "constructor_budget_each_seconds": 20.0,
+  "max_trials": 180,
+  "limitations": "If bounds differ this is a verified feasible result, not a proof of optimality. Cold-start search uses auxiliary constructions and finite-budget local search.",
+  "decimal_replay_passed": true
+}

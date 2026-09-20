@@ -1,0 +1,41 @@
+{
+  "cold_start_from_current_data": true,
+  "archived_schedule_used": false,
+  "full_model_has_shared_switch": false,
+  "full_model_has_fixed_equipment_set": false,
+  "best_last_feasible_minute": 888,
+  "first_failure_minute": 889,
+  "original_model_upper_bound": 888,
+  "numerical_bounds_closed": true,
+  "independent_replay": {
+    "identical_discrete_trajectory": true,
+    "max_traffic_difference": 1.7053025658242404e-13,
+    "max_min_energy_difference": 1.3877787807814457e-17,
+    "max_depletion_minute_difference": 5.684341886080801e-13
+  },
+  "seconds_after_data_loaded_including_independent_replay": 79.90787140000612,
+  "action_minutes_in_output": [
+    0,
+    1,
+    20,
+    162,
+    345,
+    346,
+    560,
+    611,
+    634,
+    646,
+    713,
+    733,
+    746,
+    750,
+    790,
+    792,
+    797,
+    819,
+    838,
+    852,
+    891
+  ],
+  "limitations": "Structured constructions generate candidates only. They do not restrict the full model. Matching bounds on one instance do not guarantee the same outcome or runtime on other inputs."
+}
