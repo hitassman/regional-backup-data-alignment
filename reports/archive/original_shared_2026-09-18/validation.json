@@ -112,11 +112,31 @@
       "BM9_1"
     ],
     "relay_events": [
-      {"minute": 666, "power": "AD", "hardware": "AD6_1"},
-      {"minute": 713, "power": "AR", "hardware": "AR3_1"},
-      {"minute": 751, "power": "BC", "hardware": "BC2_1"},
-      {"minute": 794, "power": "BE", "hardware": "BE3_1"},
-      {"minute": 845, "power": "BM", "hardware": "BM9_1"}
+      {
+        "minute": 666,
+        "power": "AD",
+        "hardware": "AD6_1"
+      },
+      {
+        "minute": 713,
+        "power": "AR",
+        "hardware": "AR3_1"
+      },
+      {
+        "minute": 751,
+        "power": "BC",
+        "hardware": "BC2_1"
+      },
+      {
+        "minute": 794,
+        "power": "BE",
+        "hardware": "BE3_1"
+      },
+      {
+        "minute": 845,
+        "power": "BM",
+        "hardware": "BM9_1"
+      }
     ],
     "scope": "Original shared data only; integer one-minute rules; independent exact energy upper bound",
     "evidence": [
