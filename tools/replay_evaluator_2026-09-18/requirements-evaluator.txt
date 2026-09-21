@@ -1,0 +1,2 @@
+# Portable evaluator verified with Python 3.12; optimization solvers not required.
+numpy==2.3.5

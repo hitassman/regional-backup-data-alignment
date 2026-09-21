@@ -1,0 +1,4169 @@
+{
+  "method": "Exact rational necessary energy conditions from raw decimal CSV inputs",
+  "integer_checkpoint_upper_bound": 888,
+  "impossible_checkpoint": 889,
+  "forced_work_start_checkpoint": 849,
+  "potential_survivors_at_849": [
+    "AE",
+    "AF",
+    "AM",
+    "AO",
+    "AQ",
+    "BM"
+  ],
+  "excluded_powers_at_849": [
+    "AA",
+    "AC",
+    "AD",
+    "AJ",
+    "AK",
+    "AP",
+    "AR",
+    "AS",
+    "AU",
+    "AW",
+    "AY",
+    "AZ",
+    "BA",
+    "BC",
+    "BE",
+    "BF",
+    "BI",
+    "BK",
+    "BL"
+  ],
+  "excluded_minimum_energy_deficit_kwh": {
+    "fraction": "612783/40000000",
+    "decimal": "0.015319575"
+  },
+  "BM_forced_work_intervals": 40,
+  "BM_required_energy_by_889_kwh": {
+    "fraction": "2110678973959081086973/146484375000000000000",
+    "decimal": "14.4089017955606602204023466666666666666666667"
+  },
+  "BM_energy_deficit_by_889_kwh": {
+    "fraction": "1303973959081086973/146484375000000000000",
+    "decimal": "0.00890179556066022040234666666666666666666666667"
+  },
+  "powers": {
+    "AA": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "391429197/250000000",
+        "decimal": "1.565716788"
+      },
+      "minimum_working_kw": {
+        "fraction": "51161479473544597388349/31250000000000000000000",
+        "decimal": "1.637167343153427116427168"
+      },
+      "cheapest_work_hardware": "AA2_1",
+      "unconditional_last_possible_checkpoint": 551,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "110774462751/5000000000",
+        "decimal": "22.1548925502"
+      }
+    },
+    "AC": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "1560878597/1000000000",
+        "decimal": "1.560878597"
+      },
+      "minimum_working_kw": {
+        "fraction": "63900272230400914134167/40000000000000000000000",
+        "decimal": "1.597506805760022853354175"
+      },
+      "cheapest_work_hardware": "AC8_1",
+      "unconditional_last_possible_checkpoint": 553,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "441728642951/20000000000",
+        "decimal": "22.08643214755"
+      }
+    },
+    "AD": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "1208201321/1000000000",
+        "decimal": "1.208201321"
+      },
+      "minimum_working_kw": {
+        "fraction": "78573589757854585387829/62500000000000000000000",
+        "decimal": "1.257177436125673366205264"
+      },
+      "cheapest_work_hardware": "AD6_1",
+      "unconditional_last_possible_checkpoint": 715,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "341920973843/20000000000",
+        "decimal": "17.09604869215"
+      }
+    },
+    "AE": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "459774291/1000000000",
+        "decimal": "0.459774291"
+      },
+      "minimum_working_kw": {
+        "fraction": "28711636267472749648477/50000000000000000000000",
+        "decimal": "0.57423272534945499296954"
+      },
+      "cheapest_work_hardware": "AE5_1",
+      "unconditional_last_possible_checkpoint": 1879,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "130116124353/20000000000",
+        "decimal": "6.50580621765"
+      }
+    },
+    "AF": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "12345630469428089733373/20000000000000000000000",
+        "decimal": "0.61728152347140448666865"
+      },
+      "minimum_working_kw": {
+        "fraction": "12345630469428089733373/20000000000000000000000",
+        "decimal": "0.61728152347140448666865"
+      },
+      "cheapest_work_hardware": "AF3_1",
+      "unconditional_last_possible_checkpoint": 1399,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "3493813422848149394544559/400000000000000000000000",
+        "decimal": "8.7345335571203734863613975"
+      }
+    },
+    "AJ": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "744918090116853367567963/500000000000000000000000",
+        "decimal": "1.489836180233706735135926"
+      },
+      "minimum_working_kw": {
+        "fraction": "744918090116853367567963/500000000000000000000000",
+        "decimal": "1.489836180233706735135926"
+      },
+      "cheapest_work_hardware": "AJ2_1",
+      "unconditional_last_possible_checkpoint": 579,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "210811819503069503021733529/10000000000000000000000000",
+        "decimal": "21.0811819503069503021733529"
+      }
+    },
+    "AK": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "43504637398099880676423/20000000000000000000000",
+        "decimal": "2.17523186990499403382115"
+      },
+      "minimum_working_kw": {
+        "fraction": "43504637398099880676423/20000000000000000000000",
+        "decimal": "2.17523186990499403382115"
+      },
+      "cheapest_work_hardware": "AK3_1",
+      "unconditional_last_possible_checkpoint": 397,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "12311812383662266231427709/400000000000000000000000",
+        "decimal": "30.7795309591556655785692725"
+      }
+    },
+    "AM": {
+      "initial_kwh": {
+        "fraction": "144/5",
+        "decimal": "28.8"
+      },
+      "minimum_alive_kw": {
+        "fraction": "31995136742730966918649/20000000000000000000000",
+        "decimal": "1.59975683713654834593245"
+      },
+      "minimum_working_kw": {
+        "fraction": "31995136742730966918649/20000000000000000000000",
+        "decimal": "1.59975683713654834593245"
+      },
+      "cheapest_work_hardware": "AM1_1",
+      "unconditional_last_possible_checkpoint": 1080,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "9054623698192863637977667/400000000000000000000000",
+        "decimal": "22.6365592454821590949441675"
+      }
+    },
+    "AO": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "338861857/500000000",
+        "decimal": "0.677723714"
+      },
+      "minimum_working_kw": {
+        "fraction": "8820499584903392302801/12500000000000000000000",
+        "decimal": "0.70563996679227138422408"
+      },
+      "cheapest_work_hardware": "AO3_1",
+      "unconditional_last_possible_checkpoint": 1274,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "95897905531/10000000000",
+        "decimal": "9.5897905531"
+      }
+    },
+    "AP": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "4416037/2000000",
+        "decimal": "2.2080185"
+      },
+      "minimum_working_kw": {
+        "fraction": "11092858274507160835431/5000000000000000000000",
+        "decimal": "2.2185716549014321670862"
+      },
+      "cheapest_work_hardware": "AP9_1",
+      "unconditional_last_possible_checkpoint": 391,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "1249738471/40000000",
+        "decimal": "31.243461775"
+      }
+    },
+    "AQ": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "563203172477343769475283/1000000000000000000000000",
+        "decimal": "0.563203172477343769475283"
+      },
+      "minimum_working_kw": {
+        "fraction": "563203172477343769475283/1000000000000000000000000",
+        "decimal": "0.563203172477343769475283"
+      },
+      "cheapest_work_hardware": "AQ1_1",
+      "unconditional_last_possible_checkpoint": 1534,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "159386497811088286761505089/20000000000000000000000000",
+        "decimal": "7.96932489055441433807525445"
+      }
+    },
+    "AR": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "229772843/200000000",
+        "decimal": "1.148864215"
+      },
+      "minimum_working_kw": {
+        "fraction": "24216323377223457056903/20000000000000000000000",
+        "decimal": "1.21081616886117285284515"
+      },
+      "cheapest_work_hardware": "AR3_1",
+      "unconditional_last_possible_checkpoint": 752,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "65025714569/4000000000",
+        "decimal": "16.25642864225"
+      }
+    },
+    "AS": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "261045195043968718300759/200000000000000000000000",
+        "decimal": "1.305225975219843591503795"
+      },
+      "minimum_working_kw": {
+        "fraction": "261045195043968718300759/200000000000000000000000",
+        "decimal": "1.305225975219843591503795"
+      },
+      "cheapest_work_hardware": "AS1_1",
+      "unconditional_last_possible_checkpoint": 661,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "73875790197443147279114797/4000000000000000000000000",
+        "decimal": "18.46894754936078681977869925"
+      }
+    },
+    "AU": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "66755515272454072025161/50000000000000000000000",
+        "decimal": "1.33511030544908144050322"
+      },
+      "minimum_working_kw": {
+        "fraction": "66755515272454072025161/50000000000000000000000",
+        "decimal": "1.33511030544908144050322"
+      },
+      "cheapest_work_hardware": "AU2_1",
+      "unconditional_last_possible_checkpoint": 647,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "18891810822104502383120563/1000000000000000000000000",
+        "decimal": "18.891810822104502383120563"
+      }
+    },
+    "AW": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "18491014213938912428533/12500000000000000000000",
+        "decimal": "1.47928113711511299428264"
+      },
+      "minimum_working_kw": {
+        "fraction": "18491014213938912428533/12500000000000000000000",
+        "decimal": "1.47928113711511299428264"
+      },
+      "cheapest_work_hardware": "AW1_1",
+      "unconditional_last_possible_checkpoint": 584,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "5232957022544712217274839/250000000000000000000000",
+        "decimal": "20.931828090178848869099356"
+      }
+    },
+    "AY": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "139508105638824975707451/100000000000000000000000",
+        "decimal": "1.39508105638824975707451"
+      },
+      "minimum_working_kw": {
+        "fraction": "139508105638824975707451/100000000000000000000000",
+        "decimal": "1.39508105638824975707451"
+      },
+      "cheapest_work_hardware": "AY2_1",
+      "unconditional_last_possible_checkpoint": 619,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "39480793895787468125208633/2000000000000000000000000",
+        "decimal": "19.7403969478937340626043165"
+      }
+    },
+    "AZ": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "24685738102924439880633/12500000000000000000000",
+        "decimal": "1.97485904823395519045064"
+      },
+      "minimum_working_kw": {
+        "fraction": "24685738102924439880633/12500000000000000000000",
+        "decimal": "1.97485904823395519045064"
+      },
+      "cheapest_work_hardware": "AZ7_1",
+      "unconditional_last_possible_checkpoint": 437,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "6986063883127616486219139/250000000000000000000000",
+        "decimal": "27.944255532510465944876556"
+      }
+    },
+    "BA": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "5909510925366379502907/3125000000000000000000",
+        "decimal": "1.89104349611724144093024"
+      },
+      "minimum_working_kw": {
+        "fraction": "5909510925366379502907/3125000000000000000000",
+        "decimal": "1.89104349611724144093024"
+      },
+      "cheapest_work_hardware": "BA12_1",
+      "unconditional_last_possible_checkpoint": 456,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "1672391591878685399322681/62500000000000000000000",
+        "decimal": "26.758265470058966389162896"
+      }
+    },
+    "BC": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "1078173901/1000000000",
+        "decimal": "1.078173901"
+      },
+      "minimum_working_kw": {
+        "fraction": "7461281983613913872579/6250000000000000000000",
+        "decimal": "1.19380511737822621961264"
+      },
+      "cheapest_work_hardware": "BC2_1",
+      "unconditional_last_possible_checkpoint": 801,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "305123213983/20000000000",
+        "decimal": "15.25616069915"
+      }
+    },
+    "BE": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "2037501/2000000",
+        "decimal": "1.0187505"
+      },
+      "minimum_working_kw": {
+        "fraction": "13550265956953856735267/12500000000000000000000",
+        "decimal": "1.08402127655630853882136"
+      },
+      "cheapest_work_hardware": "BE3_1",
+      "unconditional_last_possible_checkpoint": 848,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "576612783/40000000",
+        "decimal": "14.415319575"
+      }
+    },
+    "BF": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "444331779461670510924579/250000000000000000000000",
+        "decimal": "1.777327117846682043698316"
+      },
+      "minimum_working_kw": {
+        "fraction": "444331779461670510924579/250000000000000000000000",
+        "decimal": "1.777327117846682043698316"
+      },
+      "cheapest_work_hardware": "BF10_1",
+      "unconditional_last_possible_checkpoint": 486,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "125745893587652754591655857/5000000000000000000000000",
+        "decimal": "25.1491787175305509183311714"
+      }
+    },
+    "BI": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "1112477858152709608099951/1000000000000000000000000",
+        "decimal": "1.112477858152709608099951"
+      },
+      "minimum_working_kw": {
+        "fraction": "1112477858152709608099951/1000000000000000000000000",
+        "decimal": "1.112477858152709608099951"
+      },
+      "cheapest_work_hardware": "BI3_1",
+      "unconditional_last_possible_checkpoint": 776,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "314831233857216819092286133/20000000000000000000000000",
+        "decimal": "15.74156169286084095461430665"
+      }
+    },
+    "BK": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "126793662197822982946399/50000000000000000000000",
+        "decimal": "2.53587324395645965892798"
+      },
+      "minimum_working_kw": {
+        "fraction": "126793662197822982946399/50000000000000000000000",
+        "decimal": "2.53587324395645965892798"
+      },
+      "cheapest_work_hardware": "BK10_1",
+      "unconditional_last_possible_checkpoint": 340,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "35882606401983904173830917/1000000000000000000000000",
+        "decimal": "35.882606401983904173830917"
+      }
+    },
+    "BL": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "2712502859198237185094689/1000000000000000000000000",
+        "decimal": "2.712502859198237185094689"
+      },
+      "minimum_working_kw": {
+        "fraction": "2712502859198237185094689/1000000000000000000000000",
+        "decimal": "2.712502859198237185094689"
+      },
+      "cheapest_work_hardware": "BL10_1",
+      "unconditional_last_possible_checkpoint": 318,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "767638309153101123381796987/20000000000000000000000000",
+        "decimal": "38.38191545765505616908984935"
+      }
+    },
+    "BM": {
+      "initial_kwh": {
+        "fraction": "72/5",
+        "decimal": "14.4"
+      },
+      "minimum_alive_kw": {
+        "fraction": "194146323/200000000",
+        "decimal": "0.970731615"
+      },
+      "minimum_working_kw": {
+        "fraction": "98591227047459993223/97656250000000000000",
+        "decimal": "1.00957416496599033060352"
+      },
+      "cheapest_work_hardware": "BM9_1",
+      "unconditional_last_possible_checkpoint": 890,
+      "energy_lower_bound_at_849_kwh": {
+        "fraction": "54943409409/4000000000",
+        "decimal": "13.73585235225"
+      }
+    }
+  },
+  "hardware": {
+    "AA1_1": {
+      "power": "AA",
+      "work_lower_kw": {
+        "fraction": "14093980807006669393821/100000000000000000000000",
+        "decimal": "0.14093980807006669393821"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "14093980807006669393821/100000000000000000000000",
+          "decimal": "0.14093980807006669393821"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "10057543/100000000",
+          "decimal": "0.10057543"
+        }
+      }
+    },
+    "AA2_1": {
+      "power": "AA",
+      "work_lower_kw": {
+        "fraction": "4135616036044597388349/31250000000000000000000",
+        "decimal": "0.132339713153427116427168"
+      },
+      "minimum_kw": {
+        "fraction": "30444579/500000000",
+        "decimal": "0.060889158"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "4135616036044597388349/31250000000000000000000",
+          "decimal": "0.132339713153427116427168"
+        },
+        "sleep_mode_3": {
+          "fraction": "30444579/500000000",
+          "decimal": "0.060889158"
+        }
+      }
+    },
+    "AA3_1": {
+      "power": "AA",
+      "work_lower_kw": {
+        "fraction": "39529510892693222500963/200000000000000000000000",
+        "decimal": "0.197647554463466112504815"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "39529510892693222500963/200000000000000000000000",
+          "decimal": "0.197647554463466112504815"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "13955219/100000000",
+          "decimal": "0.13955219"
+        }
+      }
+    },
+    "AA4_1": {
+      "power": "AA",
+      "work_lower_kw": {
+        "fraction": "1208009877930603356481/6250000000000000000000",
+        "decimal": "0.19328158046889653703696"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1208009877930603356481/6250000000000000000000",
+          "decimal": "0.19328158046889653703696"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AA5_1": {
+      "power": "AA",
+      "work_lower_kw": {
+        "fraction": "9147892056290193909749/50000000000000000000000",
+        "decimal": "0.18295784112580387819498"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "9147892056290193909749/50000000000000000000000",
+          "decimal": "0.18295784112580387819498"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "13955219/100000000",
+          "decimal": "0.13955219"
+        }
+      }
+    },
+    "AA6_1": {
+      "power": "AA",
+      "work_lower_kw": {
+        "fraction": "5115861818384120159703/50000000000000000000000",
+        "decimal": "0.10231723636768240319406"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "5115861818384120159703/50000000000000000000000",
+          "decimal": "0.10231723636768240319406"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AA7_1": {
+      "power": "AA",
+      "work_lower_kw": {
+        "fraction": "1246343596068502538393/12500000000000000000000",
+        "decimal": "0.09970748768548020307144"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1246343596068502538393/12500000000000000000000",
+          "decimal": "0.09970748768548020307144"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "2865791/50000000",
+          "decimal": "0.05731582"
+        }
+      }
+    },
+    "AA8_1": {
+      "power": "AA",
+      "work_lower_kw": {
+        "fraction": "71256101783502981203621/500000000000000000000000",
+        "decimal": "0.142512203567005962407242"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "71256101783502981203621/500000000000000000000000",
+          "decimal": "0.142512203567005962407242"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        },
+        "carrier_shutdown": {
+          "fraction": "3845507/25000000",
+          "decimal": "0.15382028"
+        }
+      }
+    },
+    "AC1_1": {
+      "power": "AC",
+      "work_lower_kw": {
+        "fraction": "14782287355553537569297/100000000000000000000000",
+        "decimal": "0.14782287355553537569297"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "14782287355553537569297/100000000000000000000000",
+          "decimal": "0.14782287355553537569297"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "10148193/100000000",
+          "decimal": "0.10148193"
+        }
+      }
+    },
+    "AC2_1": {
+      "power": "AC",
+      "work_lower_kw": {
+        "fraction": "13882521821048310111761/100000000000000000000000",
+        "decimal": "0.13882521821048310111761"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "13882521821048310111761/100000000000000000000000",
+          "decimal": "0.13882521821048310111761"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "55032123/500000000",
+          "decimal": "0.110064246"
+        }
+      }
+    },
+    "AC3_1": {
+      "power": "AC",
+      "work_lower_kw": {
+        "fraction": "8050826684676965481677/62500000000000000000000",
+        "decimal": "0.128813226954831447706832"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "8050826684676965481677/62500000000000000000000",
+          "decimal": "0.128813226954831447706832"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AC4_1": {
+      "power": "AC",
+      "work_lower_kw": {
+        "fraction": "9123946684938293370001/50000000000000000000000",
+        "decimal": "0.18247893369876586740002"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "9123946684938293370001/50000000000000000000000",
+          "decimal": "0.18247893369876586740002"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        },
+        "carrier_shutdown": {
+          "fraction": "13955219/100000000",
+          "decimal": "0.13955219"
+        }
+      }
+    },
+    "AC5_1": {
+      "power": "AC",
+      "work_lower_kw": {
+        "fraction": "585189367805982063193/3125000000000000000000",
+        "decimal": "0.18726059769791426022176"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "585189367805982063193/3125000000000000000000",
+          "decimal": "0.18726059769791426022176"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AC6_1": {
+      "power": "AC",
+      "work_lower_kw": {
+        "fraction": "93095055747728162447591/500000000000000000000000",
+        "decimal": "0.186190111495456324895182"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "93095055747728162447591/500000000000000000000000",
+          "decimal": "0.186190111495456324895182"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AC7_1": {
+      "power": "AC",
+      "work_lower_kw": {
+        "fraction": "472835835186376524311/2500000000000000000000",
+        "decimal": "0.1891343340745506097244"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "472835835186376524311/2500000000000000000000",
+          "decimal": "0.1891343340745506097244"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        },
+        "carrier_shutdown": {
+          "fraction": "19754687/200000000",
+          "decimal": "0.098773435"
+        }
+      }
+    },
+    "AC8_1": {
+      "power": "AC",
+      "work_lower_kw": {
+        "fraction": "3936992470400914134167/40000000000000000000000",
+        "decimal": "0.098424811760022853354175"
+      },
+      "minimum_kw": {
+        "fraction": "61796603/1000000000",
+        "decimal": "0.061796603"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "3936992470400914134167/40000000000000000000000",
+          "decimal": "0.098424811760022853354175"
+        },
+        "sleep_mode_3": {
+          "fraction": "61796603/1000000000",
+          "decimal": "0.061796603"
+        }
+      }
+    },
+    "AD1_1": {
+      "power": "AD",
+      "work_lower_kw": {
+        "fraction": "136561730935511597475137/1000000000000000000000000",
+        "decimal": "0.136561730935511597475137"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "136561730935511597475137/1000000000000000000000000",
+          "decimal": "0.136561730935511597475137"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AD2_1": {
+      "power": "AD",
+      "work_lower_kw": {
+        "fraction": "70663799277299043456933/500000000000000000000000",
+        "decimal": "0.141327598554598086913866"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "70663799277299043456933/500000000000000000000000",
+          "decimal": "0.141327598554598086913866"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        },
+        "carrier_shutdown": {
+          "fraction": "10057543/100000000",
+          "decimal": "0.10057543"
+        }
+      }
+    },
+    "AD3_1": {
+      "power": "AD",
+      "work_lower_kw": {
+        "fraction": "20000000354004543664137/125000000000000000000000",
+        "decimal": "0.160000002832036349313096"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "20000000354004543664137/125000000000000000000000",
+          "decimal": "0.160000002832036349313096"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "3675357/25000000",
+          "decimal": "0.14701428"
+        }
+      }
+    },
+    "AD4_1": {
+      "power": "AD",
+      "work_lower_kw": {
+        "fraction": "95904454182313103641411/500000000000000000000000",
+        "decimal": "0.191808908364626207282822"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "95904454182313103641411/500000000000000000000000",
+          "decimal": "0.191808908364626207282822"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AD5_1": {
+      "power": "AD",
+      "work_lower_kw": {
+        "fraction": "19095510484645026198519/100000000000000000000000",
+        "decimal": "0.19095510484645026198519"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "19095510484645026198519/100000000000000000000000",
+          "decimal": "0.19095510484645026198519"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        },
+        "carrier_shutdown": {
+          "fraction": "13955219/100000000",
+          "decimal": "0.13955219"
+        }
+      }
+    },
+    "AD6_1": {
+      "power": "AD",
+      "work_lower_kw": {
+        "fraction": "11783019070354585387829/62500000000000000000000",
+        "decimal": "0.188528305125673366205264"
+      },
+      "minimum_kw": {
+        "fraction": "13955219/100000000",
+        "decimal": "0.13955219"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "11783019070354585387829/62500000000000000000000",
+          "decimal": "0.188528305125673366205264"
+        },
+        "carrier_shutdown": {
+          "fraction": "13955219/100000000",
+          "decimal": "0.13955219"
+        }
+      }
+    },
+    "AD7_1": {
+      "power": "AD",
+      "work_lower_kw": {
+        "fraction": "46869392565442218365879/250000000000000000000000",
+        "decimal": "0.187477570261768873463516"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "46869392565442218365879/250000000000000000000000",
+          "decimal": "0.187477570261768873463516"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "5230009/50000000",
+          "decimal": "0.10460018"
+        }
+      }
+    },
+    "AD8_1": {
+      "power": "AD",
+      "work_lower_kw": {
+        "fraction": "94064893945181887743657/500000000000000000000000",
+        "decimal": "0.188129787890363775487314"
+      },
+      "minimum_kw": {
+        "fraction": "59264061/1000000000",
+        "decimal": "0.059264061"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "94064893945181887743657/500000000000000000000000",
+          "decimal": "0.188129787890363775487314"
+        },
+        "sleep_mode_3": {
+          "fraction": "59264061/1000000000",
+          "decimal": "0.059264061"
+        },
+        "carrier_shutdown": {
+          "fraction": "19754687/200000000",
+          "decimal": "0.098773435"
+        }
+      }
+    },
+    "AE1_1": {
+      "power": "AE",
+      "work_lower_kw": {
+        "fraction": "12746919238564641447103/100000000000000000000000",
+        "decimal": "0.12746919238564641447103"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "12746919238564641447103/100000000000000000000000",
+          "decimal": "0.12746919238564641447103"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AE3_1": {
+      "power": "AE",
+      "work_lower_kw": {
+        "fraction": "1250226454640678299821/6250000000000000000000",
+        "decimal": "0.20003623274250852797136"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1250226454640678299821/6250000000000000000000",
+          "decimal": "0.20003623274250852797136"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AE5_1": {
+      "power": "AE",
+      "work_lower_kw": {
+        "fraction": "6222921717472749648477/50000000000000000000000",
+        "decimal": "0.12445843434945499296954"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "6222921717472749648477/50000000000000000000000",
+          "decimal": "0.12445843434945499296954"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AF3_1": {
+      "power": "AF",
+      "work_lower_kw": {
+        "fraction": "3578097649428089733373/20000000000000000000000",
+        "decimal": "0.17890488247140448666865"
+      },
+      "minimum_kw": {
+        "fraction": "3578097649428089733373/20000000000000000000000",
+        "decimal": "0.17890488247140448666865"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "3578097649428089733373/20000000000000000000000",
+          "decimal": "0.17890488247140448666865"
+        }
+      }
+    },
+    "AF4_1": {
+      "power": "AF",
+      "work_lower_kw": {
+        "fraction": "9794862945023279560497/50000000000000000000000",
+        "decimal": "0.19589725890046559120994"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "9794862945023279560497/50000000000000000000000",
+          "decimal": "0.19589725890046559120994"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "11966081/100000000",
+          "decimal": "0.11966081"
+        }
+      }
+    },
+    "AF2_1": {
+      "power": "AF",
+      "work_lower_kw": {
+        "fraction": "175729492207136982737/1000000000000000000000",
+        "decimal": "0.175729492207136982737"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "175729492207136982737/1000000000000000000000",
+          "decimal": "0.175729492207136982737"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        },
+        "carrier_shutdown": {
+          "fraction": "7373039/100000000",
+          "decimal": "0.07373039"
+        }
+      }
+    },
+    "AJ1_1": {
+      "power": "AJ",
+      "work_lower_kw": {
+        "fraction": "118170849859740961967/625000000000000000000",
+        "decimal": "0.1890733597755855391472"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "118170849859740961967/625000000000000000000",
+          "decimal": "0.1890733597755855391472"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AJ2_1": {
+      "power": "AJ",
+      "work_lower_kw": {
+        "fraction": "4136988571261305776843/20000000000000000000000",
+        "decimal": "0.20684942856306528884215"
+      },
+      "minimum_kw": {
+        "fraction": "4136988571261305776843/20000000000000000000000",
+        "decimal": "0.20684942856306528884215"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "4136988571261305776843/20000000000000000000000",
+          "decimal": "0.20684942856306528884215"
+        }
+      }
+    },
+    "AJ3_1": {
+      "power": "AJ",
+      "work_lower_kw": {
+        "fraction": "12711225541915090393361/62500000000000000000000",
+        "decimal": "0.203379608670641446293776"
+      },
+      "minimum_kw": {
+        "fraction": "12711225541915090393361/62500000000000000000000",
+        "decimal": "0.203379608670641446293776"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "12711225541915090393361/62500000000000000000000",
+          "decimal": "0.203379608670641446293776"
+        }
+      }
+    },
+    "AJ6_1": {
+      "power": "AJ",
+      "work_lower_kw": {
+        "fraction": "16526830262104280393407/200000000000000000000000",
+        "decimal": "0.082634151310521401967035"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "16526830262104280393407/200000000000000000000000",
+          "decimal": "0.082634151310521401967035"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AK1_1": {
+      "power": "AK",
+      "work_lower_kw": {
+        "fraction": "3306200612223023702323/25000000000000000000000",
+        "decimal": "0.13224802448892094809292"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "3306200612223023702323/25000000000000000000000",
+          "decimal": "0.13224802448892094809292"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AK2_1": {
+      "power": "AK",
+      "work_lower_kw": {
+        "fraction": "269098241876814129097/2000000000000000000000",
+        "decimal": "0.1345491209384070645485"
+      },
+      "minimum_kw": {
+        "fraction": "10057543/100000000",
+        "decimal": "0.10057543"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "269098241876814129097/2000000000000000000000",
+          "decimal": "0.1345491209384070645485"
+        },
+        "carrier_shutdown": {
+          "fraction": "10057543/100000000",
+          "decimal": "0.10057543"
+        }
+      }
+    },
+    "AK3_1": {
+      "power": "AK",
+      "work_lower_kw": {
+        "fraction": "16107930315324027381899/100000000000000000000000",
+        "decimal": "0.16107930315324027381899"
+      },
+      "minimum_kw": {
+        "fraction": "16107930315324027381899/100000000000000000000000",
+        "decimal": "0.16107930315324027381899"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "16107930315324027381899/100000000000000000000000",
+          "decimal": "0.16107930315324027381899"
+        }
+      }
+    },
+    "AK4_1": {
+      "power": "AK",
+      "work_lower_kw": {
+        "fraction": "2917107256138512809459/20000000000000000000000",
+        "decimal": "0.14585536280692564047295"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2917107256138512809459/20000000000000000000000",
+          "decimal": "0.14585536280692564047295"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        },
+        "carrier_shutdown": {
+          "fraction": "2605031/25000000",
+          "decimal": "0.10420124"
+        }
+      }
+    },
+    "AK5_1": {
+      "power": "AK",
+      "work_lower_kw": {
+        "fraction": "2073193259396922000027/12500000000000000000000",
+        "decimal": "0.16585546075175376000216"
+      },
+      "minimum_kw": {
+        "fraction": "2073193259396922000027/12500000000000000000000",
+        "decimal": "0.16585546075175376000216"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2073193259396922000027/12500000000000000000000",
+          "decimal": "0.16585546075175376000216"
+        }
+      }
+    },
+    "AK6_1": {
+      "power": "AK",
+      "work_lower_kw": {
+        "fraction": "19063792732905536880887/100000000000000000000000",
+        "decimal": "0.19063792732905536880887"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "19063792732905536880887/100000000000000000000000",
+          "decimal": "0.19063792732905536880887"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "13955219/100000000",
+          "decimal": "0.13955219"
+        }
+      }
+    },
+    "AK7_1": {
+      "power": "AK",
+      "work_lower_kw": {
+        "fraction": "2881979558668808049247/15625000000000000000000",
+        "decimal": "0.184446691754803715151808"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2881979558668808049247/15625000000000000000000",
+          "decimal": "0.184446691754803715151808"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AK8_1": {
+      "power": "AK",
+      "work_lower_kw": {
+        "fraction": "693581861008231350303/5000000000000000000000",
+        "decimal": "0.1387163722016462700606"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "693581861008231350303/5000000000000000000000",
+          "decimal": "0.1387163722016462700606"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "13868237/100000000",
+          "decimal": "0.13868237"
+        }
+      }
+    },
+    "AK9_1": {
+      "power": "AK",
+      "work_lower_kw": {
+        "fraction": "888547736381770259123/4000000000000000000000",
+        "decimal": "0.22213693409544256478075"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "888547736381770259123/4000000000000000000000",
+          "decimal": "0.22213693409544256478075"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        },
+        "carrier_shutdown": {
+          "fraction": "19754687/200000000",
+          "decimal": "0.098773435"
+        }
+      }
+    },
+    "AK10_1": {
+      "power": "AK",
+      "work_lower_kw": {
+        "fraction": "9296380590903649371889/50000000000000000000000",
+        "decimal": "0.18592761181807298743778"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "9296380590903649371889/50000000000000000000000",
+          "decimal": "0.18592761181807298743778"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        },
+        "carrier_shutdown": {
+          "fraction": "19754687/200000000",
+          "decimal": "0.098773435"
+        }
+      }
+    },
+    "AM1_1": {
+      "power": "AM",
+      "work_lower_kw": {
+        "fraction": "2700904502730966918649/20000000000000000000000",
+        "decimal": "0.13504522513654834593245"
+      },
+      "minimum_kw": {
+        "fraction": "2700904502730966918649/20000000000000000000000",
+        "decimal": "0.13504522513654834593245"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2700904502730966918649/20000000000000000000000",
+          "decimal": "0.13504522513654834593245"
+        },
+        "carrier_shutdown": {
+          "fraction": "7373367/50000000",
+          "decimal": "0.14746734"
+        }
+      }
+    },
+    "AM2_1": {
+      "power": "AM",
+      "work_lower_kw": {
+        "fraction": "13813196350180663694809/100000000000000000000000",
+        "decimal": "0.13813196350180663694809"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "13813196350180663694809/100000000000000000000000",
+          "decimal": "0.13813196350180663694809"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        },
+        "carrier_shutdown": {
+          "fraction": "7373367/50000000",
+          "decimal": "0.14746734"
+        }
+      }
+    },
+    "AM3_1": {
+      "power": "AM",
+      "work_lower_kw": {
+        "fraction": "9212275990854017412439/50000000000000000000000",
+        "decimal": "0.18424551981708034824878"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "9212275990854017412439/50000000000000000000000",
+          "decimal": "0.18424551981708034824878"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AM4_1": {
+      "power": "AM",
+      "work_lower_kw": {
+        "fraction": "548560076580283084731/3125000000000000000000",
+        "decimal": "0.17553922450569058711392"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "548560076580283084731/3125000000000000000000",
+          "decimal": "0.17553922450569058711392"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AM5_1": {
+      "power": "AM",
+      "work_lower_kw": {
+        "fraction": "9372329363853997169871/50000000000000000000000",
+        "decimal": "0.18744658727707994339742"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "9372329363853997169871/50000000000000000000000",
+          "decimal": "0.18744658727707994339742"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AM7_1": {
+      "power": "AM",
+      "work_lower_kw": {
+        "fraction": "6224502336854732808831/25000000000000000000000",
+        "decimal": "0.24898009347418931235324"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "6224502336854732808831/25000000000000000000000",
+          "decimal": "0.24898009347418931235324"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AO1_1": {
+      "power": "AO",
+      "work_lower_kw": {
+        "fraction": "22910706733084676236123/125000000000000000000000",
+        "decimal": "0.183285653864677409888984"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "22910706733084676236123/125000000000000000000000",
+          "decimal": "0.183285653864677409888984"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        },
+        "carrier_shutdown": {
+          "fraction": "2415861/12500000",
+          "decimal": "0.19326888"
+        }
+      }
+    },
+    "AO2_1": {
+      "power": "AO",
+      "work_lower_kw": {
+        "fraction": "9369026335167347010093/50000000000000000000000",
+        "decimal": "0.18738052670334694020186"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "9369026335167347010093/50000000000000000000000",
+          "decimal": "0.18738052670334694020186"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AO3_1": {
+      "power": "AO",
+      "work_lower_kw": {
+        "fraction": "2673178159903392302801/12500000000000000000000",
+        "decimal": "0.21385425279227138422408"
+      },
+      "minimum_kw": {
+        "fraction": "92969/500000",
+        "decimal": "0.185938"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2673178159903392302801/12500000000000000000000",
+          "decimal": "0.21385425279227138422408"
+        },
+        "carrier_shutdown": {
+          "fraction": "92969/500000",
+          "decimal": "0.185938"
+        }
+      }
+    },
+    "AP1_1": {
+      "power": "AP",
+      "work_lower_kw": {
+        "fraction": "27267328227517147338617/100000000000000000000000",
+        "decimal": "0.27267328227517147338617"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "27267328227517147338617/100000000000000000000000",
+          "decimal": "0.27267328227517147338617"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AP2_1": {
+      "power": "AP",
+      "work_lower_kw": {
+        "fraction": "4936946083451501830547/25000000000000000000000",
+        "decimal": "0.19747784333806007322188"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "4936946083451501830547/25000000000000000000000",
+          "decimal": "0.19747784333806007322188"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "45641/250000",
+          "decimal": "0.182564"
+        }
+      }
+    },
+    "AP9_1": {
+      "power": "AP",
+      "work_lower_kw": {
+        "fraction": "1075800774507160835431/5000000000000000000000",
+        "decimal": "0.2151601549014321670862"
+      },
+      "minimum_kw": {
+        "fraction": "204607/1000000",
+        "decimal": "0.204607"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1075800774507160835431/5000000000000000000000",
+          "decimal": "0.2151601549014321670862"
+        },
+        "carrier_shutdown": {
+          "fraction": "204607/1000000",
+          "decimal": "0.204607"
+        }
+      }
+    },
+    "AP10_1": {
+      "power": "AP",
+      "work_lower_kw": {
+        "fraction": "142252100078142124221/1562500000000000000000",
+        "decimal": "0.09104134405001095950144"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "142252100078142124221/1562500000000000000000",
+          "decimal": "0.09104134405001095950144"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AP3_1": {
+      "power": "AP",
+      "work_lower_kw": {
+        "fraction": "13264719686302563592099/100000000000000000000000",
+        "decimal": "0.13264719686302563592099"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "13264719686302563592099/100000000000000000000000",
+          "decimal": "0.13264719686302563592099"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "32099/250000",
+          "decimal": "0.128396"
+        }
+      }
+    },
+    "AP4_1": {
+      "power": "AP",
+      "work_lower_kw": {
+        "fraction": "16785147059981168811273/100000000000000000000000",
+        "decimal": "0.16785147059981168811273"
+      },
+      "minimum_kw": {
+        "fraction": "161283/2000000",
+        "decimal": "0.0806415"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "16785147059981168811273/100000000000000000000000",
+          "decimal": "0.16785147059981168811273"
+        },
+        "sleep_mode_3": {
+          "fraction": "161283/2000000",
+          "decimal": "0.0806415"
+        },
+        "carrier_shutdown": {
+          "fraction": "161283/1000000",
+          "decimal": "0.161283"
+        }
+      }
+    },
+    "AP5_1": {
+      "power": "AP",
+      "work_lower_kw": {
+        "fraction": "11876086270637422620307/62500000000000000000000",
+        "decimal": "0.190017380330198761924912"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "11876086270637422620307/62500000000000000000000",
+          "decimal": "0.190017380330198761924912"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AP6_1": {
+      "power": "AP",
+      "work_lower_kw": {
+        "fraction": "1211227842329551830307/6250000000000000000000",
+        "decimal": "0.19379645477272829284912"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1211227842329551830307/6250000000000000000000",
+          "decimal": "0.19379645477272829284912"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "45641/250000",
+          "decimal": "0.182564"
+        }
+      }
+    },
+    "AP7_1": {
+      "power": "AP",
+      "work_lower_kw": {
+        "fraction": "1661772794781113078711/7812500000000000000000",
+        "decimal": "0.212706917731982474075008"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1661772794781113078711/7812500000000000000000",
+          "decimal": "0.212706917731982474075008"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AP8_1": {
+      "power": "AP",
+      "work_lower_kw": {
+        "fraction": "42028438136059767880143/500000000000000000000000",
+        "decimal": "0.084056876272119535760286"
+      },
+      "minimum_kw": {
+        "fraction": "8179/200000",
+        "decimal": "0.040895"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "42028438136059767880143/500000000000000000000000",
+          "decimal": "0.084056876272119535760286"
+        },
+        "sleep_mode_3": {
+          "fraction": "8179/200000",
+          "decimal": "0.040895"
+        }
+      }
+    },
+    "AQ1_1": {
+      "power": "AQ",
+      "work_lower_kw": {
+        "fraction": "5185000591383727825069/40000000000000000000000",
+        "decimal": "0.129625014784593195626725"
+      },
+      "minimum_kw": {
+        "fraction": "5185000591383727825069/40000000000000000000000",
+        "decimal": "0.129625014784593195626725"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "5185000591383727825069/40000000000000000000000",
+          "decimal": "0.129625014784593195626725"
+        }
+      }
+    },
+    "AQ2_1": {
+      "power": "AQ",
+      "work_lower_kw": {
+        "fraction": "3061854184899991810997/25000000000000000000000",
+        "decimal": "0.12247416739599967243988"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "3061854184899991810997/25000000000000000000000",
+          "decimal": "0.12247416739599967243988"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        }
+      }
+    },
+    "AQ3_1": {
+      "power": "AQ",
+      "work_lower_kw": {
+        "fraction": "12287308417977569005057/100000000000000000000000",
+        "decimal": "0.12287308417977569005057"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "12287308417977569005057/100000000000000000000000",
+          "decimal": "0.12287308417977569005057"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "13868237/100000000",
+          "decimal": "0.13868237"
+        }
+      }
+    },
+    "AQ4_1": {
+      "power": "AQ",
+      "work_lower_kw": {
+        "fraction": "2390898440372431365943/25000000000000000000000",
+        "decimal": "0.09563593761489725463772"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2390898440372431365943/25000000000000000000000",
+          "decimal": "0.09563593761489725463772"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        },
+        "carrier_shutdown": {
+          "fraction": "5149717/50000000",
+          "decimal": "0.10299434"
+        }
+      }
+    },
+    "AQ5_1": {
+      "power": "AQ",
+      "work_lower_kw": {
+        "fraction": "4799238688516936318097/50000000000000000000000",
+        "decimal": "0.09598477377033872636194"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "4799238688516936318097/50000000000000000000000",
+          "decimal": "0.09598477377033872636194"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "5149717/50000000",
+          "decimal": "0.10299434"
+        }
+      }
+    },
+    "AQ6_1": {
+      "power": "AQ",
+      "work_lower_kw": {
+        "fraction": "46234574346375286924279/500000000000000000000000",
+        "decimal": "0.092469148692750573848558"
+      },
+      "minimum_kw": {
+        "fraction": "46234574346375286924279/500000000000000000000000",
+        "decimal": "0.092469148692750573848558"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "46234574346375286924279/500000000000000000000000",
+          "decimal": "0.092469148692750573848558"
+        },
+        "carrier_shutdown": {
+          "fraction": "5149717/50000000",
+          "decimal": "0.10299434"
+        }
+      }
+    },
+    "AR1_1": {
+      "power": "AR",
+      "work_lower_kw": {
+        "fraction": "3736444033556836546091/25000000000000000000000",
+        "decimal": "0.14945776134227346184364"
+      },
+      "minimum_kw": {
+        "fraction": "0",
+        "decimal": "0"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "3736444033556836546091/25000000000000000000000",
+          "decimal": "0.14945776134227346184364"
+        },
+        "sleep_mode_1": {
+          "fraction": "0",
+          "decimal": "0"
+        },
+        "carrier_shutdown": {
+          "fraction": "10057543/100000000",
+          "decimal": "0.10057543"
+        }
+      }
+    },
+    "AR2_1": {
+      "power": "AR",
+      "work_lower_kw": {
+        "fraction": "14195150430808292713493/100000000000000000000000",
+        "decimal": "0.14195150430808292713493"
+      },
+      "minimum_kw": {
+        "fraction": "30444579/500000000",
+        "decimal": "0.060889158"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "14195150430808292713493/100000000000000000000000",
+          "decimal": "0.14195150430808292713493"
+        },
+        "sleep_mode_3": {
+          "fraction": "30444579/500000000",
+          "decimal": "0.060889158"
+        }
+      }
+    },
+    "AR3_1": {
+      "power": "AR",
+      "work_lower_kw": {
+        "fraction": "2489453977223457056903/20000000000000000000000",
+        "decimal": "0.12447269886117285284515"
+      },
+      "minimum_kw": {
+        "fraction": "12504149/200000000",
+        "decimal": "0.062520745"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2489453977223457056903/20000000000000000000000",
+          "decimal": "0.12447269886117285284515"
+        },
+        "sleep_mode_3": {
+          "fraction": "12504149/200000000",
+          "decimal": "0.062520745"
+        }
+      }
+    },
+    "AR4_1": {
+      "power": "AR",
+      "work_lower_kw": {
+        "fraction": "6401547498730793291999/62500000000000000000000",
+        "decimal": "0.102424759979692692671984"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "6401547498730793291999/62500000000000000000000",
+          "decimal": "0.102424759979692692671984"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AR6_1": {
+      "power": "AR",
+      "work_lower_kw": {
+        "fraction": "2128251051233258957933/10000000000000000000000",
+        "decimal": "0.2128251051233258957933"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2128251051233258957933/10000000000000000000000",
+          "decimal": "0.2128251051233258957933"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AR7_1": {
+      "power": "AR",
+      "work_lower_kw": {
+        "fraction": "945752139948354980249/5000000000000000000000",
+        "decimal": "0.1891504279896709960498"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "945752139948354980249/5000000000000000000000",
+          "decimal": "0.1891504279896709960498"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AR8_1": {
+      "power": "AR",
+      "work_lower_kw": {
+        "fraction": "981842199192743742343/6250000000000000000000",
+        "decimal": "0.15709475187083899877488"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "981842199192743742343/6250000000000000000000",
+          "decimal": "0.15709475187083899877488"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AR9_1": {
+      "power": "AR",
+      "work_lower_kw": {
+        "fraction": "389611016189763549237/3125000000000000000000",
+        "decimal": "0.12467552518072433575584"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "389611016189763549237/3125000000000000000000",
+          "decimal": "0.12467552518072433575584"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AR10_1": {
+      "power": "AR",
+      "work_lower_kw": {
+        "fraction": "113106446335649952767487/1000000000000000000000000",
+        "decimal": "0.113106446335649952767487"
+      },
+      "minimum_kw": {
+        "fraction": "5529779/125000000",
+        "decimal": "0.044238232"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "113106446335649952767487/1000000000000000000000000",
+          "decimal": "0.113106446335649952767487"
+        },
+        "sleep_mode_3": {
+          "fraction": "5529779/125000000",
+          "decimal": "0.044238232"
+        }
+      }
+    },
+    "AS1_1": {
+      "power": "AS",
+      "work_lower_kw": {
+        "fraction": "65215285521423369210619/500000000000000000000000",
+        "decimal": "0.130430571042846738421238"
+      },
+      "minimum_kw": {
+        "fraction": "65215285521423369210619/500000000000000000000000",
+        "decimal": "0.130430571042846738421238"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "65215285521423369210619/500000000000000000000000",
+          "decimal": "0.130430571042846738421238"
+        }
+      }
+    },
+    "AS4_1": {
+      "power": "AS",
+      "work_lower_kw": {
+        "fraction": "14522711679651625481347/100000000000000000000000",
+        "decimal": "0.14522711679651625481347"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "14522711679651625481347/100000000000000000000000",
+          "decimal": "0.14522711679651625481347"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AS5_1": {
+      "power": "AS",
+      "work_lower_kw": {
+        "fraction": "2130961187206193085329/12500000000000000000000",
+        "decimal": "0.17047689497649544682632"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2130961187206193085329/12500000000000000000000",
+          "decimal": "0.17047689497649544682632"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AS6_1": {
+      "power": "AS",
+      "work_lower_kw": {
+        "fraction": "150195212589552826101/781250000000000000000",
+        "decimal": "0.19224987211462761740928"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "150195212589552826101/781250000000000000000",
+          "decimal": "0.19224987211462761740928"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AS7_1": {
+      "power": "AS",
+      "work_lower_kw": {
+        "fraction": "38231454493116302528429/200000000000000000000000",
+        "decimal": "0.191157272465581512642145"
+      },
+      "minimum_kw": {
+        "fraction": "16746263/200000000",
+        "decimal": "0.083731315"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "38231454493116302528429/200000000000000000000000",
+          "decimal": "0.191157272465581512642145"
+        },
+        "sleep_mode_3": {
+          "fraction": "16746263/200000000",
+          "decimal": "0.083731315"
+        }
+      }
+    },
+    "AS8_1": {
+      "power": "AS",
+      "work_lower_kw": {
+        "fraction": "173388884176996853082557/1000000000000000000000000",
+        "decimal": "0.173388884176996853082557"
+      },
+      "minimum_kw": {
+        "fraction": "173388884176996853082557/1000000000000000000000000",
+        "decimal": "0.173388884176996853082557"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "173388884176996853082557/1000000000000000000000000",
+          "decimal": "0.173388884176996853082557"
+        }
+      }
+    },
+    "AS9_1": {
+      "power": "AS",
+      "work_lower_kw": {
+        "fraction": "729916713669096588913/7812500000000000000000",
+        "decimal": "0.093429339349644363380864"
+      },
+      "minimum_kw": {
+        "fraction": "34389491/1000000000",
+        "decimal": "0.034389491"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "729916713669096588913/7812500000000000000000",
+          "decimal": "0.093429339349644363380864"
+        },
+        "sleep_mode_3": {
+          "fraction": "34389491/1000000000",
+          "decimal": "0.034389491"
+        }
+      }
+    },
+    "AU1_1": {
+      "power": "AU",
+      "work_lower_kw": {
+        "fraction": "124119390562423528043059/1000000000000000000000000",
+        "decimal": "0.124119390562423528043059"
+      },
+      "minimum_kw": {
+        "fraction": "60345259/1000000000",
+        "decimal": "0.060345259"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "124119390562423528043059/1000000000000000000000000",
+          "decimal": "0.124119390562423528043059"
+        },
+        "sleep_mode_3": {
+          "fraction": "60345259/1000000000",
+          "decimal": "0.060345259"
+        }
+      }
+    },
+    "AU2_1": {
+      "power": "AU",
+      "work_lower_kw": {
+        "fraction": "6066988129940494401421/50000000000000000000000",
+        "decimal": "0.12133976259880988802842"
+      },
+      "minimum_kw": {
+        "fraction": "6066988129940494401421/50000000000000000000000",
+        "decimal": "0.12133976259880988802842"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "6066988129940494401421/50000000000000000000000",
+          "decimal": "0.12133976259880988802842"
+        }
+      }
+    },
+    "AU3_1": {
+      "power": "AU",
+      "work_lower_kw": {
+        "fraction": "1530642870060160739313/10000000000000000000000",
+        "decimal": "0.1530642870060160739313"
+      },
+      "minimum_kw": {
+        "fraction": "425151/5000000",
+        "decimal": "0.0850302"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1530642870060160739313/10000000000000000000000",
+          "decimal": "0.1530642870060160739313"
+        },
+        "sleep_mode_3": {
+          "fraction": "425151/5000000",
+          "decimal": "0.0850302"
+        }
+      }
+    },
+    "AU4_1": {
+      "power": "AU",
+      "work_lower_kw": {
+        "fraction": "1618117370174926180021/10000000000000000000000",
+        "decimal": "0.1618117370174926180021"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1618117370174926180021/10000000000000000000000",
+          "decimal": "0.1618117370174926180021"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AU5_1": {
+      "power": "AU",
+      "work_lower_kw": {
+        "fraction": "1136491930817169714991/6250000000000000000000",
+        "decimal": "0.18183870893074715439856"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1136491930817169714991/6250000000000000000000",
+          "decimal": "0.18183870893074715439856"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AU6_1": {
+      "power": "AU",
+      "work_lower_kw": {
+        "fraction": "432438399625678881187/2500000000000000000000",
+        "decimal": "0.1729753598502715524748"
+      },
+      "minimum_kw": {
+        "fraction": "432438399625678881187/2500000000000000000000",
+        "decimal": "0.1729753598502715524748"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "432438399625678881187/2500000000000000000000",
+          "decimal": "0.1729753598502715524748"
+        }
+      }
+    },
+    "AU7_1": {
+      "power": "AU",
+      "work_lower_kw": {
+        "fraction": "14943264679108728851773/100000000000000000000000",
+        "decimal": "0.14943264679108728851773"
+      },
+      "minimum_kw": {
+        "fraction": "16746263/200000000",
+        "decimal": "0.083731315"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "14943264679108728851773/100000000000000000000000",
+          "decimal": "0.14943264679108728851773"
+        },
+        "sleep_mode_3": {
+          "fraction": "16746263/200000000",
+          "decimal": "0.083731315"
+        }
+      }
+    },
+    "AU8_1": {
+      "power": "AU",
+      "work_lower_kw": {
+        "fraction": "871049891276516958457/7812500000000000000000",
+        "decimal": "0.111494386083394170682496"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "871049891276516958457/7812500000000000000000",
+          "decimal": "0.111494386083394170682496"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AU9_1": {
+      "power": "AU",
+      "work_lower_kw": {
+        "fraction": "22164942453129932778081/200000000000000000000000",
+        "decimal": "0.110824712265649663890405"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "22164942453129932778081/200000000000000000000000",
+          "decimal": "0.110824712265649663890405"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AU10_1": {
+      "power": "AU",
+      "work_lower_kw": {
+        "fraction": "13932869463374886705597/125000000000000000000000",
+        "decimal": "0.111462955706999093644776"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "13932869463374886705597/125000000000000000000000",
+          "decimal": "0.111462955706999093644776"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AW1_1": {
+      "power": "AW",
+      "work_lower_kw": {
+        "fraction": "1532817338938912428533/12500000000000000000000",
+        "decimal": "0.12262538711511299428264"
+      },
+      "minimum_kw": {
+        "fraction": "1532817338938912428533/12500000000000000000000",
+        "decimal": "0.12262538711511299428264"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1532817338938912428533/12500000000000000000000",
+          "decimal": "0.12262538711511299428264"
+        }
+      }
+    },
+    "AW2_1": {
+      "power": "AW",
+      "work_lower_kw": {
+        "fraction": "1104387026905805640303/10000000000000000000000",
+        "decimal": "0.1104387026905805640303"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1104387026905805640303/10000000000000000000000",
+          "decimal": "0.1104387026905805640303"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AW3_1": {
+      "power": "AW",
+      "work_lower_kw": {
+        "fraction": "2279423266988476124259/12500000000000000000000",
+        "decimal": "0.18235386135907808994072"
+      },
+      "minimum_kw": {
+        "fraction": "16746263/200000000",
+        "decimal": "0.083731315"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2279423266988476124259/12500000000000000000000",
+          "decimal": "0.18235386135907808994072"
+        },
+        "sleep_mode_3": {
+          "fraction": "16746263/200000000",
+          "decimal": "0.083731315"
+        }
+      }
+    },
+    "AW4_1": {
+      "power": "AW",
+      "work_lower_kw": {
+        "fraction": "1213312139180849813261/6250000000000000000000",
+        "decimal": "0.19412994226893597012176"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1213312139180849813261/6250000000000000000000",
+          "decimal": "0.19412994226893597012176"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AW5_1": {
+      "power": "AW",
+      "work_lower_kw": {
+        "fraction": "219129129119751697274647/1000000000000000000000000",
+        "decimal": "0.219129129119751697274647"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "219129129119751697274647/1000000000000000000000000",
+          "decimal": "0.219129129119751697274647"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AY3_1": {
+      "power": "AY",
+      "work_lower_kw": {
+        "fraction": "1891115087003991049751/10000000000000000000000",
+        "decimal": "0.1891115087003991049751"
+      },
+      "minimum_kw": {
+        "fraction": "1891115087003991049751/10000000000000000000000",
+        "decimal": "0.1891115087003991049751"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1891115087003991049751/10000000000000000000000",
+          "decimal": "0.1891115087003991049751"
+        }
+      }
+    },
+    "AY4_1": {
+      "power": "AY",
+      "work_lower_kw": {
+        "fraction": "697852901705941109899/4000000000000000000000",
+        "decimal": "0.17446322542648527747475"
+      },
+      "minimum_kw": {
+        "fraction": "697852901705941109899/4000000000000000000000",
+        "decimal": "0.17446322542648527747475"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "697852901705941109899/4000000000000000000000",
+          "decimal": "0.17446322542648527747475"
+        }
+      }
+    },
+    "AY5_1": {
+      "power": "AY",
+      "work_lower_kw": {
+        "fraction": "18529385328055992677321/100000000000000000000000",
+        "decimal": "0.18529385328055992677321"
+      },
+      "minimum_kw": {
+        "fraction": "18529385328055992677321/100000000000000000000000",
+        "decimal": "0.18529385328055992677321"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "18529385328055992677321/100000000000000000000000",
+          "decimal": "0.18529385328055992677321"
+        }
+      }
+    },
+    "AY1_1": {
+      "power": "AY",
+      "work_lower_kw": {
+        "fraction": "22114755259862635892389/100000000000000000000000",
+        "decimal": "0.22114755259862635892389"
+      },
+      "minimum_kw": {
+        "fraction": "48384753/1000000000",
+        "decimal": "0.048384753"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "22114755259862635892389/100000000000000000000000",
+          "decimal": "0.22114755259862635892389"
+        },
+        "sleep_mode_3": {
+          "fraction": "48384753/1000000000",
+          "decimal": "0.048384753"
+        }
+      }
+    },
+    "AY2_1": {
+      "power": "AY",
+      "work_lower_kw": {
+        "fraction": "3481418999616108957029/20000000000000000000000",
+        "decimal": "0.17407094998080544785145"
+      },
+      "minimum_kw": {
+        "fraction": "3481418999616108957029/20000000000000000000000",
+        "decimal": "0.17407094998080544785145"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "3481418999616108957029/20000000000000000000000",
+          "decimal": "0.17407094998080544785145"
+        }
+      }
+    },
+    "AZ3_1": {
+      "power": "AZ",
+      "work_lower_kw": {
+        "fraction": "20591206171063837912647/100000000000000000000000",
+        "decimal": "0.20591206171063837912647"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "20591206171063837912647/100000000000000000000000",
+          "decimal": "0.20591206171063837912647"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AZ4_1": {
+      "power": "AZ",
+      "work_lower_kw": {
+        "fraction": "20431228308821801135881/100000000000000000000000",
+        "decimal": "0.20431228308821801135881"
+      },
+      "minimum_kw": {
+        "fraction": "16746263/200000000",
+        "decimal": "0.083731315"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "20431228308821801135881/100000000000000000000000",
+          "decimal": "0.20431228308821801135881"
+        },
+        "sleep_mode_3": {
+          "fraction": "16746263/200000000",
+          "decimal": "0.083731315"
+        }
+      }
+    },
+    "AZ5_1": {
+      "power": "AZ",
+      "work_lower_kw": {
+        "fraction": "324895638805063142277/1562500000000000000000",
+        "decimal": "0.20793320883524041105728"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "324895638805063142277/1562500000000000000000",
+          "decimal": "0.20793320883524041105728"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AZ6_1": {
+      "power": "AZ",
+      "work_lower_kw": {
+        "fraction": "10293845888078706735559/50000000000000000000000",
+        "decimal": "0.20587691776157413471118"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "10293845888078706735559/50000000000000000000000",
+          "decimal": "0.20587691776157413471118"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "AZ7_1": {
+      "power": "AZ",
+      "work_lower_kw": {
+        "fraction": "2592891302924439880633/12500000000000000000000",
+        "decimal": "0.20743130423395519045064"
+      },
+      "minimum_kw": {
+        "fraction": "2592891302924439880633/12500000000000000000000",
+        "decimal": "0.20743130423395519045064"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2592891302924439880633/12500000000000000000000",
+          "decimal": "0.20743130423395519045064"
+        }
+      }
+    },
+    "BA1_1": {
+      "power": "BA",
+      "work_lower_kw": {
+        "fraction": "14930688180785323307517/100000000000000000000000",
+        "decimal": "0.14930688180785323307517"
+      },
+      "minimum_kw": {
+        "fraction": "30444579/500000000",
+        "decimal": "0.060889158"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "14930688180785323307517/100000000000000000000000",
+          "decimal": "0.14930688180785323307517"
+        },
+        "sleep_mode_3": {
+          "fraction": "30444579/500000000",
+          "decimal": "0.060889158"
+        }
+      }
+    },
+    "BA2_1": {
+      "power": "BA",
+      "work_lower_kw": {
+        "fraction": "2707047937466640313407/20000000000000000000000",
+        "decimal": "0.13535239687333201567035"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2707047937466640313407/20000000000000000000000",
+          "decimal": "0.13535239687333201567035"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BA3_1": {
+      "power": "BA",
+      "work_lower_kw": {
+        "fraction": "3548358783984250559/25000000000000000000",
+        "decimal": "0.14193435135937002236"
+      },
+      "minimum_kw": {
+        "fraction": "3548358783984250559/25000000000000000000",
+        "decimal": "0.14193435135937002236"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "3548358783984250559/25000000000000000000",
+          "decimal": "0.14193435135937002236"
+        }
+      }
+    },
+    "BA4_1": {
+      "power": "BA",
+      "work_lower_kw": {
+        "fraction": "2651050419299011038251/25000000000000000000000",
+        "decimal": "0.10604201677196044153004"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2651050419299011038251/25000000000000000000000",
+          "decimal": "0.10604201677196044153004"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BA5_1": {
+      "power": "BA",
+      "work_lower_kw": {
+        "fraction": "5511376175874673630983/50000000000000000000000",
+        "decimal": "0.11022752351749347261966"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "5511376175874673630983/50000000000000000000000",
+          "decimal": "0.11022752351749347261966"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BA6_1": {
+      "power": "BA",
+      "work_lower_kw": {
+        "fraction": "1318093623852013620907/12500000000000000000000",
+        "decimal": "0.10544748990816108967256"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1318093623852013620907/12500000000000000000000",
+          "decimal": "0.10544748990816108967256"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BA7_1": {
+      "power": "BA",
+      "work_lower_kw": {
+        "fraction": "42089491149907182386427/200000000000000000000000",
+        "decimal": "0.210447455749535911932135"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "42089491149907182386427/200000000000000000000000",
+          "decimal": "0.210447455749535911932135"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BA8_1": {
+      "power": "BA",
+      "work_lower_kw": {
+        "fraction": "21330090850137032802431/100000000000000000000000",
+        "decimal": "0.21330090850137032802431"
+      },
+      "minimum_kw": {
+        "fraction": "16746263/200000000",
+        "decimal": "0.083731315"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "21330090850137032802431/100000000000000000000000",
+          "decimal": "0.21330090850137032802431"
+        },
+        "sleep_mode_3": {
+          "fraction": "16746263/200000000",
+          "decimal": "0.083731315"
+        }
+      }
+    },
+    "BA9_1": {
+      "power": "BA",
+      "work_lower_kw": {
+        "fraction": "10660712681017270736897/50000000000000000000000",
+        "decimal": "0.21321425362034541473794"
+      },
+      "minimum_kw": {
+        "fraction": "10660712681017270736897/50000000000000000000000",
+        "decimal": "0.21321425362034541473794"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "10660712681017270736897/50000000000000000000000",
+          "decimal": "0.21321425362034541473794"
+        }
+      }
+    },
+    "BA10_1": {
+      "power": "BA",
+      "work_lower_kw": {
+        "fraction": "10965217363326229119823/100000000000000000000000",
+        "decimal": "0.10965217363326229119823"
+      },
+      "minimum_kw": {
+        "fraction": "61796603/1000000000",
+        "decimal": "0.061796603"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "10965217363326229119823/100000000000000000000000",
+          "decimal": "0.10965217363326229119823"
+        },
+        "sleep_mode_3": {
+          "fraction": "61796603/1000000000",
+          "decimal": "0.061796603"
+        }
+      }
+    },
+    "BA11_1": {
+      "power": "BA",
+      "work_lower_kw": {
+        "fraction": "806808678956170437789/7812500000000000000000",
+        "decimal": "0.103271510906389816036992"
+      },
+      "minimum_kw": {
+        "fraction": "61796603/1000000000",
+        "decimal": "0.061796603"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "806808678956170437789/7812500000000000000000",
+          "decimal": "0.103271510906389816036992"
+        },
+        "sleep_mode_3": {
+          "fraction": "61796603/1000000000",
+          "decimal": "0.061796603"
+        }
+      }
+    },
+    "BA12_1": {
+      "power": "BA",
+      "work_lower_kw": {
+        "fraction": "1051057311375260038323/10000000000000000000000",
+        "decimal": "0.1051057311375260038323"
+      },
+      "minimum_kw": {
+        "fraction": "1051057311375260038323/10000000000000000000000",
+        "decimal": "0.1051057311375260038323"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1051057311375260038323/10000000000000000000000",
+          "decimal": "0.1051057311375260038323"
+        }
+      }
+    },
+    "BC1_1": {
+      "power": "BC",
+      "work_lower_kw": {
+        "fraction": "1578413043018062062447/7812500000000000000000",
+        "decimal": "0.202036869506311943993216"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1578413043018062062447/7812500000000000000000",
+          "decimal": "0.202036869506311943993216"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BC2_1": {
+      "power": "BC",
+      "work_lower_kw": {
+        "fraction": "1246015821113913872579/6250000000000000000000",
+        "decimal": "0.19936253137822621961264"
+      },
+      "minimum_kw": {
+        "fraction": "16746263/200000000",
+        "decimal": "0.083731315"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1246015821113913872579/6250000000000000000000",
+          "decimal": "0.19936253137822621961264"
+        },
+        "sleep_mode_3": {
+          "fraction": "16746263/200000000",
+          "decimal": "0.083731315"
+        }
+      }
+    },
+    "BC3_1": {
+      "power": "BC",
+      "work_lower_kw": {
+        "fraction": "95510539646006365252267/500000000000000000000000",
+        "decimal": "0.191021079292012730504534"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "95510539646006365252267/500000000000000000000000",
+          "decimal": "0.191021079292012730504534"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BC4_1": {
+      "power": "BC",
+      "work_lower_kw": {
+        "fraction": "12442623496590110987287/62500000000000000000000",
+        "decimal": "0.199081975945441775796592"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "12442623496590110987287/62500000000000000000000",
+          "decimal": "0.199081975945441775796592"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BC5_1": {
+      "power": "BC",
+      "work_lower_kw": {
+        "fraction": "12289160906816651033501/62500000000000000000000",
+        "decimal": "0.196626574509066416536016"
+      },
+      "minimum_kw": {
+        "fraction": "48384753/1000000000",
+        "decimal": "0.048384753"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "12289160906816651033501/62500000000000000000000",
+          "decimal": "0.196626574509066416536016"
+        },
+        "sleep_mode_3": {
+          "fraction": "48384753/1000000000",
+          "decimal": "0.048384753"
+        }
+      }
+    },
+    "BE1_1": {
+      "power": "BE",
+      "work_lower_kw": {
+        "fraction": "11450204548383979678311/50000000000000000000000",
+        "decimal": "0.22900409096767959356622"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "11450204548383979678311/50000000000000000000000",
+          "decimal": "0.22900409096767959356622"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BE2_1": {
+      "power": "BE",
+      "work_lower_kw": {
+        "fraction": "4650806452590176495559/25000000000000000000000",
+        "decimal": "0.18603225810360705982236"
+      },
+      "minimum_kw": {
+        "fraction": "44307/500000",
+        "decimal": "0.088614"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "4650806452590176495559/25000000000000000000000",
+          "decimal": "0.18603225810360705982236"
+        },
+        "sleep_mode_3": {
+          "fraction": "44307/500000",
+          "decimal": "0.088614"
+        }
+      }
+    },
+    "BE3_1": {
+      "power": "BE",
+      "work_lower_kw": {
+        "fraction": "1484409706953856735267/12500000000000000000000",
+        "decimal": "0.11875277655630853882136"
+      },
+      "minimum_kw": {
+        "fraction": "26741/500000",
+        "decimal": "0.053482"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1484409706953856735267/12500000000000000000000",
+          "decimal": "0.11875277655630853882136"
+        },
+        "sleep_mode_3": {
+          "fraction": "26741/500000",
+          "decimal": "0.053482"
+        }
+      }
+    },
+    "BE4_1": {
+      "power": "BE",
+      "work_lower_kw": {
+        "fraction": "21594429959157013808429/100000000000000000000000",
+        "decimal": "0.21594429959157013808429"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "21594429959157013808429/100000000000000000000000",
+          "decimal": "0.21594429959157013808429"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BE5_1": {
+      "power": "BE",
+      "work_lower_kw": {
+        "fraction": "14154641696543301147/100000000000000000000",
+        "decimal": "0.14154641696543301147"
+      },
+      "minimum_kw": {
+        "fraction": "113309/2000000",
+        "decimal": "0.0566545"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "14154641696543301147/100000000000000000000",
+          "decimal": "0.14154641696543301147"
+        },
+        "sleep_mode_3": {
+          "fraction": "113309/2000000",
+          "decimal": "0.0566545"
+        }
+      }
+    },
+    "BF1_1": {
+      "power": "BF",
+      "work_lower_kw": {
+        "fraction": "56611933019859303953/488281250000000000000",
+        "decimal": "0.115941238824671854495744"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "56611933019859303953/488281250000000000000",
+          "decimal": "0.115941238824671854495744"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BF2_1": {
+      "power": "BF",
+      "work_lower_kw": {
+        "fraction": "616938151380324053241/5000000000000000000000",
+        "decimal": "0.1233876302760648106482"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "616938151380324053241/5000000000000000000000",
+          "decimal": "0.1233876302760648106482"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BF3_1": {
+      "power": "BF",
+      "work_lower_kw": {
+        "fraction": "58691885499068765602473/500000000000000000000000",
+        "decimal": "0.117383770998137531204946"
+      },
+      "minimum_kw": {
+        "fraction": "58691885499068765602473/500000000000000000000000",
+        "decimal": "0.117383770998137531204946"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "58691885499068765602473/500000000000000000000000",
+          "decimal": "0.117383770998137531204946"
+        }
+      }
+    },
+    "BF4_1": {
+      "power": "BF",
+      "work_lower_kw": {
+        "fraction": "46258739140111315980531/250000000000000000000000",
+        "decimal": "0.185034956560445263922124"
+      },
+      "minimum_kw": {
+        "fraction": "44307/500000",
+        "decimal": "0.088614"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "46258739140111315980531/250000000000000000000000",
+          "decimal": "0.185034956560445263922124"
+        },
+        "sleep_mode_3": {
+          "fraction": "44307/500000",
+          "decimal": "0.088614"
+        }
+      }
+    },
+    "BF5_1": {
+      "power": "BF",
+      "work_lower_kw": {
+        "fraction": "10744963419171164261439/62500000000000000000000",
+        "decimal": "0.171919414706738628183024"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "10744963419171164261439/62500000000000000000000",
+          "decimal": "0.171919414706738628183024"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BF6_1": {
+      "power": "BF",
+      "work_lower_kw": {
+        "fraction": "277265080129898916729/1250000000000000000000",
+        "decimal": "0.2218120641039191333832"
+      },
+      "minimum_kw": {
+        "fraction": "51899/500000",
+        "decimal": "0.103798"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "277265080129898916729/1250000000000000000000",
+          "decimal": "0.2218120641039191333832"
+        },
+        "sleep_mode_3": {
+          "fraction": "51899/500000",
+          "decimal": "0.103798"
+        }
+      }
+    },
+    "BF10_1": {
+      "power": "BF",
+      "work_lower_kw": {
+        "fraction": "78238142175258619399/800000000000000000000",
+        "decimal": "0.09779767771907327424875"
+      },
+      "minimum_kw": {
+        "fraction": "78238142175258619399/800000000000000000000",
+        "decimal": "0.09779767771907327424875"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "78238142175258619399/800000000000000000000",
+          "decimal": "0.09779767771907327424875"
+        }
+      }
+    },
+    "BF11_1": {
+      "power": "BF",
+      "work_lower_kw": {
+        "fraction": "189141641511179526391/2000000000000000000000",
+        "decimal": "0.0945708207555897631955"
+      },
+      "minimum_kw": {
+        "fraction": "189141641511179526391/2000000000000000000000",
+        "decimal": "0.0945708207555897631955"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "189141641511179526391/2000000000000000000000",
+          "decimal": "0.0945708207555897631955"
+        }
+      }
+    },
+    "BF12_1": {
+      "power": "BF",
+      "work_lower_kw": {
+        "fraction": "1722463001555692382717/12500000000000000000000",
+        "decimal": "0.13779704012445539061736"
+      },
+      "minimum_kw": {
+        "fraction": "1722463001555692382717/12500000000000000000000",
+        "decimal": "0.13779704012445539061736"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1722463001555692382717/12500000000000000000000",
+          "decimal": "0.13779704012445539061736"
+        }
+      }
+    },
+    "BF7_1": {
+      "power": "BF",
+      "work_lower_kw": {
+        "fraction": "130020552513165721135953/1000000000000000000000000",
+        "decimal": "0.130020552513165721135953"
+      },
+      "minimum_kw": {
+        "fraction": "15387/250000",
+        "decimal": "0.061548"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "130020552513165721135953/1000000000000000000000000",
+          "decimal": "0.130020552513165721135953"
+        },
+        "sleep_mode_3": {
+          "fraction": "15387/250000",
+          "decimal": "0.061548"
+        }
+      }
+    },
+    "BF8_1": {
+      "power": "BF",
+      "work_lower_kw": {
+        "fraction": "1737677965617826055397/12500000000000000000000",
+        "decimal": "0.13901423724942608443176"
+      },
+      "minimum_kw": {
+        "fraction": "1737677965617826055397/12500000000000000000000",
+        "decimal": "0.13901423724942608443176"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1737677965617826055397/12500000000000000000000",
+          "decimal": "0.13901423724942608443176"
+        }
+      }
+    },
+    "BF9_1": {
+      "power": "BF",
+      "work_lower_kw": {
+        "fraction": "2153630863682018303599/20000000000000000000000",
+        "decimal": "0.10768154318410091517995"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2153630863682018303599/20000000000000000000000",
+          "decimal": "0.10768154318410091517995"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BI1_1": {
+      "power": "BI",
+      "work_lower_kw": {
+        "fraction": "251929739941098313857/1953125000000000000000",
+        "decimal": "0.128988026849842336694784"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "251929739941098313857/1953125000000000000000",
+          "decimal": "0.128988026849842336694784"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BI2_1": {
+      "power": "BI",
+      "work_lower_kw": {
+        "fraction": "612436236752099063571/3125000000000000000000",
+        "decimal": "0.19597959576067170034272"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "612436236752099063571/3125000000000000000000",
+          "decimal": "0.19597959576067170034272"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BI3_1": {
+      "power": "BI",
+      "work_lower_kw": {
+        "fraction": "138070558543377129371791/1000000000000000000000000",
+        "decimal": "0.138070558543377129371791"
+      },
+      "minimum_kw": {
+        "fraction": "138070558543377129371791/1000000000000000000000000",
+        "decimal": "0.138070558543377129371791"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "138070558543377129371791/1000000000000000000000000",
+          "decimal": "0.138070558543377129371791"
+        }
+      }
+    },
+    "BI5_1": {
+      "power": "BI",
+      "work_lower_kw": {
+        "fraction": "11877052865392241201/125000000000000000000",
+        "decimal": "0.095016422923137929608"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "11877052865392241201/125000000000000000000",
+          "decimal": "0.095016422923137929608"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BI6_1": {
+      "power": "BI",
+      "work_lower_kw": {
+        "fraction": "10089691291793246162077/100000000000000000000000",
+        "decimal": "0.10089691291793246162077"
+      },
+      "minimum_kw": {
+        "fraction": "300111/5000000",
+        "decimal": "0.0600222"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "10089691291793246162077/100000000000000000000000",
+          "decimal": "0.10089691291793246162077"
+        },
+        "sleep_mode_3": {
+          "fraction": "300111/5000000",
+          "decimal": "0.0600222"
+        }
+      }
+    },
+    "BI7_1": {
+      "power": "BI",
+      "work_lower_kw": {
+        "fraction": "527406872558327992051/6250000000000000000000",
+        "decimal": "0.08438509960933247872816"
+      },
+      "minimum_kw": {
+        "fraction": "527406872558327992051/6250000000000000000000",
+        "decimal": "0.08438509960933247872816"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "527406872558327992051/6250000000000000000000",
+          "decimal": "0.08438509960933247872816"
+        }
+      }
+    },
+    "BK1_1": {
+      "power": "BK",
+      "work_lower_kw": {
+        "fraction": "2238756474637261030919/20000000000000000000000",
+        "decimal": "0.11193782373186305154595"
+      },
+      "minimum_kw": {
+        "fraction": "2238756474637261030919/20000000000000000000000",
+        "decimal": "0.11193782373186305154595"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2238756474637261030919/20000000000000000000000",
+          "decimal": "0.11193782373186305154595"
+        }
+      }
+    },
+    "BK2_1": {
+      "power": "BK",
+      "work_lower_kw": {
+        "fraction": "47325964365178500459/500000000000000000000",
+        "decimal": "0.094651928730357000918"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "47325964365178500459/500000000000000000000",
+          "decimal": "0.094651928730357000918"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BK3_1": {
+      "power": "BK",
+      "work_lower_kw": {
+        "fraction": "3397031891322043020957/31250000000000000000000",
+        "decimal": "0.108705020522305376670624"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "3397031891322043020957/31250000000000000000000",
+          "decimal": "0.108705020522305376670624"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BK4_1": {
+      "power": "BK",
+      "work_lower_kw": {
+        "fraction": "2895142790615867125997/20000000000000000000000",
+        "decimal": "0.14475713953079335629985"
+      },
+      "minimum_kw": {
+        "fraction": "2895142790615867125997/20000000000000000000000",
+        "decimal": "0.14475713953079335629985"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2895142790615867125997/20000000000000000000000",
+          "decimal": "0.14475713953079335629985"
+        }
+      }
+    },
+    "BK5_1": {
+      "power": "BK",
+      "work_lower_kw": {
+        "fraction": "2071885282772058031169/20000000000000000000000",
+        "decimal": "0.10359426413860290155845"
+      },
+      "minimum_kw": {
+        "fraction": "2071885282772058031169/20000000000000000000000",
+        "decimal": "0.10359426413860290155845"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "2071885282772058031169/20000000000000000000000",
+          "decimal": "0.10359426413860290155845"
+        }
+      }
+    },
+    "BK8_1": {
+      "power": "BK",
+      "work_lower_kw": {
+        "fraction": "9407553563548646497941/50000000000000000000000",
+        "decimal": "0.18815107127097292995882"
+      },
+      "minimum_kw": {
+        "fraction": "9407553563548646497941/50000000000000000000000",
+        "decimal": "0.18815107127097292995882"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "9407553563548646497941/50000000000000000000000",
+          "decimal": "0.18815107127097292995882"
+        }
+      }
+    },
+    "BK9_1": {
+      "power": "BK",
+      "work_lower_kw": {
+        "fraction": "14640787134646067458229/100000000000000000000000",
+        "decimal": "0.14640787134646067458229"
+      },
+      "minimum_kw": {
+        "fraction": "14640787134646067458229/100000000000000000000000",
+        "decimal": "0.14640787134646067458229"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "14640787134646067458229/100000000000000000000000",
+          "decimal": "0.14640787134646067458229"
+        }
+      }
+    },
+    "BK10_1": {
+      "power": "BK",
+      "work_lower_kw": {
+        "fraction": "8742765245217870016087/50000000000000000000000",
+        "decimal": "0.17485530490435740032174"
+      },
+      "minimum_kw": {
+        "fraction": "8742765245217870016087/50000000000000000000000",
+        "decimal": "0.17485530490435740032174"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "8742765245217870016087/50000000000000000000000",
+          "decimal": "0.17485530490435740032174"
+        }
+      }
+    },
+    "BK6_1": {
+      "power": "BK",
+      "work_lower_kw": {
+        "fraction": "1876813200417616808261/12500000000000000000000",
+        "decimal": "0.15014505603340934466088"
+      },
+      "minimum_kw": {
+        "fraction": "1876813200417616808261/12500000000000000000000",
+        "decimal": "0.15014505603340934466088"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "1876813200417616808261/12500000000000000000000",
+          "decimal": "0.15014505603340934466088"
+        }
+      }
+    },
+    "BK7_1": {
+      "power": "BK",
+      "work_lower_kw": {
+        "fraction": "243296197626443068670719/1000000000000000000000000",
+        "decimal": "0.243296197626443068670719"
+      },
+      "minimum_kw": {
+        "fraction": "59264061/1000000000",
+        "decimal": "0.059264061"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "243296197626443068670719/1000000000000000000000000",
+          "decimal": "0.243296197626443068670719"
+        },
+        "sleep_mode_3": {
+          "fraction": "59264061/1000000000",
+          "decimal": "0.059264061"
+        }
+      }
+    },
+    "BL10_1": {
+      "power": "BL",
+      "work_lower_kw": {
+        "fraction": "10076611721359834246531/50000000000000000000000",
+        "decimal": "0.20153223442719668493062"
+      },
+      "minimum_kw": {
+        "fraction": "10076611721359834246531/50000000000000000000000",
+        "decimal": "0.20153223442719668493062"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "10076611721359834246531/50000000000000000000000",
+          "decimal": "0.20153223442719668493062"
+        }
+      }
+    },
+    "BL4_1": {
+      "power": "BL",
+      "work_lower_kw": {
+        "fraction": "20960645680148294149611/100000000000000000000000",
+        "decimal": "0.20960645680148294149611"
+      },
+      "minimum_kw": {
+        "fraction": "20960645680148294149611/100000000000000000000000",
+        "decimal": "0.20960645680148294149611"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "20960645680148294149611/100000000000000000000000",
+          "decimal": "0.20960645680148294149611"
+        }
+      }
+    },
+    "BL5_1": {
+      "power": "BL",
+      "work_lower_kw": {
+        "fraction": "5018213702687735833653/25000000000000000000000",
+        "decimal": "0.20072854810750943334612"
+      },
+      "minimum_kw": {
+        "fraction": "5018213702687735833653/25000000000000000000000",
+        "decimal": "0.20072854810750943334612"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "5018213702687735833653/25000000000000000000000",
+          "decimal": "0.20072854810750943334612"
+        }
+      }
+    },
+    "BL6_1": {
+      "power": "BL",
+      "work_lower_kw": {
+        "fraction": "3213112996502512267973/15625000000000000000000",
+        "decimal": "0.205639231776160785150272"
+      },
+      "minimum_kw": {
+        "fraction": "16746263/200000000",
+        "decimal": "0.083731315"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "3213112996502512267973/15625000000000000000000",
+          "decimal": "0.205639231776160785150272"
+        },
+        "sleep_mode_3": {
+          "fraction": "16746263/200000000",
+          "decimal": "0.083731315"
+        }
+      }
+    },
+    "BL7_1": {
+      "power": "BL",
+      "work_lower_kw": {
+        "fraction": "208643415862048125321839/1000000000000000000000000",
+        "decimal": "0.208643415862048125321839"
+      },
+      "minimum_kw": {
+        "fraction": "208643415862048125321839/1000000000000000000000000",
+        "decimal": "0.208643415862048125321839"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "208643415862048125321839/1000000000000000000000000",
+          "decimal": "0.208643415862048125321839"
+        }
+      }
+    },
+    "BL8_1": {
+      "power": "BL",
+      "work_lower_kw": {
+        "fraction": "815325908674940980473/7812500000000000000000",
+        "decimal": "0.104361716310392445500544"
+      },
+      "minimum_kw": {
+        "fraction": "61796603/1000000000",
+        "decimal": "0.061796603"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "815325908674940980473/7812500000000000000000",
+          "decimal": "0.104361716310392445500544"
+        },
+        "sleep_mode_3": {
+          "fraction": "61796603/1000000000",
+          "decimal": "0.061796603"
+        }
+      }
+    },
+    "BL9_1": {
+      "power": "BL",
+      "work_lower_kw": {
+        "fraction": "6220409426657316573203/50000000000000000000000",
+        "decimal": "0.12440818853314633146406"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "6220409426657316573203/50000000000000000000000",
+          "decimal": "0.12440818853314633146406"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BM3_1": {
+      "power": "BM",
+      "work_lower_kw": {
+        "fraction": "4812126335167347010093/50000000000000000000000",
+        "decimal": "0.09624252670334694020186"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "4812126335167347010093/50000000000000000000000",
+          "decimal": "0.09624252670334694020186"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BM4_1": {
+      "power": "BM",
+      "work_lower_kw": {
+        "fraction": "214305108101457956049/1562500000000000000000",
+        "decimal": "0.13715526918493309187136"
+      },
+      "minimum_kw": {
+        "fraction": "60345259/1000000000",
+        "decimal": "0.060345259"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "214305108101457956049/1562500000000000000000",
+          "decimal": "0.13715526918493309187136"
+        },
+        "sleep_mode_3": {
+          "fraction": "60345259/1000000000",
+          "decimal": "0.060345259"
+        }
+      }
+    },
+    "BM5_1": {
+      "power": "BM",
+      "work_lower_kw": {
+        "fraction": "166401880654447305421/1250000000000000000000",
+        "decimal": "0.1331215045235578443368"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "166401880654447305421/1250000000000000000000",
+          "decimal": "0.1331215045235578443368"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BM6_1": {
+      "power": "BM",
+      "work_lower_kw": {
+        "fraction": "3046976821901547793591/25000000000000000000000",
+        "decimal": "0.12187907287606191174364"
+      },
+      "minimum_kw": {
+        "fraction": "61796603/1000000000",
+        "decimal": "0.061796603"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "3046976821901547793591/25000000000000000000000",
+          "decimal": "0.12187907287606191174364"
+        },
+        "sleep_mode_3": {
+          "fraction": "61796603/1000000000",
+          "decimal": "0.061796603"
+        }
+      }
+    },
+    "BM8_1": {
+      "power": "BM",
+      "work_lower_kw": {
+        "fraction": "497432151419639711543/5000000000000000000000",
+        "decimal": "0.0994864302839279423086"
+      },
+      "minimum_kw": {
+        "fraction": "1/100",
+        "decimal": "0.01"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "497432151419639711543/5000000000000000000000",
+          "decimal": "0.0994864302839279423086"
+        },
+        "sleep_mode_2": {
+          "fraction": "1/100",
+          "decimal": "0.01"
+        }
+      }
+    },
+    "BM9_1": {
+      "power": "BM",
+      "work_lower_kw": {
+        "fraction": "9828042281834993223/97656250000000000000",
+        "decimal": "0.10063915296599033060352"
+      },
+      "minimum_kw": {
+        "fraction": "61796603/1000000000",
+        "decimal": "0.061796603"
+      },
+      "relaxed_mode_costs_kw": {
+        "work_lower_bound": {
+          "fraction": "9828042281834993223/97656250000000000000",
+          "decimal": "0.10063915296599033060352"
+        },
+        "sleep_mode_3": {
+          "fraction": "61796603/1000000000",
+          "decimal": "0.061796603"
+        }
+      }
+    }
+  },
+  "relaxations": [
+    "PRB bounded for all nonnegative traffic; traffic may be arbitrarily large",
+    "Hardware may independently choose its least expensive legal mode at each interval",
+    "Sleep interval, group, transition, coverage and migration restrictions are relaxed",
+    "Working power requires only one hardware WORK",
+    "Battery unavailability tolerance is ignored, giving schedules more energy"
+  ],
+  "applicability_to_new_meeting_rules": "Unchanged battery, static, sleep and RRU/PRB coefficients; nonnegative traffic allowed to be arbitrarily large in this bound. Does not assume original traffic or signal thresholds."
+}

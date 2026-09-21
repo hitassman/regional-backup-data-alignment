@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+reports/
+prepared_data/
+data/
+cooperation_final_extract/
