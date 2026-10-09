@@ -1,0 +1,64 @@
+{
+  "version": "realcoord_current_2026-10-09",
+  "formal_data_source": "data_template + EP physical coordinates",
+  "region": {
+    "optimization_unique_site_count": 25,
+    "buffer_m": 100,
+    "new_grid_count": 731
+  },
+  "counts": {
+    "internal_cells": 260,
+    "decision_base_cells": 202,
+    "internal_non_base_cells": 58,
+    "external_cells": 34,
+    "power_sources": 25,
+    "rrus": 173
+  },
+  "table5": {
+    "donor_pool_size": 178,
+    "original_coefficients": 56,
+    "imputed": 146,
+    "actual_distinct_donors_used": 90,
+    "selection": {
+      "same_suffix": 145,
+      "same_band": 1,
+      "same_sector": 0,
+      "fallback": 0
+    },
+    "exact_tie": {
+      "target": "61690-54",
+      "chosen_donor": "26217-51"
+    },
+    "sha256": "1fc4a0a08957e4897b48a31e6063a6c88ba0c9302d914c018f37d84a7e255be2"
+  },
+  "files": {
+    "table_1_new_opt.csv": {
+      "rows": 260,
+      "sha256": "49203cffc58cf8eaec225d70f9191c56151de06d3e549dd54d8be19b1617143b"
+    },
+    "table_1_new_out.csv": {
+      "rows": 34,
+      "sha256": "da39cbb2c3afa0516c5e63239cbf1b8b939cf16ea5f49ac29627dc5d7e5983cb"
+    },
+    "table_2.csv": {
+      "rows": 25,
+      "sha256": "d8dfc261ff5d980a6399c6a81ab6fafc04c6538739f6c6e6b5768b883dee9fab"
+    },
+    "table_3.csv": {
+      "rows": 180136,
+      "sha256": "e465382261f136732356af2635a0ea3bf7f82e7f28bb0c45cb7492446153c1ba"
+    },
+    "table_4.csv": {
+      "rows": 34,
+      "sha256": "261772e36a0871f0752ef612b7dc70d96ccabefe40ddcbf932a5092715b94eaa"
+    },
+    "table_5.csv": {
+      "rows": 202,
+      "sha256": "1fc4a0a08957e4897b48a31e6063a6c88ba0c9302d914c018f37d84a7e255be2"
+    },
+    "table_6.csv": {
+      "rows": 173,
+      "sha256": "20fb95c1819969239ec0d9beb3e4f6576fefb0686755b04b2499dc7802b277fd"
+    }
+  }
+}
