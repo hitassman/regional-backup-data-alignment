@@ -1,0 +1,62 @@
+{
+  "dataset": {
+    "grids": 731,
+    "decision_base_cells": 202,
+    "internal_non_base_cells": 58,
+    "external_base_cells": 34,
+    "power_sources": 25,
+    "rrus": 173
+  },
+  "nonbase_transfer_t0": {
+    "total_nonbase_original_traffic_gb": 67.21027287483216,
+    "to_internal_decision_base_gb": 59.94468508908506,
+    "to_external_base_gb": 7.265587785747083,
+    "to_internal_share": 0.8918976597628456,
+    "to_external_share": 0.10810234023715422,
+    "internal_base_receivers_with_positive_migration": 194
+  },
+  "prb_t0": {
+    "zero_load_mean_percent": 3.351745908989123,
+    "original_load_mean_percent": 13.530867225320279,
+    "after_migration_mean_percent": 16.034451388077894,
+    "after_migration_max_percent": 104.04696227437034,
+    "after_migration_cells_gt80": 2,
+    "after_migration_cells_gt100": 1,
+    "mean_migration_prb_increase_pp": 2.5035841627576167,
+    "max_migration_prb_increase_pp": 48.873111888873034,
+    "max_prb_cell": "99054-32"
+  },
+  "battery_lifetime": {
+    "count": 25,
+    "min_h": 4.767032600363435,
+    "median_h": 8.82433151461471,
+    "mean_h": 10.26957885897054,
+    "max_h": 21.247596480001587,
+    "count_lt2": 0,
+    "count_2to4": 0,
+    "count_gt4": 25,
+    "top5_longest": [
+      {
+        "source": "AO",
+        "working_lifetime_h": 21.247596480001587
+      },
+      {
+        "source": "AQ",
+        "working_lifetime_h": 20.98562577558799
+      },
+      {
+        "source": "AF",
+        "working_lifetime_h": 19.915852621799246
+      },
+      {
+        "source": "AE",
+        "working_lifetime_h": 19.101175839069654
+      },
+      {
+        "source": "AM",
+        "working_lifetime_h": 17.969640176655638
+      }
+    ]
+  },
+  "model_note": "At t=0 internal non-base cells are inactive and their traffic is redistributed per grid to all active cells (internal decision base + external base), proportional to each active cell original traffic; RSRP threshold is not used for traffic migration. Raw PRB may exceed 100%; current formal validator retains full traffic and caps PRB to [0,100] only for power calculation, issuing a warning rather than declaring the slice infeasible."
+}
