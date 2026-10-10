@@ -33,7 +33,7 @@
 
 完整行数与 SHA-256 见 `alignment/current/manifest.json`。
 
-> **同步状态说明（2026-10-09）**：除 `table_3.csv` 外，其余当前正式文件已同步到本仓库。新版 `table_3.csv` 为 180,136 条记录、731 个 Grid，SHA-256 为 `e465382261f136732356af2635a0ea3bf7f82e7f28bb0c45cb7492446153c1ba`。当前 GitHub 连接器受大文件传输限制，仓库中的 `table_3.csv` 仍需单独完成一次大文件同步；在此之前请以 manifest 中的哈希为准，不要将仓库中的旧 `table_3.csv` 与本次其余 current 文件混用。
+> **同步状态（2026-10-10）**：`data/current/` 中的新版 `table_3.csv` 已同步，包含 180,136 条记录、731 个 Grid，SHA-256 为 `e465382261f136732356af2635a0ea3bf7f82e7f28bb0c45cb7492446153c1ba`。当前正式数据请以 `alignment/current/manifest.json` 为准。
 
 ## 当前已确认规则
 
