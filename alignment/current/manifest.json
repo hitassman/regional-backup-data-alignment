@@ -1,5 +1,5 @@
 {
-  "version": "realcoord_current_2026-10-09",
+  "version": "realcoord_current_2026-10-14_table2_recalibrated",
   "formal_data_source": "data_template + EP physical coordinates",
   "region": {
     "optimization_unique_site_count": 25,
@@ -42,7 +42,7 @@
     },
     "table_2.csv": {
       "rows": 25,
-      "sha256": "d8dfc261ff5d980a6399c6a81ab6fafc04c6538739f6c6e6b5768b883dee9fab"
+      "sha256": "884a0b13b0cc18031f59214ecb459fb294096fb9021463609849dd1a6303f6e4"
     },
     "table_3.csv": {
       "rows": 180136,
@@ -60,5 +60,25 @@
       "rows": 173,
       "sha256": "20fb95c1819969239ec0d9beb3e4f6576fefb0686755b04b2499dc7802b277fd"
     }
+  },
+  "battery_calibration": {
+    "date": "2026-10-13",
+    "basis": "Original Table 1 initial loads before non-base t=0 migration",
+    "physical_full_on_scope": {
+      "power_sources": 25,
+      "rrus": 191,
+      "cells": 291
+    },
+    "rule": "P_static=P_full_work/4; E_initial=4h*(P_full_work+P_static)",
+    "static_share_total": 0.2,
+    "full_on_reference_lifetime_h": 4,
+    "total_initial_kwh": 228.55560095,
+    "corrected_slope": {
+      "AY2_1/23811-33": 0.060185
+    },
+    "imputed_slope": {
+      "AO2_1/62739-14": 0.205138
+    },
+    "scope_warning": "The 173-RRU solver omits dynamic power of 18 RRUs included in 191-RRU calibration. 4h physical full-on does not imply 4h full-on in current 173-RRU solver."
   }
 }
