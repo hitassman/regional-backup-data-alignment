@@ -28,35 +28,47 @@
   },
   "battery_lifetime": {
     "count": 25,
-    "min_h": 4.767032600363435,
-    "median_h": 8.82433151461471,
-    "mean_h": 10.26957885897054,
-    "max_h": 21.247596480001587,
+    "min_h": 4.543006209192946,
+    "median_h": 8.138164093444697,
+    "mean_h": 8.54964937234888,
+    "max_h": 15.511569426816996,
     "count_lt2": 0,
     "count_2to4": 0,
     "count_gt4": 25,
     "top5_longest": [
       {
-        "source": "AO",
-        "working_lifetime_h": 21.247596480001587
-      },
-      {
-        "source": "AQ",
-        "working_lifetime_h": 20.98562577558799
-      },
-      {
-        "source": "AF",
-        "working_lifetime_h": 19.915852621799246
-      },
-      {
-        "source": "AE",
-        "working_lifetime_h": 19.101175839069654
-      },
-      {
         "source": "AM",
-        "working_lifetime_h": 17.969640176655638
+        "working_lifetime_h": 15.511569426816996
+      },
+      {
+        "source": "AD",
+        "working_lifetime_h": 14.113582010617403
+      },
+      {
+        "source": "AP",
+        "working_lifetime_h": 13.093964359657965
+      },
+      {
+        "source": "BM",
+        "working_lifetime_h": 11.367942721827292
+      },
+      {
+        "source": "AO",
+        "working_lifetime_h": 11.024243545074734
       }
-    ]
+    ],
+    "calculation": "旧 all_work/greedy/user 观测最低工作总功耗减去旧 Table2 静态功耗，再加新 Table2 静态功耗，并用新初始电量除以所得功率；没有重跑求解器",
+    "status": "fixed-trajectory-recalibration-only",
+    "scope_warning": "291小区/191RRU全开电量标定；工作功耗观测来自173RRU精简求解模型，18个排除RRU的动态耗电未被求解模型计入，不能视为191RRU物理续航或新调度结果"
   },
-  "model_note": "At t=0 internal non-base cells are inactive and their traffic is redistributed per grid to all active cells (internal decision base + external base), proportional to each active cell original traffic; RSRP threshold is not used for traffic migration. Raw PRB may exceed 100%; current formal validator retains full traffic and caps PRB to [0,100] only for power calculation, issuing a warning rather than declaring the slice infeasible."
+  "model_note": "At t=0 internal non-base cells are inactive and their traffic is redistributed per grid to all active cells (internal decision base + external base), proportional to each active cell original traffic; RSRP threshold is not used for traffic migration. Raw PRB may exceed 100%; current formal validator retains full traffic and caps PRB to [0,100] only for power calculation, issuing a warning rather than declaring the slice infeasible. 2026-10-14: 电池寿命分析为旧轨迹按新版 Table2 换算；291小区全开标定与173RRU动态模拟存在范围差异，旧轨迹未重新优化，不能当作当前新解的实验结果。",
+  "battery_calibration": {
+    "last_updated": "2026-10-14",
+    "table2_scope": "191 RRU / 291 physical cells (pre-outage all-on)",
+    "solver_scope": "173 RRU / 260 internal cells",
+    "full_on_hours": 4,
+    "static_fraction_of_total_full_on": 0.2,
+    "formula": "P_static=P_work/4; E_initial=4*(P_work+P_static)",
+    "total_initial_kwh": 228.55560095000004
+  }
 }
