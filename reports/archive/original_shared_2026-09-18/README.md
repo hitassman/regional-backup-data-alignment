@@ -55,9 +55,11 @@
 
 其中 `评估器.html` 可以下载后直接用浏览器打开，无需联网；但原包明确说明，它是**已计算日程的离线回放**，导入新 CSV 后重新评估仍需要配套计算工具。
 
-## 4. 当前仓库归档状态
+## 4. 当前仓库归档状态（2026-10-14核对）
 
 目前已经归档到 GitHub 的内容包括：
+
+- `评估器.html`、`schedule.csv`、`timeline.csv`（已确认仓库中存在）；
 
 - README 与原包说明；
 - `manifest.json`、`validation.json`；
@@ -68,15 +70,12 @@
 - `证据/search_audit.json`；
 - `证据/summary.json`。
 
-以下体积较大的原始文件仍需从原 ZIP **原样上传**到本目录：
+目前仍未在仓库中找到以下两项原始文件，需从原 ZIP **原样上传**后再认为完整：
 
-- `评估器.html`（3,531,858 bytes）
 - `evaluation.json`（3,480,276 bytes）
-- `schedule.csv`（23,034 bytes）
-- `timeline.csv`（80,448 bytes）
 - `证据/exact_upper_bound.json`（125,598 bytes）
 
-上传完成后，本目录即可完整还原原离线回放包的核心内容。
+这两份文件补齐后，本目录才可较完整地还原原离线回放包的核心内容；其他文件仍需按原始manifest核验字节与哈希。
 
 ## 5. 源代码说明
 
