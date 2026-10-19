@@ -21,5 +21,24 @@
     "证据\\search_audit.json": "d87bcfbd0c28ccae227685c47d75929d63b909ce5fb670bdb667cedbd2c0065b",
     "证据\\summary.json": "53223bc663072004bb42e365efdad30e9021f7b8850494e11ba6ef9b373ed817",
     "评估器.html": "80e5a3e61cf86473724cd0fb6dd4fa274c0949fecddf1f9a345be164a8bc79e6"
+  },
+  "reconstruction": {
+    "evaluation.json": {
+      "status": "restored_exact_from_embedded_evaluator_payload",
+      "path": "evaluation.json",
+      "sha256": "7638343aa6d5128975cfa2d67abbfa58babdc0244437cf99a05888f989031c52",
+      "bytes": 3480276,
+      "matches_original_manifest_sha256": true,
+      "source": "The JSON payload inside the script element id=evaluationData in 评估器.html was extracted verbatim; SHA-256 and byte length match the original manifest."
+    },
+    "证据/exact_upper_bound.json": {
+      "status": "original_not_recovered_reconstruction_available",
+      "expected_original_sha256": "ce2ce24a0e3dca7ecb04d46e53df13c9389cacaac1106be30fc9859f9f448494",
+      "expected_original_bytes": 125598,
+      "reconstructed_path": "证据/exact_upper_bound_reconstructed_2026-10-19.json",
+      "reconstructed_sha256": "2d1ad67375163970da6b96811ad96d5a37c76320a15a617f460b4d7e577449c6",
+      "byte_identical_to_original": false,
+      "method": "Recomputed exact per-source L_p/R_p lower bounds from frozen Table 1/2/5/6 at upstream commit 54f10dc7ff4926bc9b77132813420fd77d8738b0, cross-checked all L_p values against archived search_audit.json and BM R_p against 888分钟最优性证明.md. The reconstructed summary is intentionally stored under a different filename."
+    }
   }
 }
