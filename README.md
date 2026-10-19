@@ -98,9 +98,9 @@
 
 为避免把“物理上仍工作的设备”误当成不存在，新增以下**补充输入与对照结果**：
 
-- `data/current/table_6_uncontrolled_load.csv`：18 台优化范围外 RRU + 8 个范围外载波，共 26 条记录；RRU 工作功耗合计 **3.48202447 kW**，额外载波功耗合计 **0.34695319 kW**。
-- `analysis/current/uncontrolled_load_power_calibration_audit.csv`：逐电源比较新版 Table 2 全开标定功率与精简求解模型加入 overlay 后的功率。
-- `analysis/current/uncontrolled_load_baseline_comparison.csv`：在原版宽松 PRB 规则下，固定旧策略轨迹并加入范围外负载后的基线对照。
+- `experiments/physical_scope_overlay/table_6_uncontrolled_load.csv`：18 台优化范围外 RRU + 8 个范围外载波，共 26 条记录；RRU 工作功耗合计 **3.48202447 kW**，额外载波功耗合计 **0.34695319 kW**。
+- `experiments/physical_scope_overlay/full_on_calibration_gap.csv`：逐电源比较新版 Table 2 全开标定功率与精简求解模型加入 overlay 后的功率。
+- `experiments/physical_scope_overlay/scope_comparison_results.csv`：在原版宽松 PRB 规则下，加入范围外负载后的基线对照；逐小区依据见 `experiments/physical_scope_overlay/uncontrolled_load_audit.csv`，代码补丁见 `experiments/physical_scope_overlay/solver_overlay.patch`。
 
 | 策略 | 不计范围外负载 | 计入范围外负载 | 变化 |
 |---|---:|---:|---:|
@@ -113,7 +113,7 @@
 
 ## 历史结果归档
 
-阶段性求解结果、离线回放和历史材料仍放在 `reports/archive/`，只作为历史追踪，不代表当前 `data/current/`。
+阶段性求解结果、离线回放和历史材料仍放在 `reports/archive/`，只作为历史追踪，不代表当前 `data/current/`。2026-10-19 已从 `评估器.html` 原样恢复并核验 `evaluation.json`；原始 `exact_upper_bound.json` 未找到，另存了可复算的 `exact_upper_bound_reconstructed_2026-10-19.json`，状态说明见 [历史归档 README](reports/archive/original_shared_2026-09-18/README.md)。
 
 工作目录不再通过 `v2/v3/final2` 等重复目录维护版本；当前数据只保留一套 `current`，版本回退依赖 Git 历史。
 
