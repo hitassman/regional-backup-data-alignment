@@ -36,9 +36,10 @@
       "expected_original_sha256": "ce2ce24a0e3dca7ecb04d46e53df13c9389cacaac1106be30fc9859f9f448494",
       "expected_original_bytes": 125598,
       "reconstructed_path": "证据/exact_upper_bound_reconstructed_2026-10-19.json",
-      "reconstructed_sha256": "2d1ad67375163970da6b96811ad96d5a37c76320a15a617f460b4d7e577449c6",
+      "reconstructed_sha256": "0d84b211477ff3ef83e00e35142cef9457981d839116147316b2010b499fe39f",
       "byte_identical_to_original": false,
-      "method": "Recomputed exact per-source L_p/R_p lower bounds from frozen Table 1/2/5/6 at upstream commit 54f10dc7ff4926bc9b77132813420fd77d8738b0, cross-checked all L_p values against archived search_audit.json and BM R_p against 888分钟最优性证明.md. The reconstructed summary is intentionally stored under a different filename."
+      "method": "Recomputed exact per-source L_p/R_p lower bounds from frozen Table 1/2/5/6 at upstream commit 54f10dc7ff4926bc9b77132813420fd77d8738b0, cross-checked all L_p values against archived search_audit.json and BM R_p against 888分钟最优性证明.md. The reconstructed summary is intentionally stored under a different filename.",
+      "reconstructed_bytes": 20704
     }
   }
 }
