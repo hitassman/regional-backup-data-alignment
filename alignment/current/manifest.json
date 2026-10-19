@@ -80,5 +80,25 @@
       "AO2_1/62739-14": 0.205138
     },
     "scope_warning": "The 173-RRU solver omits dynamic power of 18 RRUs included in 191-RRU calibration. 4h physical full-on does not imply 4h full-on in current 173-RRU solver."
+  },
+  "supplemental_power_overlay": {
+    "date": "2026-10-19",
+    "status": "audit_only_not_integrated_into_solver",
+    "file": "data/current/table_6_uncontrolled_load.csv",
+    "records": 26,
+    "uncontrolled_rrus": 18,
+    "uncontrolled_carriers": 8,
+    "rru_work_power_sum_kw": 3.48202447,
+    "carrier_incremental_power_sum_kw": 0.34695319,
+    "audit_files": [
+      "analysis/current/uncontrolled_load_power_calibration_audit.csv",
+      "analysis/current/uncontrolled_load_baseline_comparison.csv"
+    ],
+    "limitations": [
+      "The overlay has not been integrated into the formal solver/validator entry points.",
+      "Power calibration still differs materially for some power sources; review audit CSV before treating as physical closure.",
+      "The baseline comparison uses the legacy relaxed-PRB rule; raw PRB can exceed 100%.",
+      "These are overlay sensitivity results on existing schedules, not newly optimized solutions."
+    ]
   }
 }
