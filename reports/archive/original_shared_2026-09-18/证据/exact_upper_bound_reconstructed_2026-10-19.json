@@ -586,11 +586,11 @@
     },
     "required_energy_for_889_minutes_kwh": {
       "exact": "2110678973959081086973/146484375000000000000",
-      "decimal": "14.408901795560659"
+      "decimal": "14.408901795560660220"
     },
     "energy_excess_over_initial_kwh": {
       "exact": "1303973959081086973/146484375000000000000",
-      "decimal": "0.008901795560660"
+      "decimal": "0.008901795560660220"
     },
     "inequality": "E_BM >= (889*L_BM + 40*(R_BM-L_BM))/60",
     "conclusion": "Required BM energy exceeds 14.4 kWh, so minute 889 is infeasible under the frozen original rules."
