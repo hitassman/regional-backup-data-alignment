@@ -98,6 +98,8 @@
 
 为避免把“物理上仍工作的设备”误当成不存在，新增以下**补充输入与对照结果**：
 
+实验说明、补丁、审计和文件哈希见 [物理供电范围补充实验 README](experiments/physical_scope_overlay/README.md) 与 [实验 manifest](experiments/physical_scope_overlay/manifest.json)。完整可运行包另存于项目 Library。
+
 - `experiments/physical_scope_overlay/table_6_uncontrolled_load.csv`：18 台优化范围外 RRU + 8 个范围外载波，共 26 条记录；RRU 工作功耗合计 **3.48202447 kW**，额外载波功耗合计 **0.34695319 kW**。
 - `experiments/physical_scope_overlay/full_on_calibration_gap.csv`：逐电源比较新版 Table 2 全开标定功率与精简求解模型加入 overlay 后的功率。
 - `experiments/physical_scope_overlay/scope_comparison_results.csv`：在原版宽松 PRB 规则下，加入范围外负载后的基线对照；逐小区依据见 `experiments/physical_scope_overlay/uncontrolled_load_audit.csv`，代码补丁见 `experiments/physical_scope_overlay/solver_overlay.patch`。
