@@ -47,13 +47,13 @@
 - PRB>80%: 2 个
 - PRB>100%: 1 个
 
-注意：当前正式模型允许原始PRB超过100%，不因此直接终止；保留完整流量，功耗计算时仅把PRB截断到100%，validator给warning。这个规则建议在发给甲方的说明中明确写出。
+正式模型硬约束为工作基础小区原始PRB≤250%；原始PRB超过100%但不超过250%时仍可行，功耗计算将PRB截断到100%；原始PRB超过250%则不可行。不设置最少工作电源数量约束。完整规则见 docs/最终MILP约束规格.md。
 
 ## 5. 范围外负载 overlay 对照（2026-10-19）
 
 已上传独立补充文件：
-- `data/current/table_6_uncontrolled_load.csv`：18 台不受控 RRU、8 个不受控载波。
+- `experiments/physical_scope_overlay/table_6_uncontrolled_load.csv`：历史补充实验中的18台范围外 RRU、8个额外载波；不属于正式输入。
 - `uncontrolled_load_power_calibration_audit.csv`：逐电源功率核对。
 - `uncontrolled_load_baseline_comparison.csv`：旧策略轨迹加入固定范围外负载后的续航对照。
 
-旧模型基线对照：All Work 5.25→4.75 h；Greedy 13.50→10.50 h；User Solver 13.00→10.50 h；Open Nothing 7.50→7.50 h。此处为**对既有策略/轨迹加 overlay 的敏感性结果**，不是重新优化后的策略。overlay 仍未集成到正式 solver 入口；原始 PRB 仍严重超过 100%，不能据此称为满足 PRB 硬约束。逐电源全开功率与 Table 2 仍有差异，完整物理闭合尚未完成。
+旧模型基线对照：All Work 5.25→4.75 h；Greedy 13.50→10.50 h；User Solver 13.00→10.50 h；Open Nothing 7.50→7.50 h。此处为**对既有策略/轨迹加 overlay 的历史敏感性结果**，不是重新优化后的策略。overlay 仍未集成到正式 solver 入口；Greedy 历史轨迹最大原始 PRB 为 1228.847%，超过当前正式模型的250%硬上限，不能作为当前约束下的可行调度。逐电源全开功率与 Table 2 仍有差异，完整物理闭合尚未完成。
