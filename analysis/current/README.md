@@ -48,3 +48,12 @@
 - PRB>100%: 1 个
 
 注意：当前正式模型允许原始PRB超过100%，不因此直接终止；保留完整流量，功耗计算时仅把PRB截断到100%，validator给warning。这个规则建议在发给甲方的说明中明确写出。
+
+## 5. 范围外负载 overlay 对照（2026-10-19）
+
+已上传独立补充文件：
+- `data/current/table_6_uncontrolled_load.csv`：18 台不受控 RRU、8 个不受控载波。
+- `uncontrolled_load_power_calibration_audit.csv`：逐电源功率核对。
+- `uncontrolled_load_baseline_comparison.csv`：旧策略轨迹加入固定范围外负载后的续航对照。
+
+旧模型基线对照：All Work 5.25→4.75 h；Greedy 13.50→10.50 h；User Solver 13.00→10.50 h；Open Nothing 7.50→7.50 h。此处为**对既有策略/轨迹加 overlay 的敏感性结果**，不是重新优化后的策略。overlay 仍未集成到正式 solver 入口；原始 PRB 仍严重超过 100%，不能据此称为满足 PRB 硬约束。逐电源全开功率与 Table 2 仍有差异，完整物理闭合尚未完成。
