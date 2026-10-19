@@ -1,0 +1,67 @@
+{
+  "model_rrus": 173,
+  "physical_rrus": 191,
+  "uncontrolled_rru_count": 18,
+  "unmodeled_cells_total": 31,
+  "uncontrolled_rru_cell_count": 23,
+  "extra_cells_on_controlled_rru_count": 8,
+  "total_uncontrolled_rru_kw": 3.48202447,
+  "total_extra_carrier_kw_when_controlled_rru_working": 0.34695319,
+  "by_source": {
+    "AC": {
+      "uncontrolled_rru_kw": 0.0,
+      "uncontrolled_carrier_kw_if_rru_working": 0.02454528
+    },
+    "AE": {
+      "uncontrolled_rru_kw": 0.39746824999999997,
+      "uncontrolled_carrier_kw_if_rru_working": 0.07811588
+    },
+    "AF": {
+      "uncontrolled_rru_kw": 0.13202344,
+      "uncontrolled_carrier_kw_if_rru_working": 0.0
+    },
+    "AJ": {
+      "uncontrolled_rru_kw": 0.17265486,
+      "uncontrolled_carrier_kw_if_rru_working": 0.0
+    },
+    "AK": {
+      "uncontrolled_rru_kw": 0.0,
+      "uncontrolled_carrier_kw_if_rru_working": 0.04859486
+    },
+    "AM": {
+      "uncontrolled_rru_kw": 0.5006747,
+      "uncontrolled_carrier_kw_if_rru_working": 0.058541170000000003
+    },
+    "AO": {
+      "uncontrolled_rru_kw": 0.0,
+      "uncontrolled_carrier_kw_if_rru_working": 0.09110144
+    },
+    "AR": {
+      "uncontrolled_rru_kw": 0.2775459,
+      "uncontrolled_carrier_kw_if_rru_working": 0.0
+    },
+    "BE": {
+      "uncontrolled_rru_kw": 0.49607426,
+      "uncontrolled_carrier_kw_if_rru_working": 0.0
+    },
+    "BI": {
+      "uncontrolled_rru_kw": 0.19476217,
+      "uncontrolled_carrier_kw_if_rru_working": 0.0
+    },
+    "BM": {
+      "uncontrolled_rru_kw": 1.31082089,
+      "uncontrolled_carrier_kw_if_rru_working": 0.04605456
+    }
+  },
+  "slope_corrections": {
+    "AY2_1/23811-33": 0.060185,
+    "AO1_1/62739-13": 0.046171,
+    "AO2_1/62739-14": 0.205138
+  },
+  "assumptions": [
+    "18 out-of-scope RRUs remain working throughout; their intercept and all physical carrier load terms are added to their power source every step.",
+    "8 omitted carriers on controlled RRUs contribute their initial-load slope power only while that RRU is in WORK and not carrier-off.",
+    "No static power is added in this overlay; Table 2 already contains full-network static power.",
+    "This overlay does not force solver full-on power to equal the Table 1 battery calibration because modeled cells use Table 3/5 traffic-derived PRB and those values differ from Table 1 initial loads."
+  ]
+}
