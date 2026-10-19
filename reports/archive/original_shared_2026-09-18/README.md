@@ -73,8 +73,8 @@
 ### 归档恢复状态（2026-10-19）
 
 - **`evaluation.json` 已恢复原始内容**：从 `评估器.html` 中的 `script#evaluationData` 原样提取，字节数 **3,480,276**，SHA-256 与原始 manifest 完全一致（`7638343aa6d5128975cfa2d67abbfa58babdc0244437cf99a05888f989031c52`）。
-- 原始 `证据/exact_upper_bound.json` 仍未从原 ZIP 或 Git 历史中找到。为避免伪装成原件，未占用原路径；已新增 `证据/exact_upper_bound_reconstructed_2026-10-19.json`，从冻结的 Table 1/2/5/6、归档搜索审计和最优性证明重算 25 个电源的精确 (L_p/R_p) 下界，并核对 BM 的临界不等式。重建文件 SHA-256：`2d1ad67375163970da6b96811ad96d5a37c76320a15a617f460b4d7e577449c6`。
-- 重建文件不是原始 `exact_upper_bound.json` 的逐字节副本；原始预期哈希仍保留在 manifest 的 `files` 清单中，恢复/重建状态记录在 `manifest.reconstruction`。
+- 原始 `证据/exact_upper_bound.json` 仍未从原 ZIP 或 Git 历史中找到。为避免伪装成原件，未占用原路径；已新增 `证据/exact_upper_bound_reconstructed_2026-10-19.json`，从冻结的 Table 1/2/5/6、归档搜索审计和最优性证明重算 25 个电源的精确 (L_p/R_p) 下界，并核对 BM 的临界不等式。重建文件 SHA-256：`0d84b211477ff3ef83e00e35142cef9457981d839116147316b2010b499fe39f`。
+- 重建文件为 20,704 bytes，不是原始 `exact_upper_bound.json` 的逐字节副本；原始预期哈希仍保留在 manifest 的 `files` 清单中，恢复/重建状态记录在 `manifest.reconstruction`。
 - 因此，历史归档的评估数据已完整恢复；精确上界证据目前是**可复算的重建摘要**，但原始 125,598-byte 证据文件仍待原 ZIP 提供后才能逐字节恢复。
 
 ## 5. 源代码说明
