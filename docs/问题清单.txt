@@ -1,6 +1,6 @@
 当前数据问题与规则口径清单
 ========================
-更新日期：2026-10-14
+更新日期：2026-10-19
 
 一、已处理数据问题
 ----------------
@@ -33,17 +33,18 @@
 
 [进行中] 范围外设备功耗 overlay（2026-10-19）
 
-已完成：
-- 新增 data/current/table_6_uncontrolled_load.csv：18 台范围外 RRU 与 8 个范围外载波；
-- 新增 analysis/current/uncontrolled_load_power_calibration_audit.csv；
-- 新增 analysis/current/uncontrolled_load_baseline_comparison.csv；
-- 旧策略轨迹加 overlay 后：All Work 4.75 h、Greedy 10.50 h、User Solver 10.50 h、Open Nothing 7.50 h。
+已完成独立补充实验：
+- 补充输入位于 `experiments/physical_scope_overlay/table_6_uncontrolled_load.csv`，**不在** `data/current/`，不改变正式 Table 6；
+- 18 台范围外 RRU 的固定工作功耗合计 3.48202447 kW；另有 8 个物理载波在父 RRU 工作时增加 0.34695319 kW；
+- 补丁位于 `experiments/physical_scope_overlay/solver_overlay.patch`，包括数据读取、功耗计算与工作电源计数；完整可运行源码快照、输入和结果包保存在项目 Library；
+- overlay 版独立 Validator 通过；5 项 overlay 单元测试通过；
+- 同一新版 Table 2 下，旧策略对照：All Work 5.25→4.75 h、Greedy 13.50→10.50 h、User Solver 13.00→10.50 h、Open Nothing 7.50→7.50 h。
 
 仍未完成：
-- overlay 目前是独立审计/对照文件，尚未接入正式 solver 与独立 Validator；
-- Greedy overlay 最大原始 PRB 仍为 1228.847%，并不满足 PRB≤100 的硬约束；
-- 部分电源的 overlay 全开功率与 Table 2 标定功率存在明显偏差，必须先核对每台 RRU 的负荷项，不能把当前 overlay 视为完整物理功耗闭合；
-- 191 RRU/291小区的物理电池标定与173 RRU求解模型范围仍不一致。
+- overlay 已在独立源码快照中实现并验证，但**尚未合并进正式求解器代码**；
+- Greedy overlay 最大原始 PRB 仍为 1228.847%，不满足 PRB≤100 的硬约束；这组结果只属于旧版 PRB 宽松模型；
+- 加入范围外负载后，求解器全工作首片功率为 47.63644457 kW，而新版 Table 2 的全站标定功率为 57.13890024 kW，仍低约 16.63%。这来自 Table 1 初始负荷与 Table 3/5 业务流量 PRB 的口径差异，尚未解决；
+- 因此已修正“漏计 18 台 RRU 与 8 个载波”的设备范围问题，但尚未完成完整物理功耗闭合；不能宣称求解器全开恰好续航 4 小时。
 
 
 二、已确认规则口径
