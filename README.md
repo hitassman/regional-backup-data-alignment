@@ -56,7 +56,9 @@
 - 同一 Grid 内，迁移流量按仍在线基础小区的原始流量比例分配；权重全为 0 时等分；
 - 外部小区不可控，按 Table 4 给定时刻掉电；
 - Table 5 的 PRB 结果为百分比，进入 Table 6 功耗公式前除以 100；
-- “工作电源”要求电源仍有电且名下存在至少一个实际工作的 RRU；系统要求至少 6 个工作电源。
+- 正式硬约束为工作基础小区的原始 PRB 不超过 250%；功耗计算仍将 PRB 截断到 0%–100%；
+- 不设置最少工作电源数量约束；电源耗尽仍会使所属设备退出工作；
+- 完整规则见 [最终 MILP 约束规格](docs/最终MILP约束规格.md)。
 
 ## 真实坐标重建审计
 
@@ -102,7 +104,7 @@
 
 - `experiments/physical_scope_overlay/table_6_uncontrolled_load.csv`：18 台优化范围外 RRU + 8 个范围外载波，共 26 条记录；RRU 工作功耗合计 **3.48202447 kW**，额外载波功耗合计 **0.34695319 kW**。
 - `experiments/physical_scope_overlay/full_on_calibration_gap.csv`：逐电源比较新版 Table 2 全开标定功率与精简求解模型加入 overlay 后的功率。
-- `experiments/physical_scope_overlay/scope_comparison_results.csv`：在原版宽松 PRB 规则下，加入范围外负载后的基线对照；逐小区依据见 `experiments/physical_scope_overlay/uncontrolled_load_audit.csv`，代码补丁见 `experiments/physical_scope_overlay/solver_overlay.patch`。
+- `experiments/physical_scope_overlay/scope_comparison_results.csv`：历史调度轨迹加入范围外负载后的对照（仅作历史敏感性分析）；逐小区依据见 `experiments/physical_scope_overlay/uncontrolled_load_audit.csv`，代码补丁见 `experiments/physical_scope_overlay/solver_overlay.patch`。
 
 | 策略 | 不计范围外负载 | 计入范围外负载 | 变化 |
 |---|---:|---:|---:|
@@ -111,7 +113,7 @@
 | User Solver | 13.00 h | 10.50 h | -2.50 h |
 | Open Nothing | 7.50 h | 7.50 h | 0 h |
 
-**使用限制：** 这些结果是 overlay 对照，不表示 overlay 已经集成进正式 solver，也不是新求解出的策略。PRB 最大值仍超过 100%（Greedy overlay 最大原始 PRB 为 1228.847%），所以只能用于旧版宽松 PRB 模型下的功耗敏感性分析，不能作为满足 PRB 硬约束的可行结果。功率审计中部分电源与 Table 2 全开功率仍有明显偏差，正式采用前需要统一各 RRU 的负荷状态与截距/载波项，不能直接宣称已完成全站功率闭合。
+**使用限制：** 这些结果是历史 overlay 对照，不表示 overlay 已经集成进正式 solver，也不是新求解出的策略。Greedy overlay 最大原始 PRB 为 1228.847%，超过当前正式模型的 250% 硬上限，因此这些轨迹不能作为当前正式约束下的可行调度。功率审计中部分电源与 Table 2 全开功率仍有明显偏差，正式采用前需要统一各 RRU 的负荷状态与截距/载波项，不能直接宣称已完成全站功率闭合。
 
 ## 历史结果归档
 
