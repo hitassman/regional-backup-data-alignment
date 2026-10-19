@@ -94,6 +94,23 @@
 
 电池容量已按上述规则更新。`analysis/current/` 中的电池寿命数据，是用新版 Table 2 对**旧调度轨迹记录的最低功耗**进行换算，**没有重新运行求解器**，且不包括被排除的 18 个 RRU 的动态耗电；它不是新的优化结果或 191 RRU 完整网络续航。流量迁移和 PRB 统计不受此次 Table 2 改动影响。
 
+## 范围外负载补充（2026-10-19，独立 overlay 审计）
+
+为避免把“物理上仍工作的设备”误当成不存在，新增以下**补充输入与对照结果**：
+
+- `data/current/table_6_uncontrolled_load.csv`：18 台优化范围外 RRU + 8 个范围外载波，共 26 条记录；RRU 工作功耗合计 **3.48202447 kW**，额外载波功耗合计 **0.34695319 kW**。
+- `analysis/current/uncontrolled_load_power_calibration_audit.csv`：逐电源比较新版 Table 2 全开标定功率与精简求解模型加入 overlay 后的功率。
+- `analysis/current/uncontrolled_load_baseline_comparison.csv`：在原版宽松 PRB 规则下，固定旧策略轨迹并加入范围外负载后的基线对照。
+
+| 策略 | 不计范围外负载 | 计入范围外负载 | 变化 |
+|---|---:|---:|---:|
+| All Work | 5.25 h | 4.75 h | -0.50 h |
+| Greedy | 13.50 h | 10.50 h | -3.00 h |
+| User Solver | 13.00 h | 10.50 h | -2.50 h |
+| Open Nothing | 7.50 h | 7.50 h | 0 h |
+
+**使用限制：** 这些结果是 overlay 对照，不表示 overlay 已经集成进正式 solver，也不是新求解出的策略。PRB 最大值仍超过 100%（Greedy overlay 最大原始 PRB 为 1228.847%），所以只能用于旧版宽松 PRB 模型下的功耗敏感性分析，不能作为满足 PRB 硬约束的可行结果。功率审计中部分电源与 Table 2 全开功率仍有明显偏差，正式采用前需要统一各 RRU 的负荷状态与截距/载波项，不能直接宣称已完成全站功率闭合。
+
 ## 历史结果归档
 
 阶段性求解结果、离线回放和历史材料仍放在 `reports/archive/`，只作为历史追踪，不代表当前 `data/current/`。
