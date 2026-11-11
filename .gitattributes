@@ -1,0 +1,6 @@
+data/current/*.csv -text
+src/** -text
+main.py -text
+manifest.json -text
+tests/** -text
+provenance/20261111/** -text

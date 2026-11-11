@@ -1,0 +1,22 @@
+{
+  "status": "verified_feasible",
+  "task": 2,
+  "cap": 300,
+  "budget_seconds": 2.0,
+  "minutes": 242.70767204999999,
+  "highest_prb": 274.110932058,
+  "terminal_prb": 434.471155497,
+  "termination": "prb_cap_exceeded",
+  "max_unallocated_gb": 0.0,
+  "independent_pass": true,
+  "search_wall_seconds": 2.004417599993758,
+  "data_loading_seconds": 1.0032591000053799,
+  "engine_initialization_seconds": 0.009015799994813278,
+  "process_setup_seconds": 1.392703999998048,
+  "final_validation_seconds": 2.2453369999930146,
+  "validation_data_loading_seconds": 1.5465709999989485,
+  "export_seconds": 0.0318976000053226,
+  "end_to_end_seconds": 7.274323700003151,
+  "worker_error": null,
+  "actions": 130
+}

@@ -1,104 +1,47 @@
 {
-  "version": "realcoord_current_2026-10-14_table2_recalibrated",
-  "formal_data_source": "data_template + EP physical coordinates",
-  "region": {
-    "optimization_unique_site_count": 25,
-    "buffer_m": 100,
-    "new_grid_count": 731
+  "model": "2026-11-11 direct real traffic; frozen Grid conservation; max-RSRP all-zero fallback",
+  "scope": {
+    "inside_cells": 260,
+    "base_cells": 202,
+    "nonbase_cells": 58,
+    "rru": 173,
+    "power": 25,
+    "grid": 731,
+    "grid_cell_relations": 159828
   },
-  "counts": {
-    "internal_cells": 260,
-    "decision_base_cells": 202,
-    "internal_non_base_cells": 58,
-    "external_cells": 34,
-    "power_sources": 25,
-    "rrus": 173
+  "sources": {
+    "table1_sha256": "e83d212cc2e998bc9d4c0546ed7757e22d01ef60c70548fd62396c73bd6a7b69",
+    "table5_sha256": "6e9b856a8d0640777640309388985349ff34796e508f64a68fc0dc9bdabf0595",
+    "historical_archive_sha256": "1e81bbe6e44233c8485f7ed30db8388a176246c291333831ed7e24bc4c5d13cf"
   },
-  "table5": {
-    "donor_pool_size": 178,
-    "original_coefficients": 56,
-    "imputed": 146,
-    "actual_distinct_donors_used": 90,
-    "selection": {
-      "same_suffix": 145,
-      "same_band": 1,
-      "same_sector": 0,
-      "fallback": 0
-    },
-    "exact_tie": {
-      "target": "61690-54",
-      "chosen_donor": "26217-51"
-    },
-    "sha256": "1fc4a0a08957e4897b48a31e6063a6c88ba0c9302d914c018f37d84a7e255be2"
-  },
-  "files": {
-    "table_1_new_opt.csv": {
-      "rows": 260,
-      "sha256": "49203cffc58cf8eaec225d70f9191c56151de06d3e549dd54d8be19b1617143b"
-    },
-    "table_1_new_out.csv": {
-      "rows": 34,
-      "sha256": "da39cbb2c3afa0516c5e63239cbf1b8b939cf16ea5f49ac29627dc5d7e5983cb"
-    },
-    "table_2.csv": {
-      "rows": 25,
-      "sha256": "884a0b13b0cc18031f59214ecb459fb294096fb9021463609849dd1a6303f6e4"
-    },
-    "table_3.csv": {
-      "rows": 180136,
-      "sha256": "e465382261f136732356af2635a0ea3bf7f82e7f28bb0c45cb7492446153c1ba"
-    },
-    "table_4.csv": {
-      "rows": 34,
-      "sha256": "261772e36a0871f0752ef612b7dc70d96ccabefe40ddcbf932a5092715b94eaa"
-    },
-    "table_5.csv": {
-      "rows": 202,
-      "sha256": "1fc4a0a08957e4897b48a31e6063a6c88ba0c9302d914c018f37d84a7e255be2"
-    },
-    "table_6.csv": {
-      "rows": 173,
-      "sha256": "20fb95c1819969239ec0d9beb3e4f6576fefb0686755b04b2499dc7802b277fd"
-    }
-  },
-  "battery_calibration": {
-    "date": "2026-10-13",
-    "basis": "Original Table 1 initial loads before non-base t=0 migration",
-    "physical_full_on_scope": {
-      "power_sources": 25,
-      "rrus": 191,
-      "cells": 291
-    },
-    "rule": "P_static=P_full_work/4; E_initial=4h*(P_full_work+P_static)",
-    "static_share_total": 0.2,
-    "full_on_reference_lifetime_h": 4,
-    "total_initial_kwh": 228.55560095,
-    "corrected_slope": {
-      "AY2_1/23811-33": 0.060185
-    },
-    "imputed_slope": {
-      "AO2_1/62739-14": 0.205138
-    },
-    "scope_warning": "The 173-RRU solver omits dynamic power of 18 RRUs included in 191-RRU calibration. 4h physical full-on does not imply 4h full-on in current 173-RRU solver."
-  },
-  "supplemental_power_overlay": {
-    "date": "2026-10-19",
-    "status": "audit_only_not_integrated_into_solver",
-    "file": "data/current/table_6_uncontrolled_load.csv",
-    "records": 26,
-    "uncontrolled_rrus": 18,
-    "uncontrolled_carriers": 8,
-    "rru_work_power_sum_kw": 3.48202447,
-    "carrier_incremental_power_sum_kw": 0.34695319,
-    "audit_files": [
-      "analysis/current/uncontrolled_load_power_calibration_audit.csv",
-      "analysis/current/uncontrolled_load_baseline_comparison.csv"
+  "flow": {
+    "initial_real_gb": 3549.434377257,
+    "nonbase_initial_gb": 720.2158327170004,
+    "frozen_grid_demand_gb": 3549.434377257,
+    "cells_without_positive_table3_samples": [
+      "60569-53",
+      "60570-12",
+      "60570-32",
+      "60570-82",
+      "61690-54",
+      "62506-51",
+      "63233-53",
+      "64725-51"
     ],
-    "limitations": [
-      "The overlay has not been integrated into the formal solver/validator entry points.",
-      "Power calibration still differs materially for some power sources; review audit CSV before treating as physical closure.",
-      "The baseline comparison uses the legacy relaxed-PRB rule; raw PRB can exceed 100%.",
-      "These are overlay sensitivity results on existing schedules, not newly optimized solutions."
-    ]
-  }
+    "initialization_max_rsrp_fallback_grids": 0
+  },
+  "power": {
+    "reference_work_kw": 39.50713558322155,
+    "static_kw": 9.87678389580538,
+    "initial_kwh": 197.53567791610763
+  },
+  "table_sha256": {
+    "table_2.csv": "364dd6f72fb5616cf643a4479925bda3d53fc625350528306b8a833b26bb9dc5",
+    "table_1_new_opt.csv": "21fcc15c2f2c9b373ca102cf67df2d3bd4e04167c9da72072311f769ea36a6b2",
+    "table_6.csv": "600bc35fed38023d3a4921ecb3428d8a7aefbaf25cf6476872f9ad3ebf78086b",
+    "table_3.csv": "8fc8ff133bd810f9c1ef6912d927150b5c46b241b697114ec0f20e68f3ce7fc0",
+    "table_5.csv": "7ca9b3120b44add523874b06afd6c536bd149732a154877fe72ec970b3c0fd6c"
+  },
+  "user_override": "all-zero dynamic fallback requires strict RSRP > -100; exact strongest ties; current MODEL_RULES.md supersedes original package",
+  "source_package_manifest_sha256": "42b417233363deb8aadeb072e998c3124a5856671a8f756e267b392a4e5dce1c"
 }

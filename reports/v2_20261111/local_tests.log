@@ -1,0 +1,43 @@
+test_empty (test_rsrp.Rsrp) ... ok
+test_positive (test_rsrp.Rsrp) ... ok
+test_real_screen_independent (test_rsrp.Rsrp) ... ok
+test_table5_ratio_adapter (test_rsrp.Rsrp) ... ok
+test_task3_early_failure (test_rsrp.Rsrp) ... ok
+test_task3_integral (test_rsrp.Rsrp) ... ok
+test_threshold_exact (test_rsrp.Rsrp) ... ok
+test_tied_strongest (test_rsrp.Rsrp) ... ok
+test_toggle (test_rsrp.Rsrp) ... ok
+test_unique_strongest (test_rsrp.Rsrp) ... ok
+test_viewer (test_rsrp.Rsrp) ... ok
+test_zero_screen_threshold (test_rsrp.Rsrp) ... ok
+test_actual_rru_power_at_four_prbs (test_v2.Contract) ... ok
+test_capacity_is_not_clipped (test_v2.Contract) ... ok
+test_external_injection_rejected (test_v2.Contract) ... ok
+test_independent_validator_catches_tampering (test_v2.Contract) ... ok
+test_initial_five_infeasible (test_v2.Contract) ... ok
+test_missing_depletion_event_rejected (test_v2.Contract) ... ok
+test_mode4_off_does_not_count_source (test_v2.Contract) ... ok
+test_no_horizon_even_legacy_argument (test_v2.Contract) ... ok
+VERIFIED BEST 7.407 initial generic cold construction
+test_nonzero_unserved_allowed_in_replay_and_search (test_v2.Contract) ... ok
+test_power_clip (test_v2.Contract) ... ok
+test_six_to_five_fractional_depletion (test_v2.Contract) ... ok
+test_tampered_action_count_rejected (test_v2.Contract) ... ok
+test_task_caps_and_unserved_not_hard_constraint (test_v2.Contract) ... ok
+test_zero_weight_and_no_receiver (test_v2.Contract) ... ok
+test_all_tasks_exact_reference_and_independent (test_v2.Integrated) ... ok
+test_different_legal_off_on_orders (test_v2.Integrated) ... ok
+test_every_grid_matches_migration_audit (test_v2.Integrated) ... ok
+test_illegal_repeat_and_fractional_minute (test_v2.Integrated) ... ok
+test_joint_screen_interface_all_caps (test_v2.Integrated) ... ok
+test_old_table4_not_accepted (test_v2.Integrated) ... ok
+test_per_source_calibration (test_v2.Integrated) ... ok
+test_random_rru_switches_path_independent (test_v2.Integrated) ... ok
+test_reconstruct_all_260_demand (test_v2.Integrated) ... ok
+test_repeated_mode4_exact_replay_and_restore (test_v2.Integrated) ... ok
+test_scope (test_v2.Integrated) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 50.038s
+
+OK
