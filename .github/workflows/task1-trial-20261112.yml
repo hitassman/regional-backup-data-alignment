@@ -1,0 +1,31 @@
+name: Task1 one-off independent search
+on:
+  push:
+    branches: [experiment/task1-search-20261112]
+    paths: ['.github/workflows/task1-trial-20261112.yml']
+permissions:
+  contents: write
+jobs:
+  task1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: experiment/task1-search-20261112
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - name: Search with official V2 replay and independent validation
+        run: python -B tools/task1_trial_search_20261112.py
+      - name: Persist experimental results on branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f reports/task1_experiment_20261112/summary.json reports/task1_experiment_20261112/best_schedule.csv reports/task1_experiment_20261112/best_result.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Record one-off Task1 search outcome"
+            git push
+          fi
