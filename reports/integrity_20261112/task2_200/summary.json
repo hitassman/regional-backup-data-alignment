@@ -1,0 +1,13 @@
+{
+  "case": "task2_200",
+  "cap": 200,
+  "minutes": 241.228998996,
+  "reason": "prb_cap_exceeded",
+  "actions": 130,
+  "independent_pass": true,
+  "frames": 254,
+  "max_unserved_gb": 0.0,
+  "before_minutes": 241.228998996,
+  "delta_minutes": 0.0,
+  "kind": "fresh all-work construction, not optimization benchmark"
+}

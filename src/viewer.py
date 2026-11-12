@@ -32,7 +32,7 @@ $('meta').textContent=D.grids.length+' Grid / '+D.hardware.length+' RRU / '+D.po
 $('slider').max=D.frames.length-1;
 D.exact_events.forEach(e=>{const o=document.createElement('option');o.value=e.frame_index;o.textContent=e.minute.toFixed(6)+'分 '+e.label;$('events').appendChild(o)});
 let index=0;function setTime(i){index=+i;const f=D.frames[index],flow=D.flows[f.flow];$('slider').value=index;
-$('stats').textContent=f.t.toFixed(6)+' 分钟 · 覆盖 '+f.good+'/'+D.grids.length+' · 工作电源 '+f.working+' · 未承载 '+f.suspended.toFixed(6)+' GB';
+$('stats').textContent=f.t.toFixed(6)+' 分钟 · 覆盖 '+f.good+'/'+D.grids.length+' · 工作电源 '+f.working+' · 已承载 '+(f.total-f.suspended).toFixed(6)+' GB · 未承载 '+f.suspended.toFixed(6)+' GB · 总需求 '+f.total.toFixed(6)+' GB';
 $('failure').textContent=f.alive?'连续有效':'首次失效：'+f.reason;
 $('powers').innerHTML='<tr><th>电源</th><th>kWh</th><th>kW</th></tr>'+D.powers.map((p,i)=>'<tr><td>'+p+'</td><td>'+f.energy[i].toFixed(6)+'</td><td>'+f.rates[i].toFixed(6)+'</td></tr>').join('');
 $('prb').innerHTML='<tr><th>小区</th><th>GB</th><th>原始PRB%</th><th>功耗PRB%</th></tr>'+D.cells.map((c,i)=>{if(!flow.active[i])return '';const v=Math.max(0,D.cell_prb_slope[i]*flow.traffic[i]+D.cell_prb_intercept[i]);return '<tr><td>'+c+'</td><td>'+flow.traffic[i].toFixed(4)+'</td><td>'+v.toFixed(3)+'</td><td>'+Math.min(100,v).toFixed(3)+'</td></tr>'}).join('');

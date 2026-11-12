@@ -37,7 +37,8 @@ class Rsrp(unittest.TestCase):
         for rsrp in (-100,-100.1):
             a=allocate(self.dataset({'a':0},{'a':rsrp}),{'a'})
             self.assertEqual(a.unallocated_gb,12)
-            self.assertEqual(a.covered_grid_count,1 if rsrp==-100 else 0)
+            # 20261112用户修订：覆盖也严格>-100；两者均不得贡献覆盖。
+            self.assertEqual(a.covered_grid_count,0)
         a=allocate(self.dataset({'a':0},{'a':-99.9}),{'a'})
         self.assertEqual(a.cell_traffic_gb,{'a':12})
     def test_empty(self):
@@ -70,7 +71,7 @@ class Rsrp(unittest.TestCase):
     def test_viewer(self):
         from viewer import export
         d=load_problem(ROOT/'data/current');t=load_raw_traffic(ROOT/'data/current');e=ReplayEngine(d,t)
-        out=ROOT/'outputs/alignment_20261111';out.mkdir(exist_ok=True)
+        out=ROOT/'outputs/integrity_20261112/reference_viewer';out.mkdir(parents=True,exist_ok=True)
         from runtime_utils import events_csv
         events_csv(out/'generated.csv',e.all_work_events())
         p=export(d,t,e.all_work_events(),None,out/'generated.csv',out/'replay.html')

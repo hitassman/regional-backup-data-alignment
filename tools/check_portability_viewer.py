@@ -19,7 +19,7 @@ def main():
 
     d = load_problem(ROOT / "data/current")
     t = load_raw_traffic(ROOT / "data/current")
-    schedule = ROOT / "outputs/alignment_20261111/generated.csv"
+    schedule = ROOT / "outputs/integrity_20261112/task1/schedule.csv"
     ev = read_events(schedule)
     html = proof / "v2_replay.html"
     p = export(d, t, ev, None, schedule, html)
@@ -76,7 +76,7 @@ def main():
         for name in ["main.py", "manifest.json"]:
             shutil.copy2(ROOT / name, copy / name)
         shutil.copy2(schedule, copy / "task1.csv")
-        shutil.copy2(ROOT / "outputs/alignment_20261111/generated.csv", copy / "task2.csv")
+        shutil.copy2(ROOT / "outputs/integrity_20261112/task2_200/schedule.csv", copy / "task2.csv")
         env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
         env.pop("PYTHONPATH", None)
         jobs = [
@@ -93,7 +93,9 @@ def main():
                 ],
             ),
             ("viewer", ["viewer", "--task", "1", "--schedule", str(copy / "task1.csv")]),
-            ("worker", ["solve", "--task", "2", "--cap", "300", "--budget", "2"]),
+            # 完整独立核验也在搜索预算内；2秒可能合法地无检查点。
+            # 保留“必须可行”的断言，用10秒短冒烟验证复制后的求解闭环。
+            ("worker", ["solve", "--task", "2", "--cap", "300", "--budget", "10"]),
         ]
         for name, args in jobs:
             cmd = [

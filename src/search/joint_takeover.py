@@ -56,7 +56,7 @@ class GridScreen:
                 self.w[i, j] = weight
                 self.rsrp[i,j] = p.rsrp_by_cell[cell]
                 self.present[i, j] = 1.0
-                if p.rsrp_by_cell[cell] >= -100:
+                if p.rsrp_by_cell[cell] > -100:
                     self.strong[i, j] = 1.0
         self.decision = sorted(engine.data.decision_cells)
         self.d_idx = np.array([self.idx[c] for c in self.decision], dtype=int)

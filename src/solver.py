@@ -17,10 +17,16 @@ class Cutoff(Exception):
 
 
 def eligible(r, ev):
-    """检查能否保存为完整可行日程。
-    参数r为精确回放结果、ev为全部动作；返回bool。要求初始及末次失效前各事件有效、时长为正、全部动作确实执行；终止失效事件本身允许无效。"""
+    """检查完整无时限回放的结构性候选资格；不能替代独立物理核验。
+    参数r为回放结果、ev为全部动作；返回bool。必须从0开始并在首次失效结束，
+    初始及末次失效前各事件有效、时长为正、全部动作执行；保存前另需validate_trace。
+    """
     return bool(
         r.trace
+        and r.trace[0]['time_min'] == 0
+        and r.status == 'terminated'
+        and not r.trace[-1]['valid']
+        and r.reason == r.trace[-1]['failed_reason']
         and r.trace[0]["valid"]
         and r.duration_h > 0
         and all(x["valid"] for x in r.trace[:-1])

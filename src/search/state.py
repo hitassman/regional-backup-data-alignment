@@ -33,13 +33,13 @@ class CaptureEngine(ReplayEngine):
         return value
 
 
-def replay_states(engine, cap, events, horizon=None, independent=True):
+def replay_states(engine, cap, events, horizon=None, independent=True, stop_minute=None):
     """采集真实事件及其完整状态。
     输入CaptureEngine、容量档、日程；返回ReplayResult和逐事件State。按上一个事件的kW和间隔小时积分kWh，耗尽源置零；校验覆盖、PRB、总功率和终点电量与正式回放一致。
     """
-    result = engine.replay(Scenario(cap), events, horizon)
+    result = engine.replay(Scenario(cap), events, horizon, stop_minute=stop_minute)
     if independent:
-        validate_trace(engine.data, events, result)
+        validate_trace(engine.data, events, result, window_minutes=stop_minute)
     states = []
     energy = {s: max(0.0, p.initial_kwh) for s, p in engine.data.power_sources.items()}
     for i, (point, capture) in enumerate(zip(result.trace, engine.captured)):

@@ -262,6 +262,7 @@ class ReplayEngine:
         events: Iterable[ControlEvent],
         horizon_h: float | None = None,
         trace: bool = True,
+        *, stop_minute: float | None = None,
     ) -> ReplayResult:
         """从0分钟精确推进到首次失效，返回完整事件轨迹与耗尽记录。
 
@@ -272,9 +273,12 @@ class ReplayEngine:
         非法动作抛ValueError；正常终止的最后一个快照是失效状态。
         """
         # Legacy positional horizon arguments are ignored: V2 has no artificial time ceiling.
-        horizon_h = None
+        # Only task3's explicit evaluation window can impose an endpoint.
+        if stop_minute is not None and (not isfinite(stop_minute) or stop_minute <= 0):
+            raise ValueError("Invalid explicit replay window")
+        horizon_h = None if stop_minute is None else stop_minute/60
         cap = scenario.prb_cap_percent
-        horizon_min = float("inf")
+        horizon_min = float("inf") if stop_minute is None else stop_minute
         events = sorted(events, key=lambda e: (e.minute, e.mode, e.group, e.rru))
         self._validate_events(events, horizon_min)
         event_by_min: dict[float, list[ControlEvent]] = {}
@@ -374,6 +378,7 @@ class ReplayEngine:
                     else 0
                 ),
                 "unallocated_gb": round(snapshot.unallocated_gb, 10),
+                "served_gb": round(snapshot.served_gb, 10),
                 "total_power_kw": round(sum(snapshot.power_by_source_kw.values()), 10),
                 "power_by_source_kw": dict(snapshot.power_by_source_kw),
                 "energy_kwh": dict(source_energy),
@@ -398,10 +403,10 @@ class ReplayEngine:
             if t >= horizon_min - EPS_MIN:
                 return ReplayResult(
                     scenario.scenario_id,
-                    "horizon_reached_not_optimality_claim",
+                    "window_completed",
                     horizon_h,
                     horizon_h,
-                    "finite_replay_horizon",
+                    "fixed_window_complete",
                     self.traffic.original_total_gb,
                     source_energy,
                     depletions,

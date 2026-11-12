@@ -7,8 +7,10 @@ from independent_validator import prepare_reference_grid_index,_evaluate_indepen
 
 def evaluate_task3(data,traffic,events):
     """完整回放且独立复核后积分[0,12h]；提前失效则返回无可行结果。"""
-    result,states=replay_states(CaptureEngine(data,traffic),None,events,independent=True)
-    if result.duration_h*60<=720 or result.events_applied!=len(events):
+    # Closed window [0,720]: process controls/depletion at720 before feasibility.
+    events = [e for e in events if e.minute <= 720]
+    result,states=replay_states(CaptureEngine(data,traffic),None,events,independent=True,stop_minute=720)
+    if result.status != "window_completed" or result.events_applied!=len(events):
         return dict(status='not_feasible_found',termination=result.reason,minutes=result.duration_h*60,integral_ratio_hour=None,independent_pass=True)
     integral=reference=0.
     index=prepare_reference_grid_index(data)

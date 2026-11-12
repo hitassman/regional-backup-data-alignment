@@ -1,0 +1,23 @@
+{
+  "scope": {
+    "rru": 173,
+    "sources": 25,
+    "cells": 260,
+    "grids": 731
+  },
+  "traffic_gb": 3549.434377257,
+  "nonbase_gb": 720.215832717,
+  "grid_sum_gb": 3549.434377257,
+  "initial_kwh": 197.53567791610763,
+  "static_kw": 9.87678389580538,
+  "reference_work_kw": 39.50713558322153,
+  "prb_reconstruction_error": 5.29824184525296e-10,
+  "empty_fields": {
+    "table_1_new_opt.csv": 0,
+    "table_2.csv": 0,
+    "table_3.csv": 0,
+    "table_5.csv": 0,
+    "table_6.csv": 288
+  },
+  "empty_policy": "Table6 contains optional empty slope slots; required mapped slots checked by loader/ReplayEngine"
+}

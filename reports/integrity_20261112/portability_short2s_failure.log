@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\����\�о���\�ж�\��ΪMILP\releases\RegionalBackupOptimizer_V2\tools\check_portability_viewer.py", line 141, in <module>
+    main()
+  File "D:\����\�о���\�ж�\��ΪMILP\releases\RegionalBackupOptimizer_V2\tools\check_portability_viewer.py", line 121, in main
+    assert x.returncode == 0, (name, x.stderr)
+AssertionError: ('worker', '')

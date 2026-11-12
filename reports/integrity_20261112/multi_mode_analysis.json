@@ -1,0 +1,801 @@
+{
+  "multiple_mode_groups": 55,
+  "defaults_minimum_power": 55,
+  "groups": [
+    {
+      "group": "AZ6",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.048384753
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "BA7",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AW5",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.1294962
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AW2",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.088480407
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AA3",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AA5",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AA1",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AA8",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.092292166
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AC5",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AC6",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AC1",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AC2",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.066038547
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AC3",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.075038547
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AD4",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AD5",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AD1",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AD3",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AD7",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AE3",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AE1",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "BF1",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.053003
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "BF2",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.05751
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "BF5",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.082017
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "BF9",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.0519355
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AJ1",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AJ6",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.035831315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AK6",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AK7",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AK1",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.060345259
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AK4",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.062520745
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AK8",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083209419
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AK9",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.059264061
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "BI1",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.0721386
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "BL9",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.046217376
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AM3",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AM4",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AM5",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AM2",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.088480407
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AO1",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.115961328
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AP5",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.091827
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AP1",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.1486386
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AP2",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.1095384
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AP6",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.091282
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AP7",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.1023035
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AQ2",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AQ3",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AQ5",
+      "supported": [
+        {
+          "mode": 1,
+          "rru_sleep_kw": 0.0
+        },
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.061796603
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AR7",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AR4",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.088480407
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AR9",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.044238232
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AS5",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AU5",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "AU8",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.046217376
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "BC1",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    },
+    {
+      "group": "BC3",
+      "supported": [
+        {
+          "mode": 2,
+          "rru_sleep_kw": 0.01
+        },
+        {
+          "mode": 3,
+          "rru_sleep_kw": 0.083731315
+        }
+      ],
+      "default_is_minimum_power": true
+    }
+  ],
+  "note": "Data capability/power analysis only, not evidence of Huawei priority legality"
+}

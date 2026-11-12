@@ -1,0 +1,54 @@
+[
+  {
+    "case": "task1",
+    "cap": null,
+    "minutes": 251.0220480915,
+    "reason": "working_sources_below_6",
+    "actions": 130,
+    "independent_pass": true,
+    "frames": 272,
+    "max_unserved_gb": 0.0,
+    "before_minutes": 251.0220480915,
+    "delta_minutes": 0.0,
+    "kind": "fresh all-work construction, not optimization benchmark"
+  },
+  {
+    "case": "task2_200",
+    "cap": 200,
+    "minutes": 241.228998996,
+    "reason": "prb_cap_exceeded",
+    "actions": 130,
+    "independent_pass": true,
+    "frames": 254,
+    "max_unserved_gb": 0.0,
+    "before_minutes": 241.228998996,
+    "delta_minutes": 0.0,
+    "kind": "fresh all-work construction, not optimization benchmark"
+  },
+  {
+    "case": "task2_250",
+    "cap": 250,
+    "minutes": 241.85207610690003,
+    "reason": "prb_cap_exceeded",
+    "actions": 130,
+    "independent_pass": true,
+    "frames": 255,
+    "max_unserved_gb": 0.0,
+    "before_minutes": 241.85207610690003,
+    "delta_minutes": 0.0,
+    "kind": "fresh all-work construction, not optimization benchmark"
+  },
+  {
+    "case": "task2_300",
+    "cap": 300,
+    "minutes": 242.70767204999999,
+    "reason": "prb_cap_exceeded",
+    "actions": 130,
+    "independent_pass": true,
+    "frames": 257,
+    "max_unserved_gb": 0.0,
+    "before_minutes": 242.70767204999999,
+    "delta_minutes": 0.0,
+    "kind": "fresh all-work construction, not optimization benchmark"
+  }
+]

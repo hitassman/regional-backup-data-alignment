@@ -1,3 +1,5 @@
+> 历史版本材料：不适用于20261112严格信号与完整性修复；旧结果/原文保留供追溯，当前以根MODEL_RULES.md及reports/integrity_20261112为准。
+
 # 20261111接入验收（任务1/2通过；任务3部分完成）
 
 正式本地工程为releases/RegionalBackupOptimizer_V2。唯一Git同步工作树为研一/华为MILP_PRB实验/9.22/regional-backup-data-alignment，分支main；另一个同名工作树保持不修改。先fetch发现远端有48个新增提交，再merge --ff-only至dd4a13f5766d85b552b6f76ad8dc09955a6ea1a0，没有强推或重置远端工作。

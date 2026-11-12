@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 from collections import defaultdict
-from math import fsum
+from math import fsum, isfinite
 from typing import Iterable
 from data_loader import ProblemData, WORK, SLEEP_POWER_OFF, SLEEP_EXTREME, SLEEP_DEEP
 
@@ -56,7 +56,7 @@ def _evaluate_independent(data, by_grid, groups, off_rrus, exhausted, external_o
     lost = []
     for total, rows in by_grid:
         online = [(cell, gb, rsrp) for cell, gb, rsrp in rows if cell in active]
-        if any(rsrp >= -100 for cell, gb, rsrp in online):
+        if any(rsrp > -100 for cell, gb, rsrp in online):
             covered += 1
         if not online:
             lost.append(total)
@@ -110,6 +110,8 @@ def _evaluate_independent(data, by_grid, groups, off_rrus, exhausted, external_o
         "max_prb": max_prb,
         "max_cell": max_cell,
         "unallocated_gb": fsum(lost),
+        "served_gb": fsum(served.values()),
+        "prb_by_cell": dict(prb),
         "power": power,
         "working_sources": len({rru_rows[r].source for r in active_rrus}),
     }
@@ -122,13 +124,31 @@ def validate_trace(
     tolerance: float = 2e-6,
     grid_index=None,
     cache=None,
+    window_minutes=None,
 ) -> dict:
     """独立检查完整事件结果。
     输入data、events和回放结果（及可选容差）；输出含pass及分项检查的字典。重新恢复在线设备和业务分配，逐区间核对PRB/功率/电量、控制执行和耗尽事件；错误不会由搜索器自行豁免。
     """
     if not result.trace:
         raise AssertionError("Full trace required")
+    if result.scenario_id not in ('v2_none','v2_200','v2_250','v2_300'):
+        raise AssertionError('Unknown scenario')
+    if window_minutes is not None and (not isfinite(window_minutes) or window_minutes <= 0):
+        raise AssertionError('Invalid independently requested window')
+    if not isfinite(result.duration_h) or result.duration_h < 0:
+        raise AssertionError('Invalid duration')
+    if result.trace[0]['time_min'] != 0:
+        raise AssertionError('Trace must begin at zero')
+    if window_minutes is None:
+        if result.horizon_h is not None:
+            raise AssertionError('Unexpected replay horizon')
+    elif result.horizon_h is None or not isfinite(result.horizon_h) or abs(result.horizon_h*60-window_minutes)>1e-8:
+        raise AssertionError('Window metadata mismatch')
     by_grid = grid_index if grid_index is not None else prepare_reference_grid_index(data)
+    if not isfinite(result.initial_traffic_gb) or abs(result.initial_traffic_gb-fsum(q for q,_ in by_grid))>tolerance:
+        raise AssertionError('Initial real demand mismatch')
+    if set(result.remaining_energy_kwh) != set(data.power_sources):
+        raise AssertionError('Final source set mismatch')
     if cache is None:
         cache = {}
     preferred = data.preferred_sleep_mode_by_group()
@@ -175,6 +195,14 @@ def validate_trace(
     checked = 0
     for checkpoint in result.trace:
         t = checkpoint["time_min"]
+        if set(checkpoint['energy_kwh']) != set(data.power_sources) or set(checkpoint['power_by_source_kw']) != set(data.power_sources):
+            raise AssertionError('Checkpoint source set mismatch')
+        if not isfinite(checkpoint['time_h']) or abs(checkpoint['time_h']-t/60)>1e-8:
+            raise AssertionError('Time unit mismatch')
+        if not isfinite(t) or (prior_t is not None and t <= prior_t):
+            raise AssertionError('Event times must be finite and strictly increasing')
+        if window_minutes is not None and t > window_minutes + 1e-8:
+            raise AssertionError('Trace exceeds requested window')
         if prior_t is not None:
             dt = (t - prior_t) / 60
             natural = min(
@@ -193,15 +221,19 @@ def validate_trace(
                 ),
                 default=float("inf"),
             )
-            if abs(dt - min(natural, next_control)) > 2e-7:
+            boundary = float('inf') if window_minutes is None else (window_minutes-prior_t)/60
+            if abs(dt - min(natural, next_control, boundary)) > 2e-7:
                 raise AssertionError("Missing/incorrect exact next event")
             if dt < -1e-8:
                 raise AssertionError("Trace time went backwards")
             for p, kw in prior_power.items():
                 energy[p] -= kw * dt
         # First account for any natural depletion at this checkpoint
+        dep_before = dep_idx
         while dep_idx < len(depletions) and depletions[dep_idx]["time_min"] <= t + 1e-7:
             dp = depletions[dep_idx]
+            if dp['source'] in deleted or dp['source'] not in energy or abs(dp['time_min']-t)>1e-7:
+                raise AssertionError('Duplicate/unknown/mistimed depletion')
             if abs(energy[dp["source"]]) > tolerance:
                 raise AssertionError(
                     f"Depletion energy mismatch {dp['source']} {energy[dp['source']]} at {t}"
@@ -209,6 +241,8 @@ def validate_trace(
             deleted.add(dp["source"])
             energy[dp["source"]] = 0.0
             dep_idx += 1
+        if any(energy[p] <= 1e-10 for p in energy if p not in deleted):
+            raise AssertionError('Unreported exhausted source')
         # Then apply all group wakes; mode-4 actions are applied second.
         pending = []
         while open_idx < len(outstanding) and outstanding[open_idx].minute <= t + 1e-7:
@@ -233,6 +267,9 @@ def validate_trace(
                 if e.rru not in off_rrus:
                     raise AssertionError("Already on")
                 off_rrus.remove(e.rru)
+        expected_kind = 'control' if pending else 'depletion' if dep_idx>dep_before else 'initial' if t==0 else 'horizon'
+        if checkpoint['event_kind'] != expected_kind:
+            raise AssertionError('Event kind mismatch')
         external_out = {
             row.cell for row in data.external_outages if row.time_h * 60 <= t + 1e-7
         }
@@ -253,9 +290,16 @@ def validate_trace(
             "unallocated_gb": (checkpoint["unallocated_gb"], ref["unallocated_gb"]),
             "total_power_kw": (checkpoint["total_power_kw"], sum(ref["power"].values())),
             "working_sources": (checkpoint["working_sources"], ref["working_sources"]),
+            "alive_sources": (checkpoint['alive_sources'],len(data.power_sources)-len(deleted)),
+            "required_grids": (checkpoint['required_grids'],__import__('math').ceil(.85*len(by_grid)-1e-12)),
+            "coverage_ratio": (checkpoint['coverage_ratio'],ref['covered']/len(by_grid)),
+            "served_gb": (checkpoint['served_gb'],ref['served_gb']),
+            "violating_prb_cells": (checkpoint['violating_prb_cells'],0 if result.scenario_id=='v2_none' else sum(p>int(result.scenario_id.split('_')[1])+1e-8 for p in ref['prb_by_cell'].values())),
         }
+        if abs(ref['served_gb']+ref['unallocated_gb']-result.initial_traffic_gb)>tolerance:
+            raise AssertionError('Real demand balance mismatch')
         for label, (actual, expect) in checks.items():
-            if abs(actual - expect) > tolerance:
+            if not isfinite(actual) or abs(actual - expect) > tolerance:
                 raise AssertionError(
                     f"{label} mismatch at {t}: actual={actual}, independent={expect}"
                 )
@@ -279,9 +323,9 @@ def validate_trace(
                 f'Termination reason mismatch at {t}: {checkpoint["failed_reason"]} vs {expected_failure}'
             )
         for p, kw in ref["power"].items():
-            if abs(kw - checkpoint["power_by_source_kw"][p]) > tolerance:
+            if not isfinite(checkpoint['power_by_source_kw'][p]) or abs(kw - checkpoint["power_by_source_kw"][p]) > tolerance:
                 raise AssertionError("Source power mismatch")
-            if abs(energy[p] - checkpoint["energy_kwh"][p]) > tolerance:
+            if not isfinite(checkpoint['energy_kwh'][p]) or abs(energy[p] - checkpoint["energy_kwh"][p]) > tolerance:
                 raise AssertionError("Source energy mismatch")
         if checked and result.trace[checked - 1]["failed_reason"] is not None:
             raise AssertionError("Trace continued after failure")
@@ -290,12 +334,22 @@ def validate_trace(
         checked += 1
     if result.events_applied != open_idx:
         raise AssertionError("Executed control count mismatch")
+    if dep_idx != len(depletions):
+        raise AssertionError('Unused future depletion records')
+    last = result.trace[-1]
+    if last['valid']:
+        if window_minutes is None or abs(last['time_min']-window_minutes)>1e-8 or result.status!='window_completed' or result.reason!='fixed_window_complete':
+            raise AssertionError('Valid prefix is not a complete replay certificate')
+        if abs(result.horizon_h*60-window_minutes)>1e-8:
+            raise AssertionError('Window metadata mismatch')
+    elif result.status != 'terminated' or result.reason != last['failed_reason']:
+        raise AssertionError('Incorrect failure termination')
     if abs(result.duration_h * 60 - result.trace[-1]["time_min"]) > 1e-7:
         raise AssertionError("Duration mismatch")
-    if result.reason != result.trace[-1]["failed_reason"]:
+    if not last['valid'] and result.reason != result.trace[-1]["failed_reason"]:
         raise AssertionError("Final reason mismatch")
     for p, en in energy.items():
-        if abs(en - result.remaining_energy_kwh[p]) > tolerance:
+        if not isfinite(result.remaining_energy_kwh[p]) or abs(en - result.remaining_energy_kwh[p]) > tolerance:
             raise AssertionError(
                 f"Final source energy mismatch for {p}: {en}, {result.remaining_energy_kwh[p]}"
             )

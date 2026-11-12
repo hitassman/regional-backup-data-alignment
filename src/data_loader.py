@@ -157,7 +157,8 @@ class ProblemData:
     def preferred_sleep_mode_by_group(self) -> dict[str, str | None]:
         """返回每个同步组预选的合法休眠方式；None表示组初始工作。
 
-        无参数。组内所有RRU都支持某方式才算公共能力，按既定1→2→3优先级选择；
+        无参数。组内所有RRU都支持某方式才算公共能力，当前实现按1→2→3预选，但未找到其作为华为硬约束的原始依据；
+        本轮保留状态机权限，待确认后才能支持其他公共方式；
         不能为节能任意给同组不同设备分配不同方式。
         """
         rows = self.unique_rru_rows()

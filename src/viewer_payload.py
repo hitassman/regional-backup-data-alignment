@@ -24,7 +24,7 @@ def build_payload(engine, traffic, result, states, events, cap, schedule, source
     grids_sorted = sorted(traffic.profiles, key=lambda k: tuple(map(int, k.split(","))))
     grids = [[int(x) for x in k.split(",")] for k in grids_sorted]
     good_cells = [
-        [cell_idx[c] for c, rsrp in traffic.profiles[g].rsrp_by_cell.items() if rsrp >= -100]
+        [cell_idx[c] for c, rsrp in traffic.profiles[g].rsrp_by_cell.items() if rsrp > -100]
         for g in grids_sorted
     ]
     initial_energy = [engine.data.power_sources[p].initial_kwh for p in powers]
@@ -76,9 +76,11 @@ def build_payload(engine, traffic, result, states, events, cap, schedule, source
         for g in grids_sorted:
             prof = traffic.profiles[g]
             online = [c for c in prof.frozen_weight if c in active]
-            coverage.append("1" if any(prof.rsrp_by_cell[c] >= -100 for c in online) else "0")
-            grid_traffic.append(prof.demand_gb if online else 0.0)
-            grid_suspended.append(0.0 if online else prof.demand_gb)
+            coverage.append("1" if any(prof.rsrp_by_cell[c] > -100 for c in online) else "0")
+            weight_sum = fsum(prof.frozen_weight[c] for c in online)
+            can_receive = weight_sum > 0 or any(prof.rsrp_by_cell[c] > -100 for c in online)
+            grid_traffic.append(prof.demand_gb if can_receive else 0.0)
+            grid_suspended.append(0.0 if can_receive else prof.demand_gb)
         assert coverage.count("1") == st.snapshot.coverage_count
         assert isclose(fsum(grid_suspended), a.unallocated_gb, rel_tol=0, abs_tol=1e-7)
         prbs = []
@@ -203,6 +205,7 @@ def build_payload(engine, traffic, result, states, events, cap, schedule, source
                 "alive": not failed,
                 "reason": result.reason if failed else "",
                 "suspended": st.snapshot.unallocated_gb,
+                "served": st.snapshot.served_gb,
                 "total": traffic.original_total_gb,
                 "energy": energy,
                 "rates": rates,
@@ -221,7 +224,10 @@ def build_payload(engine, traffic, result, states, events, cap, schedule, source
         )
         < 1e-6
     )
-    assert max([f["suspended"] for f in frames]) < 1e-8, "Unexpected unallocated traffic"
+    for frame in frames:
+        flow = flows[frame["flow"]]
+        assert isclose(fsum(flow["grid_traffic"])+fsum(flow["grid_suspended"]), traffic.original_total_gb, abs_tol=1e-7)
+        assert isclose(fsum(flow["grid_traffic"]), fsum(flow["traffic"]), abs_tol=1e-7)
     # A failing terminal P1 snapshot is not a valid incumbent state; leave it as failure frame.
     events_timeline = []
     for i, point in enumerate(result.trace):
@@ -262,12 +268,15 @@ def build_payload(engine, traffic, result, states, events, cap, schedule, source
     }
     meta = {
         "dataset": f"V2 internal-only {len(grids)} Grid · {traffic.original_total_gb:.9f} GB",
-        "rule_version": "V2/P1 · 连续事件 / 整数分钟控制 / 六工作电源 / 功耗PRB截断",
+        "rule_version": "V2 2.1.1 / 20261112 · RSRP严格大于 / 连续事件 / 六工作电源 / 功耗截断",
         "schedule_name": schedule.name,
         "schedule_sha256": sha256(schedule.read_bytes()).hexdigest(),
-        "data_manifest": {"dataset_version": "regional_20261106", "files": dataset_hashes},
+        "data_manifest": {"dataset_version": "regional_20261111", "files": dataset_hashes},
         "rules": {
             "rsrp_dbm": -100,
+            "rsrp_comparison": ">",
+            "zero_weight_fallback": "strongest_exact_ties_strict_threshold",
+            "unserved_zero_hard_constraint": False,
             "migration_weights": "fixed_after_nonbase_migration",
             "release_weak_holdings": False,
         },

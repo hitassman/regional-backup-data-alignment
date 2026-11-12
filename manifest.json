@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
-  "date": "2026-11-06",
+  "version": "2.1.1",
+  "date": "2026-11-12",
   "active_data_dir": "data/current",
   "data_source": "Huawei_tables_20261111_RSRP_conservation",
   "data_sha256": {
@@ -12,23 +12,23 @@
   },
   "code_sha256": {
     "main.py": "485709c52952bb012d0e6652a5295a6f5c29ee039a53c8d2f463eb092610ecaa",
-    "src/data_loader.py": "55b15bccfeed5e62790c8b0971de1c8d1c43fdd633c0971ed85ba98d08435ad1",
-    "src/event_replay.py": "d9aa0a170f10a18533e53cf4e09007061f05be02297b6f2b9159bbc850db4437",
-    "src/independent_validator.py": "748e828d077bf599d78c181c25e55fffd8d768ebd272e6d5eeaaff837d4df827",
+    "src/data_loader.py": "883e2535ee47490cad4991acd9d9babdb503444d0533f57cdeaecca00c0a0b5b",
+    "src/event_replay.py": "6090cdb766132a10299f3519718c2a1d640bc9c1c99afaec3493d169c5dd3861",
+    "src/independent_validator.py": "f9774ea74e3b94b482048046bca218e5dc525c381d38f68d39a6c754a50f6206",
     "src/rules.py": "1c676b66e28af387ea37eb28d8bc68a97966f9047e6edfa6f527ac2a087c8b79",
     "src/runtime_utils.py": "51dadaa03ca10ca4a5160d2af1362b43db1767e387541a36a24d8ce484d4fd71",
-    "src/solver.py": "a1a2c21577ce62aee5b8207ee358eb97a4b0334ced60ba3e0c8888e75c22bf48",
-    "src/task3.py": "7c57fde75c92b511fabdbb299b01c83ad06cf639520a2e3ad133d72c33e74e1c",
-    "src/traffic.py": "94d61ff0ccfd684c71706978950773854be1eb48740fc5574ec03e7973b12840",
-    "src/viewer.py": "cbef676a1dda204751fc00034e148cfdb76ab7077bb33ec0fb2235f2809bd80b",
-    "src/viewer_payload.py": "3d38c72918ceb25d376faaf8363b097a75cb05339163a67d4556d86073c997cf",
+    "src/search/__init__.py": "be2a9ecd04c8319255a556517d82129f61e22aa56c63392950663f7e02b27c33",
     "src/search/cleanup.py": "baec1a88f3179a3b6b0a61423c4caae74c7e6627b0e897a5534ee14f0284b8dd",
     "src/search/fast_snapshot.py": "a3f216af979c5772915d8c9cf98cc035a59d70b7b15acbaddc15895725390897",
     "src/search/initial_repair.py": "633d8b7d034c51524f5b5b9c66b949f67e446dab08044f59f5abc0f7e1cb8cb3",
     "src/search/joint_repair.py": "0116c23c0a9ced258a388f17d20d9d8f5aae742f252be509221b9383e6c3c5f5",
-    "src/search/joint_takeover.py": "924fe901c3c465e4d1f3462e6b80746dbe5b9e8235cd67dc13907141ab5f9e2c",
-    "src/search/state.py": "62f387b6caa03d04ac0ce6fb72617846e0f1d38108027cf6ea822c063438b5c1",
-    "src/search/__init__.py": "be2a9ecd04c8319255a556517d82129f61e22aa56c63392950663f7e02b27c33"
+    "src/search/joint_takeover.py": "8947b463cbb4ab5cd10b30e999fb64d2972ee07694729fa846a4a81e71512cdd",
+    "src/search/state.py": "4152cfbd0e318ddcf2aded452fad9bafd668afdfcbf3e4a67e94b8b93bc49799",
+    "src/solver.py": "dfb57a8492b87f21395ce770c7fd8e35ced67dd6ec239983e7645b811daa0dce",
+    "src/task3.py": "2d4972882f14efb6daabd375e92bd869a7548d9d102ac3d91f29b636b17a18ad",
+    "src/traffic.py": "297e084f33a56127e70f467bd8c8b687023fbb0741453bb60420aa24f30b32dc",
+    "src/viewer.py": "2b504f0ad4200a4f41531018fed7ef8e6485732a6be5a5a3468c4d2187a80c86",
+    "src/viewer_payload.py": "51fb90c1b7ead9c0f8bb2c0f696c51bfb486152a5a80e2b9cbdf5b4adb8408ba"
   },
   "scope": {
     "powers": 25,
@@ -51,7 +51,9 @@
       300
     ],
     "horizon": null,
-    "unserved_zero_extra_constraint": false
+    "unserved_zero_extra_constraint": false,
+    "rsrp_comparison": ">",
+    "coverage_required_grids": 622
   },
   "algorithm": "Shared V2 evaluator; classical joint + multi-group initial/later repair + delete/retime; cold all-work fallback; no historic warm starts",
   "smoke_budgets": [
@@ -61,9 +63,9 @@
   "long_optimization_started": false,
   "provenance_archive_missing": true,
   "smoke_code_record": "outputs/smoke/CODE_SHA256.json",
-  "post_smoke_changes": "Current result provenance is outputs/alignment_20261111; old outputs retained as historical only",
-  "maintenance_date": "2026-11-11",
-  "maintenance": "20261111 real-demand reconstruction and strict strongest-RSRP integration",
+  "post_smoke_changes": "20261112 deterministic integrity fixes; current validation outputs/integrity_20261112; historical results not rebranded",
+  "maintenance_date": "2026-11-12",
+  "maintenance": "Independent trace completeness, strict signal coverage, unserved Viewer, closed task3 window",
   "maintenance_evidence": "outputs/readability_audit",
   "historical_smoke_version": "2.0.0; original records preserved, not rebranded as 2.0.1 experiments",
   "unit_adapter": "Table5 ratio multiplied by100 once at loader boundary; existing percent-named snapshot/CLI/Viewer remain percent. Capacity200 means ratio2.",
@@ -71,5 +73,18 @@
   "historical_outputs": "outputs/smoke and previous outputs refer to 20261106; not current results",
   "task3_optimizer_supported": false,
   "task3_audit_supported": true,
-  "task3_integral_unit": "ratio_hour"
+  "task3_integral_unit": "ratio_hour",
+  "task3_window": "closed [0,720] minutes; post-window actions ignored",
+  "regression_tests": 52,
+  "model_limits": [
+    "Group sleep modes remain preselected1->2->3 pending original authority",
+    "No task3 minimization search",
+    "Legacy percent APIs retain explicit Table5 ratio adapter"
+  ],
+  "origin_release_date": "2026-11-06",
+  "data_snapshot_date": "2026-11-11",
+  "validation_reports": [
+    "outputs/integrity_20261112",
+    "reports/integrity_20261112"
+  ]
 }

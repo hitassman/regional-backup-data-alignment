@@ -1,0 +1,13 @@
+{
+  "case": "task1",
+  "cap": null,
+  "minutes": 251.0220480915,
+  "reason": "working_sources_below_6",
+  "actions": 130,
+  "independent_pass": true,
+  "frames": 272,
+  "max_unserved_gb": 0.0,
+  "before_minutes": 251.0220480915,
+  "delta_minutes": 0.0,
+  "kind": "fresh all-work construction, not optimization benchmark"
+}

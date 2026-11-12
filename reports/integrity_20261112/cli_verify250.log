@@ -1,0 +1,8 @@
+{
+  "status": "verified_feasible",
+  "minutes": 241.85207610690003,
+  "termination": "prb_cap_exceeded",
+  "max_unallocated_gb": 0.0,
+  "independent_pass": true,
+  "output": "D:\\����\\�о���\\�ж�\\��ΪMILP\\releases\\RegionalBackupOptimizer_V2\\outputs\\integrity_20261112\\cli_verify250"
+}

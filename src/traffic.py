@@ -135,7 +135,7 @@ def allocate(
     covered = 0
     for profile in dataset.profiles.values():
         online = [c for c in profile.frozen_weight if c in active_cells]
-        if any(profile.rsrp_by_cell[c] >= rsrp_threshold for c in online):
+        if any(profile.rsrp_by_cell[c] > rsrp_threshold for c in online):
             covered += 1
         if not online:
             unallocated.append(profile.demand_gb)
