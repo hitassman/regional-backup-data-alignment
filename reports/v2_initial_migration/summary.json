@@ -1,0 +1,19 @@
+{
+  "description": "Initialization snapshot with all internal base receivers eligible; NOT a solver time-0 schedule",
+  "model": "V2 2.1.1",
+  "traffic_total_gb": 3549.434377257,
+  "initial_nonbase_traffic_gb": 720.215832717,
+  "post_migration_served_gb": 3549.434377257,
+  "post_migration_unserved_gb": 0.0,
+  "cell_count": 260,
+  "grid_count": 731,
+  "flow_rows": 14870,
+  "units": "traffic GB; PRB ratio (1.0 = 100%); RSRP dBm",
+  "table1_prb_note": "Table1 observed initial PRB; Table5-derived PRB is separately labeled and not clipped to 100%.",
+  "nonbase_prb_note": "After initialization nonbase is closed; post PRB is blank, NOT an active PRB=0 observation.",
+  "source_sha256": {
+    "table_1_new_opt.csv": "21fcc15c2f2c9b373ca102cf67df2d3bd4e04167c9da72072311f769ea36a6b2",
+    "table_3.csv": "8fc8ff133bd810f9c1ef6912d927150b5c46b241b697114ec0f20e68f3ce7fc0",
+    "table_5.csv": "7ca9b3120b44add523874b06afd6c536bd149732a154877fe72ec970b3c0fd6c"
+  }
+}
