@@ -1,0 +1,51 @@
+name: Export V2 initial migration tables
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/export-v2-initial-migration.yml'
+      - 'tools/export_initial_migration.py'
+      - 'reports/v2_initial_migration/cell_initial_table1_prb.csv'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Rebuild and audit tables
+        run: python -B tools/export_initial_migration.py
+      - name: Validate reported totals and counts
+        run: |
+          python - <<'PY'
+          import json, math
+          from pathlib import Path
+          p = Path('reports/v2_initial_migration')
+          s = json.loads((p / 'summary.json').read_text(encoding='utf-8'))
+          assert s['cell_count'] == 260 and s['grid_count'] == 731
+          assert math.isclose(s['traffic_total_gb'], 3549.434377257, abs_tol=1e-6)
+          assert math.isclose(s['initial_nonbase_traffic_gb'], 720.215832717, abs_tol=1e-6)
+          assert math.isclose(s['post_migration_served_gb'] + s['post_migration_unserved_gb'], s['traffic_total_gb'], abs_tol=1e-6)
+          for f in ['cell_initial_vs_migrated.csv', 'grid_initial_vs_migrated.csv', 'grid_to_receiver_flow.csv']:
+              assert (p / f).is_file(), f
+          PY
+      - name: Commit generated reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/v2_initial_migration/cell_initial_vs_migrated.csv reports/v2_initial_migration/grid_initial_vs_migrated.csv reports/v2_initial_migration/grid_to_receiver_flow.csv reports/v2_initial_migration/summary.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate V2 initial nonbase migration PRB audit tables"
+            git push
+          fi
