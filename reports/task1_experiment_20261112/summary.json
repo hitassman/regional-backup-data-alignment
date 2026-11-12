@@ -1,0 +1,40 @@
+{
+  "baseline": {
+    "status": "verified_feasible",
+    "task": 1,
+    "cap": null,
+    "budget_seconds": 60,
+    "minutes": 640.31064568818,
+    "highest_prb": 1684.684005142,
+    "terminal_prb": 1757.475418196,
+    "termination": "working_sources_below_6",
+    "max_unallocated_gb": 2.2762081183,
+    "independent_pass": true,
+    "search_wall_seconds": 60.000639089,
+    "data_loading_seconds": 0.9901812099999887,
+    "engine_initialization_seconds": 0.008284251000006293,
+    "process_setup_seconds": 1.1583019589999992,
+    "final_validation_seconds": 36.938343887,
+    "validation_data_loading_seconds": 0.9414601629999879,
+    "export_seconds": 0.004828299999985575,
+    "end_to_end_seconds": 99.51570637000002,
+    "worker_error": null,
+    "actions": 24
+  },
+  "improvements": 0,
+  "trials": 2069,
+  "elapsed_seconds": 352.507784881,
+  "best_minutes": 640.31064568818,
+  "reason": "working_sources_below_6",
+  "independent_pass": true,
+  "previous_known_best_minutes": 725.775355,
+  "beats_previous": false,
+  "log": [
+    {
+      "kind": "baseline",
+      "minutes": 640.31064568818,
+      "at": 101.48372754400002,
+      "actions": 24
+    }
+  ]
+}
