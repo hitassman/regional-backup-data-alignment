@@ -1,0 +1,132 @@
+{
+  "original_minutes": 782.53852053288,
+  "best_minutes": 791.3345444802001,
+  "gain_minutes": 8.796023947320037,
+  "independently_verified": true,
+  "actions": 23,
+  "attempts": [
+    {
+      "target_minutes": 785,
+      "kind": "upper",
+      "control_times": [
+        0,
+        240,
+        360,
+        480,
+        600,
+        690,
+        740
+      ],
+      "solver_status": "Time limit reached",
+      "build_seconds": 0.5232715530000007,
+      "solve_seconds": 30.014694693999996,
+      "model_objective": Infinity,
+      "model_interpretation": "Upper is conservative proxy; estimated is a heuristic proxy. No model status alone certifies formal feasibility.",
+      "candidate": "unavailable"
+    },
+    {
+      "target_minutes": 790,
+      "kind": "upper",
+      "control_times": [
+        0,
+        240,
+        360,
+        480,
+        600,
+        690,
+        740
+      ],
+      "solver_status": "Optimal",
+      "build_seconds": 0.5099639099999962,
+      "solve_seconds": 5.078791537000001,
+      "model_objective": 0.7017,
+      "model_interpretation": "Upper is conservative proxy; estimated is a heuristic proxy. No model status alone certifies formal feasibility.",
+      "actions": 23,
+      "replay_minutes": 791.3345444802001,
+      "reason": "coverage_below_85pct",
+      "eligible": true,
+      "independent_pass": true
+    },
+    {
+      "target_minutes": 795,
+      "kind": "upper",
+      "control_times": [
+        0,
+        240,
+        360,
+        480,
+        600,
+        690,
+        740
+      ],
+      "solver_status": "Infeasible",
+      "build_seconds": 0.51372113299999,
+      "solve_seconds": 2.151137337999998,
+      "model_objective": Infinity,
+      "model_interpretation": "Upper is conservative proxy; estimated is a heuristic proxy. No model status alone certifies formal feasibility.",
+      "candidate": "unavailable"
+    },
+    {
+      "target_minutes": 785,
+      "kind": "upper",
+      "control_times": [
+        0,
+        200,
+        320,
+        440,
+        560,
+        650,
+        720,
+        760
+      ],
+      "solver_status": "Infeasible",
+      "build_seconds": 0.6093422189999984,
+      "solve_seconds": 8.165264839000002,
+      "model_objective": Infinity,
+      "model_interpretation": "Upper is conservative proxy; estimated is a heuristic proxy. No model status alone certifies formal feasibility.",
+      "candidate": "unavailable"
+    },
+    {
+      "target_minutes": 790,
+      "kind": "upper",
+      "control_times": [
+        0,
+        200,
+        320,
+        440,
+        560,
+        650,
+        720,
+        760
+      ],
+      "solver_status": "Infeasible",
+      "build_seconds": 0.5832085920000054,
+      "solve_seconds": 2.9105742139999933,
+      "model_objective": Infinity,
+      "model_interpretation": "Upper is conservative proxy; estimated is a heuristic proxy. No model status alone certifies formal feasibility.",
+      "candidate": "unavailable"
+    },
+    {
+      "target_minutes": 785,
+      "kind": "upper",
+      "control_times": [
+        0,
+        240,
+        360,
+        480,
+        600,
+        690,
+        740,
+        760
+      ],
+      "solver_status": "Time limit reached",
+      "build_seconds": 0.5907030550000059,
+      "solve_seconds": 40.015677043,
+      "model_objective": Infinity,
+      "model_interpretation": "Upper is conservative proxy; estimated is a heuristic proxy. No model status alone certifies formal feasibility.",
+      "candidate": "unavailable"
+    }
+  ],
+  "elapsed_seconds": 98.068156625,
+  "conclusion": "MILP candidate construction under original physics; model infeasibility does not prove formal infeasibility."
+}
