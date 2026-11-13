@@ -1,0 +1,31 @@
+name: Task1 specialist 745-minute experimental search
+on:
+  push:
+    branches: [experiment/task1-745-special-20261113]
+    paths: ['.github/workflows/task1-special-745.yml']
+permissions:
+  contents: write
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: experiment/task1-745-special-20261113
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - name: Search verified 745-minute schedule with experimental special cases
+        run: python -B tools/task1_special_745.py
+      - name: Persist verified results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f experiments/task1_745_special/results/*.json experiments/task1_745_special/results/*.csv || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Save task1 specialized improvement results"
+            git push
+          fi
