@@ -1,0 +1,56 @@
+{
+  "original_minutes": 775.5823191025199,
+  "best_minutes": 776.2603042047,
+  "gain_minutes": 0.6779851021799743,
+  "actions": 22,
+  "run_seconds": 572.79120621,
+  "scan_ceiling_seconds": 70,
+  "scan_elapsed_seconds": 27.928,
+  "independent_pass": true,
+  "counts": {
+    "tested": 3542,
+    "feasible": 1218,
+    "ineligible": 2324,
+    "scan_complete_elapsed_seconds": 27.928,
+    "restarts": 30,
+    "accepted_down": 324,
+    "duplicate": 13
+  },
+  "iterations": 3422,
+  "improvements": [
+    {
+      "minute": 775.78656669288,
+      "elapsed_seconds": 6.0411947019999985,
+      "actions": 21,
+      "origin": "limited_scan:AD6"
+    },
+    {
+      "minute": 775.9908142833,
+      "elapsed_seconds": 6.939486452000004,
+      "actions": 21,
+      "origin": "limited_scan:AD6"
+    },
+    {
+      "minute": 776.0577810972001,
+      "elapsed_seconds": 7.869202211000001,
+      "actions": 21,
+      "origin": "limited_scan:AD6"
+    },
+    {
+      "minute": 776.1950618736,
+      "elapsed_seconds": 12.829821578,
+      "actions": 21,
+      "origin": "limited_scan:AM1"
+    },
+    {
+      "minute": 776.2603042047,
+      "elapsed_seconds": 33.012849331,
+      "actions": 22,
+      "origin": "multi_time"
+    }
+  ],
+  "min_coverage": 645,
+  "min_working_sources": 6,
+  "max_unserved_gb": 435.5704831751,
+  "termination": "working_sources_below_6"
+}
