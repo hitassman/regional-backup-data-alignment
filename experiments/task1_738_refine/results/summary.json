@@ -1,0 +1,808 @@
+{
+  "model": "V2 2.1.1",
+  "original_minutes": 738.44057807868,
+  "best_minutes": 745.39167746622,
+  "improvement_minutes": 6.951099387540012,
+  "attempts": 2812,
+  "valid_candidates": 1848,
+  "elapsed_seconds": 423.62483639799996,
+  "independent_pass": true,
+  "actions": 16,
+  "new_record": true,
+  "minimum_covered": 647,
+  "minimum_working_sources": 6,
+  "maximum_unallocated_gb": 337.6000456929,
+  "termination": "working_sources_below_6",
+  "improvements": [
+    {
+      "description": "AE:541",
+      "minutes": 739.0717231101,
+      "actions": 16,
+      "elapsed_seconds": 8.624896821999997
+    },
+    {
+      "description": "AE:542",
+      "minutes": 739.70286814158,
+      "actions": 16,
+      "elapsed_seconds": 9.732322222999997
+    },
+    {
+      "description": "AE:543",
+      "minutes": 740.334013173,
+      "actions": 16,
+      "elapsed_seconds": 10.849139327000003
+    },
+    {
+      "description": "AE:544",
+      "minutes": 740.7772751787,
+      "actions": 16,
+      "elapsed_seconds": 11.974817649999999
+    },
+    {
+      "description": "coordinate:0:AC5:361",
+      "minutes": 740.96515820442,
+      "actions": 16,
+      "elapsed_seconds": 146.315957659
+    },
+    {
+      "description": "coordinate:0:AM1:405",
+      "minutes": 741.1618087026001,
+      "actions": 16,
+      "elapsed_seconds": 157.905609883
+    },
+    {
+      "description": "coordinate:1:AE3:545",
+      "minutes": 741.5963032357799,
+      "actions": 16,
+      "elapsed_seconds": 168.175918733
+    },
+    {
+      "description": "coordinate:1:AE3:546",
+      "minutes": 742.2274482672,
+      "actions": 16,
+      "elapsed_seconds": 169.310590905
+    },
+    {
+      "description": "coordinate:1:AE3:549",
+      "minutes": 743.0465145969,
+      "actions": 16,
+      "elapsed_seconds": 170.475240918
+    },
+    {
+      "description": "coordinate:1:AC5:366",
+      "minutes": 743.0844763224,
+      "actions": 16,
+      "elapsed_seconds": 187.374576623
+    },
+    {
+      "description": "coordinate:1:AC5:371",
+      "minutes": 744.00671082372,
+      "actions": 16,
+      "elapsed_seconds": 188.50003288
+    },
+    {
+      "description": "coordinate:1:AM1:410",
+      "minutes": 744.0591301338,
+      "actions": 16,
+      "elapsed_seconds": 198.893314488
+    },
+    {
+      "description": "coordinate:1:AM1:415",
+      "minutes": 744.12088336158,
+      "actions": 16,
+      "elapsed_seconds": 200.02385893
+    },
+    {
+      "description": "coordinate:2:AE3:550",
+      "minutes": 744.752028393,
+      "actions": 16,
+      "elapsed_seconds": 210.594956816
+    },
+    {
+      "description": "coordinate:2:AE3:551",
+      "minutes": 745.00714394232,
+      "actions": 16,
+      "elapsed_seconds": 211.77185634
+    },
+    {
+      "description": "coordinate:2:AR1:655",
+      "minutes": 745.0717456705199,
+      "actions": 16,
+      "elapsed_seconds": 215.95870615700002
+    },
+    {
+      "description": "coordinate:2:AC5:372",
+      "minutes": 745.38317342442,
+      "actions": 16,
+      "elapsed_seconds": 229.7697628
+    },
+    {
+      "description": "coordinate:2:AM1:417",
+      "minutes": 745.39167746622,
+      "actions": 16,
+      "elapsed_seconds": 240.74848409799998
+    }
+  ],
+  "probes": [
+    {
+      "desc": "AE:0",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:240",
+      "minutes": 733.9329747657
+    },
+    {
+      "desc": "AE:360",
+      "minutes": 733.9329747655199
+    },
+    {
+      "desc": "AE:420",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:450",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:470",
+      "minutes": 733.9329747655199
+    },
+    {
+      "desc": "AE:475",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:480",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:485",
+      "minutes": 733.9329747657
+    },
+    {
+      "desc": "AE:490",
+      "minutes": 733.9329747657
+    },
+    {
+      "desc": "AE:495",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:500",
+      "minutes": 733.9329747657
+    },
+    {
+      "desc": "AE:505",
+      "minutes": 733.9329747657
+    },
+    {
+      "desc": "AE:510",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:515",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:520",
+      "minutes": 733.9329747657
+    },
+    {
+      "desc": "AE:521",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:522",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:523",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:524",
+      "minutes": 733.9329747657
+    },
+    {
+      "desc": "AE:525",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:526",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:527",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:528",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:529",
+      "minutes": 733.9329747657
+    },
+    {
+      "desc": "AE:530",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:531",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:532",
+      "minutes": 733.93297476558
+    },
+    {
+      "desc": "AE:533",
+      "minutes": 734.02256285868
+    },
+    {
+      "desc": "AE:534",
+      "minutes": 734.6537078902201
+    },
+    {
+      "desc": "AE:535",
+      "minutes": 735.2848529215801
+    },
+    {
+      "desc": "AE:536",
+      "minutes": 735.915997953
+    },
+    {
+      "desc": "AE:537",
+      "minutes": 736.54714298442
+    },
+    {
+      "desc": "AE:538",
+      "minutes": 737.1782880159001
+    },
+    {
+      "desc": "AE:539",
+      "minutes": 737.80943304732
+    },
+    {
+      "desc": "AE:541",
+      "minutes": 739.0717231101
+    },
+    {
+      "desc": "AE:542",
+      "minutes": 739.70286814158
+    },
+    {
+      "desc": "AE:543",
+      "minutes": 740.334013173
+    },
+    {
+      "desc": "AE:544",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:545",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:546",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:547",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:548",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:549",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:550",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:551",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:552",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:553",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:554",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:555",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:556",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:557",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:558",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:559",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:560",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:561",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:562",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:563",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:564",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:565",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:566",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:567",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:568",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:569",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:570",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:571",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:572",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:573",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:574",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:575",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:576",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:577",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:578",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:579",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:580",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:581",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:582",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:583",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:584",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:585",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:586",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:587",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:588",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:589",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:590",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:591",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:592",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:593",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:594",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:595",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:596",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:597",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:598",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:599",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:600",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:601",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:602",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:603",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:604",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:605",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:606",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:607",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:608",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:609",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:610",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:611",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:612",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:613",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:614",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:615",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:616",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:617",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:618",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:619",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:620",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:621",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:622",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:623",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:624",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:625",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:626",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:627",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:628",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:629",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:630",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:631",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:632",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:633",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:634",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:635",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:636",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:637",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:638",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:639",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:640",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:641",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:642",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:643",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:644",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:645",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:646",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:647",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:648",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:649",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:650",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:651",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:652",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:653",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:654",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:655",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:656",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:657",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:658",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:659",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:660",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:661",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:662",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:663",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:664",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:665",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:666",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:667",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:668",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:669",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:670",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:671",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:672",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:673",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:674",
+      "minutes": 740.7772751787
+    },
+    {
+      "desc": "AE:675",
+      "minutes": 740.7772751787
+    }
+  ]
+}
