@@ -158,7 +158,13 @@ def main():
                     if not rr.carrier_shutdown:continue
                     xprev=h.val(x[r,k-1])>.5
                     xcurr=h.val(x[r,k])>.5
-                    if xprev!=xcurr:
+                    newly_woken=(h.val(y[rr.group,k-1])<.5 and h.val(y[rr.group,k])>.5)
+                    # Group wake may leave a carrier-shutdown-capable RRU off.
+                    # This requires an explicit simultaneous mode-4 close even
+                    # though x was 0 while the group was sleeping.
+                    if newly_woken and not xcurr:
+                        events.append(ControlEvent(t,"关闭","方式4",rr.group,r))
+                    elif xprev!=xcurr:
                         events.append(ControlEvent(t,"开启" if xcurr else "关闭","方式4",rr.group,r))
             row["controls"]=len(events)
             try:
