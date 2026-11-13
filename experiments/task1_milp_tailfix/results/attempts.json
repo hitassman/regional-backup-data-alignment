@@ -11,7 +11,7 @@
       795
     ],
     "status": "Infeasible",
-    "wall_seconds": 0.484065889,
+    "wall_seconds": 0.482530268000005,
     "objective": null,
     "candidate": "none"
   },
@@ -27,7 +27,7 @@
       800
     ],
     "status": "Infeasible",
-    "wall_seconds": 0.47362659100000215,
+    "wall_seconds": 0.4709898539999955,
     "objective": null,
     "candidate": "none"
   },
@@ -43,7 +43,7 @@
       800
     ],
     "status": "Infeasible",
-    "wall_seconds": 0.4693641910000039,
+    "wall_seconds": 0.47357101600000107,
     "objective": null,
     "candidate": "none"
   },
@@ -59,7 +59,7 @@
       805
     ],
     "status": "Infeasible",
-    "wall_seconds": 0.47109414900000246,
+    "wall_seconds": 0.46500170299999866,
     "objective": null,
     "candidate": "none"
   },
@@ -76,7 +76,7 @@
       800
     ],
     "status": "Infeasible",
-    "wall_seconds": 0.5745760900000008,
+    "wall_seconds": 0.5701205139999956,
     "objective": null,
     "candidate": "none"
   },
@@ -93,7 +93,7 @@
       810
     ],
     "status": "Infeasible",
-    "wall_seconds": 0.5653882959999947,
+    "wall_seconds": 0.553871633,
     "objective": null,
     "candidate": "none"
   }
