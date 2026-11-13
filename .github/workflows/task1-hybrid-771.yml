@@ -1,0 +1,31 @@
+name: Task1 hybrid 771-minute search
+on:
+  push:
+    branches: [experiment/task1-771-hybrid-20261113]
+    paths: ['.github/workflows/task1-hybrid-771.yml']
+permissions:
+  contents: write
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: experiment/task1-771-hybrid-20261113
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - name: Ablate and hybrid-search under original V2 rules
+        run: python -B tools/task1_hybrid_771.py
+      - name: Persist results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f experiments/task1_771_hybrid/results/*.json experiments/task1_771_hybrid/results/*.csv || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Record Task1 hybrid results and independently verified schedule"
+            git push
+          fi
