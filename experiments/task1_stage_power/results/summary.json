@@ -1,0 +1,176 @@
+{
+  "original_minutes": 791.5361971024801,
+  "best_minutes": 791.5361971024801,
+  "gain_minutes": 0.0,
+  "independently_verified": true,
+  "actions": 23,
+  "attempts": [
+    {
+      "target_minutes": 795,
+      "alpha": 1.0,
+      "method": "stage_power",
+      "control_times": [
+        0,
+        240,
+        360,
+        480,
+        600,
+        690,
+        740
+      ],
+      "solver_status": "Infeasible",
+      "build_seconds": 0.6356949420000007,
+      "solve_seconds": 2.030624764999999,
+      "model_objective": null,
+      "model_interpretation": "Calibrated PRB surrogate is for constructing candidates only; exact V2 replay and independent validator certify results.",
+      "candidate": "unavailable"
+    },
+    {
+      "target_minutes": 800,
+      "alpha": 1.0,
+      "method": "stage_power",
+      "control_times": [
+        0,
+        240,
+        360,
+        480,
+        600,
+        690,
+        740
+      ],
+      "solver_status": "Infeasible",
+      "build_seconds": 0.6199102049999965,
+      "solve_seconds": 1.9922804980000066,
+      "model_objective": null,
+      "model_interpretation": "Calibrated PRB surrogate is for constructing candidates only; exact V2 replay and independent validator certify results.",
+      "candidate": "unavailable"
+    },
+    {
+      "target_minutes": 800,
+      "alpha": 1.08,
+      "method": "stage_power",
+      "control_times": [
+        0,
+        240,
+        360,
+        480,
+        600,
+        690,
+        740
+      ],
+      "solver_status": "Infeasible",
+      "build_seconds": 0.6101790329999943,
+      "solve_seconds": 2.011272146000003,
+      "model_objective": null,
+      "model_interpretation": "Calibrated PRB surrogate is for constructing candidates only; exact V2 replay and independent validator certify results.",
+      "candidate": "unavailable"
+    },
+    {
+      "target_minutes": 800,
+      "alpha": 1.0,
+      "method": "stage_power",
+      "control_times": [
+        0,
+        240,
+        360,
+        480,
+        600,
+        690,
+        740,
+        765
+      ],
+      "solver_status": "Infeasible",
+      "build_seconds": 0.6988731870000038,
+      "solve_seconds": 2.3677631859999977,
+      "model_objective": null,
+      "model_interpretation": "Calibrated PRB surrogate is for constructing candidates only; exact V2 replay and independent validator certify results.",
+      "candidate": "unavailable"
+    },
+    {
+      "target_minutes": 800,
+      "alpha": 1.1,
+      "method": "stage_power",
+      "control_times": [
+        0,
+        240,
+        360,
+        480,
+        600,
+        690,
+        740,
+        765
+      ],
+      "solver_status": "Infeasible",
+      "build_seconds": 0.7336143449999994,
+      "solve_seconds": 2.226821938999997,
+      "model_objective": null,
+      "model_interpretation": "Calibrated PRB surrogate is for constructing candidates only; exact V2 replay and independent validator certify results.",
+      "candidate": "unavailable"
+    },
+    {
+      "target_minutes": 810,
+      "alpha": 1.05,
+      "method": "stage_power",
+      "control_times": [
+        0,
+        240,
+        360,
+        480,
+        600,
+        690,
+        740,
+        770
+      ],
+      "solver_status": "Infeasible",
+      "build_seconds": 0.6962828890000026,
+      "solve_seconds": 2.989463651000001,
+      "model_objective": null,
+      "model_interpretation": "Calibrated PRB surrogate is for constructing candidates only; exact V2 replay and independent validator certify results.",
+      "candidate": "unavailable"
+    },
+    {
+      "target_minutes": 790,
+      "alpha": 1.1,
+      "method": "stage_power",
+      "control_times": [
+        0,
+        200,
+        320,
+        440,
+        560,
+        650,
+        720,
+        760
+      ],
+      "solver_status": "Time limit reached",
+      "build_seconds": 0.6968232070000013,
+      "solve_seconds": 45.017998391000006,
+      "model_objective": null,
+      "model_interpretation": "Calibrated PRB surrogate is for constructing candidates only; exact V2 replay and independent validator certify results.",
+      "candidate": "unavailable"
+    },
+    {
+      "target_minutes": 800,
+      "alpha": 1.1,
+      "method": "stage_power",
+      "control_times": [
+        0,
+        200,
+        320,
+        440,
+        560,
+        650,
+        720,
+        760
+      ],
+      "solver_status": "Infeasible",
+      "build_seconds": 0.6957101309999985,
+      "solve_seconds": 4.782187639,
+      "model_objective": null,
+      "model_interpretation": "Calibrated PRB surrogate is for constructing candidates only; exact V2 replay and independent validator certify results.",
+      "candidate": "unavailable"
+    }
+  ],
+  "elapsed_seconds": 72.179933665,
+  "conclusion": "MILP candidate construction under original physics; model infeasibility does not prove formal infeasibility."
+}
