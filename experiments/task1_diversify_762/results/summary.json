@@ -1,0 +1,28 @@
+{
+  "original_minutes": 762.69125601132,
+  "best_minutes": 766.1869299461999,
+  "gain_minutes": 3.49567393487996,
+  "actions": 21,
+  "independent_pass": true,
+  "elapsed_seconds": 637.1384066329999,
+  "min_covered": 655,
+  "min_working_sources": 6,
+  "termination": "working_sources_below_6",
+  "stats": {
+    "trials": 2477,
+    "valid": 1338,
+    "illegal": 1139,
+    "accepted_down": 291,
+    "improvements": 1,
+    "restarts": 15
+  },
+  "improvements": [
+    {
+      "minutes": 766.1869299461999,
+      "seconds": 611.974145129,
+      "actions": 21,
+      "operator": "shift_one"
+    }
+  ],
+  "method": "annealed multi-start diversified device-wake local search with independent replay and validator"
+}
