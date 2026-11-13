@@ -1,0 +1,31 @@
+name: Task1 766-minute ablation and tail handover
+on:
+  push:
+    branches: [experiment/task1-766-ablation-20261113]
+    paths: ['.github/workflows/task1-ablation-766.yml']
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: experiment/task1-766-ablation-20261113
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - name: Ablate and optimize under unchanged V2 rules
+        run: python -B tools/task1_ablate_766.py
+      - name: Commit verified results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f experiments/task1_766_ablation/results/*.json experiments/task1_766_ablation/results/*.csv || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Record 766-minute ablation and late source experiments"
+            git push
+          fi
