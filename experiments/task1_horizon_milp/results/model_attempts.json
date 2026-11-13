@@ -1,0 +1,115 @@
+[
+  {
+    "target_minutes": 780,
+    "kind": "upper",
+    "control_times": [
+      0,
+      240,
+      360,
+      480,
+      600,
+      690,
+      740
+    ],
+    "solver_status": "Optimal",
+    "build_seconds": 0.8479247220000161,
+    "solve_seconds": 15.202595363,
+    "model_objective": 0.6627500000000001,
+    "model_interpretation": "Upper is conservative proxy; estimated is a heuristic proxy. No model status alone certifies formal feasibility.",
+    "actions": 20,
+    "replay_minutes": 782.53852053288,
+    "reason": "working_sources_below_6",
+    "eligible": true,
+    "independent_pass": true
+  },
+  {
+    "target_minutes": 780,
+    "kind": "estimated",
+    "control_times": [
+      0,
+      240,
+      360,
+      480,
+      600,
+      690,
+      740
+    ],
+    "solver_status": "Optimal",
+    "build_seconds": 0.8388270739999939,
+    "solve_seconds": 5.38865506999997,
+    "model_objective": 0.6649,
+    "model_interpretation": "Upper is conservative proxy; estimated is a heuristic proxy. No model status alone certifies formal feasibility.",
+    "actions": 21,
+    "replay_minutes": 458.3054659404,
+    "reason": "working_sources_below_6",
+    "eligible": false
+  },
+  {
+    "target_minutes": 800,
+    "kind": "estimated",
+    "control_times": [
+      0,
+      240,
+      360,
+      480,
+      600,
+      690,
+      740
+    ],
+    "solver_status": "Optimal",
+    "build_seconds": 0.8640257600000041,
+    "solve_seconds": 4.871100220000017,
+    "model_objective": 0.6632,
+    "model_interpretation": "Upper is conservative proxy; estimated is a heuristic proxy. No model status alone certifies formal feasibility.",
+    "actions": 21,
+    "replay_minutes": 458.30546594052,
+    "reason": "working_sources_below_6",
+    "eligible": false
+  },
+  {
+    "target_minutes": 780,
+    "kind": "estimated",
+    "control_times": [
+      0,
+      200,
+      320,
+      440,
+      560,
+      650,
+      720,
+      760
+    ],
+    "solver_status": "Optimal",
+    "build_seconds": 0.9692003080000404,
+    "solve_seconds": 6.274235995999959,
+    "model_objective": 0.74485,
+    "model_interpretation": "Upper is conservative proxy; estimated is a heuristic proxy. No model status alone certifies formal feasibility.",
+    "actions": 17,
+    "replay_minutes": 411.03511609638,
+    "reason": "working_sources_below_6",
+    "eligible": false
+  },
+  {
+    "target_minutes": 800,
+    "kind": "estimated",
+    "control_times": [
+      0,
+      200,
+      320,
+      440,
+      560,
+      650,
+      720,
+      760
+    ],
+    "solver_status": "Optimal",
+    "build_seconds": 0.9974642749999703,
+    "solve_seconds": 9.731646918000024,
+    "model_objective": 0.7549,
+    "model_interpretation": "Upper is conservative proxy; estimated is a heuristic proxy. No model status alone certifies formal feasibility.",
+    "actions": 23,
+    "replay_minutes": 411.0252648111,
+    "reason": "working_sources_below_6",
+    "eligible": false
+  }
+]
