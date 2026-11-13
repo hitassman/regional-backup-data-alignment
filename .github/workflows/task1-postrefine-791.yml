@@ -1,0 +1,31 @@
+name: Task1 post-refine reconstructed 791
+on:
+  push:
+    branches: [experiment/task1-791-postrefine-20261113]
+    paths: ['.github/workflows/task1-postrefine-791.yml']
+permissions:
+  contents: write
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 11
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: experiment/task1-791-postrefine-20261113
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - name: Refine fresh 791-minute MILP construction
+        run: python -B tools/task1_postrefine_791.py
+      - name: Commit verified best and report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f experiments/task1_791_postrefine/results/*.json experiments/task1_791_postrefine/results/*.csv || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Record 791-minute post-refinement with independent V2 verification"
+            git push
+          fi
