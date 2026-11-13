@@ -1,0 +1,56 @@
+{
+  "original_minutes": 774.1260298632,
+  "best_minutes": 775.5823191025199,
+  "gain_minutes": 1.4562892393200144,
+  "actions": 21,
+  "elapsed_seconds": 575.545263069,
+  "independent_pass": true,
+  "stats": {
+    "evaluated": 2088,
+    "valid": 958,
+    "downhill": 0,
+    "restarts": 0
+  },
+  "minimum_coverage": 654,
+  "minimum_working_sources": 6,
+  "maximum_unserved_gb": 251.4141779762,
+  "reason": "working_sources_below_6",
+  "improvements": [
+    {
+      "minutes": 774.5563058494199,
+      "tag": "scan:AR1",
+      "actions": 21,
+      "seconds": 8.994605325000009
+    },
+    {
+      "minutes": 774.56108115078,
+      "tag": "scan:AR1",
+      "actions": 21,
+      "seconds": 10.650367510999999
+    },
+    {
+      "minutes": 774.76532874108,
+      "tag": "scan:AD6",
+      "actions": 21,
+      "seconds": 84.495530276
+    },
+    {
+      "minutes": 775.1738239218,
+      "tag": "scan:AD6",
+      "actions": 21,
+      "seconds": 86.231622895
+    },
+    {
+      "minutes": 775.41685782198,
+      "tag": "scan:AD6",
+      "actions": 21,
+      "seconds": 87.96908135100001
+    },
+    {
+      "minutes": 775.5823191025199,
+      "tag": "pair:AR1:AE3",
+      "actions": 21,
+      "seconds": 156.017196033
+    }
+  ]
+}
