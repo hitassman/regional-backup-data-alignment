@@ -1,0 +1,131 @@
+{
+  "original_minutes": 791.5361971024801,
+  "best_minutes": 791.5361971024801,
+  "gain_minutes": 0.0,
+  "actions": 23,
+  "initial_alive_sources": [
+    "AA",
+    "AC",
+    "AD",
+    "AE",
+    "AM",
+    "AP",
+    "AR",
+    "BC",
+    "BE"
+  ],
+  "initial_energy_kwh": {
+    "AA": 2.872001403437946,
+    "AC": 2.875422648118751,
+    "AD": 3.389807712080092,
+    "AE": 1.5670647110520133,
+    "AM": 2.065854828811729,
+    "AP": 2.1053562084048485,
+    "AR": 2.430944817932219,
+    "BC": 2.0587717930775247,
+    "BE": 0.21555923109562514
+  },
+  "model": "fixed verified prefix through minute 600; two-way source energy and end-interval coverage",
+  "independent_pass": true,
+  "elapsed_seconds": 6.390408007000001,
+  "attempts": [
+    {
+      "target": 795,
+      "alpha": 1.0,
+      "stage_grid": [
+        600,
+        690,
+        740,
+        760,
+        780,
+        795
+      ],
+      "status": "Infeasible",
+      "wall_seconds": 0.484065889,
+      "objective": null,
+      "candidate": "none"
+    },
+    {
+      "target": 800,
+      "alpha": 1.0,
+      "stage_grid": [
+        600,
+        690,
+        740,
+        760,
+        780,
+        800
+      ],
+      "status": "Infeasible",
+      "wall_seconds": 0.47362659100000215,
+      "objective": null,
+      "candidate": "none"
+    },
+    {
+      "target": 800,
+      "alpha": 0.95,
+      "stage_grid": [
+        600,
+        690,
+        740,
+        760,
+        780,
+        800
+      ],
+      "status": "Infeasible",
+      "wall_seconds": 0.4693641910000039,
+      "objective": null,
+      "candidate": "none"
+    },
+    {
+      "target": 805,
+      "alpha": 1.0,
+      "stage_grid": [
+        600,
+        690,
+        740,
+        760,
+        780,
+        805
+      ],
+      "status": "Infeasible",
+      "wall_seconds": 0.47109414900000246,
+      "objective": null,
+      "candidate": "none"
+    },
+    {
+      "target": 800,
+      "alpha": 0.98,
+      "stage_grid": [
+        600,
+        660,
+        700,
+        740,
+        760,
+        780,
+        800
+      ],
+      "status": "Infeasible",
+      "wall_seconds": 0.5745760900000008,
+      "objective": null,
+      "candidate": "none"
+    },
+    {
+      "target": 810,
+      "alpha": 0.95,
+      "stage_grid": [
+        600,
+        660,
+        700,
+        740,
+        760,
+        780,
+        810
+      ],
+      "status": "Infeasible",
+      "wall_seconds": 0.5653882959999947,
+      "objective": null,
+      "candidate": "none"
+    }
+  ]
+}
