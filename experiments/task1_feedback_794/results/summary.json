@@ -1,0 +1,40 @@
+{
+  "start_minutes": 794.03929201062,
+  "best_minutes": 794.6650657377,
+  "gain_minutes": 0.625773727080059,
+  "actions": 23,
+  "elapsed_seconds": 396.298835383,
+  "counts": {
+    "evaluated": 1151,
+    "eligible": 470,
+    "ineligible": 681,
+    "restarts": 8,
+    "downhill": 46
+  },
+  "iteration": 748,
+  "improvements": [
+    {
+      "time_min": 794.3521788741,
+      "actions": 23,
+      "operator": "target:AR7",
+      "elapsed_seconds": 7.101458815000001
+    },
+    {
+      "time_min": 794.5639491354,
+      "actions": 23,
+      "operator": "feedback_save:AR",
+      "elapsed_seconds": 160.82508555
+    },
+    {
+      "time_min": 794.6650657377,
+      "actions": 23,
+      "operator": "feedback_save:AE",
+      "elapsed_seconds": 166.720047622
+    }
+  ],
+  "starting_basins": 4,
+  "independently_verified": true,
+  "min_coverage": 647,
+  "min_working_sources": 6,
+  "final_reason": "working_sources_below_6"
+}
