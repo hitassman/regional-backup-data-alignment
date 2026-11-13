@@ -1,0 +1,372 @@
+{
+  "start_minutes": 766.1869299461999,
+  "best_minutes": 771.1140979593,
+  "gain_minutes": 4.9271680131000295,
+  "actions": 21,
+  "trials": 3209,
+  "valid_candidates": 1483,
+  "elapsed_seconds": 542.801924076,
+  "minimum_covered": 668,
+  "minimum_working_sources": 6,
+  "maximum_unserved_gb": 237.6661278207,
+  "independent_pass": true,
+  "termination": "working_sources_below_6",
+  "improvements": [
+    {
+      "label": "coordinate:0:9:1",
+      "minutes": 766.39117753662,
+      "actions": 21,
+      "elapsed": 20.100531035000003
+    },
+    {
+      "label": "coordinate:0:9:2",
+      "minutes": 766.59542512692,
+      "actions": 21,
+      "elapsed": 20.954349051999998
+    },
+    {
+      "label": "coordinate:0:9:5",
+      "minutes": 767.208167898,
+      "actions": 21,
+      "elapsed": 21.863203326000004
+    },
+    {
+      "label": "coordinate:0:9:10",
+      "minutes": 767.24161408272,
+      "actions": 21,
+      "elapsed": 22.847319852
+    },
+    {
+      "label": "coordinate:0:14:1",
+      "minutes": 767.671890069,
+      "actions": 21,
+      "elapsed": 41.347935174
+    },
+    {
+      "label": "coordinate:0:14:2",
+      "minutes": 768.10216605528,
+      "actions": 21,
+      "elapsed": 42.491480451
+    },
+    {
+      "label": "coordinate:0:14:5",
+      "minutes": 768.2294058498001,
+      "actions": 21,
+      "elapsed": 43.411267694
+    },
+    {
+      "label": "coordinate:1:9:1",
+      "minutes": 768.4336534401,
+      "actions": 21,
+      "elapsed": 71.933134812
+    },
+    {
+      "label": "coordinate:1:9:2",
+      "minutes": 768.6379010305201,
+      "actions": 21,
+      "elapsed": 72.866008262
+    },
+    {
+      "label": "coordinate:1:9:5",
+      "minutes": 768.7669492321199,
+      "actions": 21,
+      "elapsed": 73.768334554
+    },
+    {
+      "label": "coordinate:1:10:1",
+      "minutes": 768.9694723395,
+      "actions": 21,
+      "elapsed": 77.17141518400001
+    },
+    {
+      "label": "coordinate:1:10:2",
+      "minutes": 769.17199544688,
+      "actions": 21,
+      "elapsed": 78.02944655600001
+    },
+    {
+      "label": "coordinate:1:10:5",
+      "minutes": 769.2506438016,
+      "actions": 21,
+      "elapsed": 78.99294453300001
+    },
+    {
+      "label": "coordinate:2:9:1",
+      "minutes": 769.39299401412,
+      "actions": 21,
+      "elapsed": 114.859130703
+    },
+    {
+      "label": "coordinate:2:14:1",
+      "minutes": 769.4548913919,
+      "actions": 21,
+      "elapsed": 130.159251571
+    },
+    {
+      "label": "coordinate:3:9:1",
+      "minutes": 769.65913898232,
+      "actions": 21,
+      "elapsed": 159.06908102
+    },
+    {
+      "label": "coordinate:3:9:2",
+      "minutes": 769.77956476902,
+      "actions": 21,
+      "elapsed": 159.94950429
+    },
+    {
+      "label": "coordinate:3:10:1",
+      "minutes": 769.8232700003999,
+      "actions": 21,
+      "elapsed": 163.548818622
+    },
+    {
+      "label": "coordinate:3:14:1",
+      "minutes": 769.8633865726199,
+      "actions": 21,
+      "elapsed": 176.973103144
+    },
+    {
+      "label": "multi_tail",
+      "minutes": 769.98208787622,
+      "actions": 21,
+      "elapsed": 500.402737292
+    },
+    {
+      "label": "multi_tail",
+      "minutes": 770.25354598668,
+      "actions": 21,
+      "elapsed": 502.67479519899996
+    },
+    {
+      "label": "multi_tail",
+      "minutes": 770.2718817534,
+      "actions": 21,
+      "elapsed": 504.504526874
+    },
+    {
+      "label": "multi_tail",
+      "minutes": 770.6803769339999,
+      "actions": 21,
+      "elapsed": 524.055357818
+    },
+    {
+      "label": "multi_tail",
+      "minutes": 771.1140979593,
+      "actions": 21,
+      "elapsed": 524.911791294
+    }
+  ],
+  "ablations": [
+    {
+      "index": 0,
+      "minute": 0,
+      "action": "关闭",
+      "mode": "方式4",
+      "group": "AD6",
+      "rru": "AD6_1",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 1,
+      "minute": 0,
+      "action": "关闭",
+      "mode": "方式4",
+      "group": "AK2",
+      "rru": "AK2_1",
+      "minutes": 766.1869299461999,
+      "changed_from_baseline": 0.0
+    },
+    {
+      "index": 2,
+      "minute": 0,
+      "action": "关闭",
+      "mode": "方式4",
+      "group": "AM1",
+      "rru": "AM1_1",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 3,
+      "minute": 0,
+      "action": "关闭",
+      "mode": "方式4",
+      "group": "AO3",
+      "rru": "AO3_1",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 4,
+      "minute": 0,
+      "action": "关闭",
+      "mode": "方式4",
+      "group": "AP9",
+      "rru": "AP9_1",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 5,
+      "minute": 0,
+      "action": "关闭",
+      "mode": "方式4",
+      "group": "AQ6",
+      "rru": "AQ6_1",
+      "minutes": 766.18692994632,
+      "changed_from_baseline": 1.2005330063402653e-10
+    },
+    {
+      "index": 6,
+      "minute": 290,
+      "action": "开启",
+      "mode": "方式4",
+      "group": "AO3",
+      "rru": "AO3_1",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 7,
+      "minute": 325,
+      "action": "开启",
+      "mode": "方式1",
+      "group": "AA6",
+      "rru": "",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 8,
+      "minute": 472,
+      "action": "开启",
+      "mode": "方式2",
+      "group": "AC5",
+      "rru": "",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 9,
+      "minute": 350,
+      "action": "开启",
+      "mode": "方式4",
+      "group": "AD6",
+      "rru": "AD6_1",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 10,
+      "minute": 532,
+      "action": "开启",
+      "mode": "方式4",
+      "group": "AM1",
+      "rru": "AM1_1",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 11,
+      "minute": 350,
+      "action": "关闭",
+      "mode": "方式4",
+      "group": "AO3",
+      "rru": "AO3_1",
+      "minutes": 766.18692994602,
+      "changed_from_baseline": -1.7996626411331818e-10
+    },
+    {
+      "index": 12,
+      "minute": 387,
+      "action": "开启",
+      "mode": "方式3",
+      "group": "BC2",
+      "rru": "",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 13,
+      "minute": 407,
+      "action": "开启",
+      "mode": "方式4",
+      "group": "AP9",
+      "rru": "AP9_1",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 14,
+      "minute": 704,
+      "action": "开启",
+      "mode": "方式1",
+      "group": "AR1",
+      "rru": "",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 15,
+      "minute": 599,
+      "action": "开启",
+      "mode": "方式2",
+      "group": "AE3",
+      "rru": "",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 16,
+      "minute": 219,
+      "action": "开启",
+      "mode": "方式3",
+      "group": "BF6",
+      "rru": "",
+      "minutes": 766.18692994608,
+      "changed_from_baseline": -1.199396137963049e-10
+    },
+    {
+      "index": 17,
+      "minute": 748,
+      "action": "开启",
+      "mode": "方式2",
+      "group": "AC3",
+      "rru": "",
+      "minutes": 766.1869299461999,
+      "changed_from_baseline": 0.0
+    },
+    {
+      "index": 18,
+      "minute": 700,
+      "action": "关闭",
+      "mode": "方式4",
+      "group": "AP9",
+      "rru": "AP9_1",
+      "minutes": 766.1869299461999,
+      "changed_from_baseline": 0.0
+    },
+    {
+      "index": 19,
+      "minute": 388,
+      "action": "开启",
+      "mode": "方式2",
+      "group": "BE1",
+      "rru": "",
+      "minutes": null,
+      "changed_from_baseline": null
+    },
+    {
+      "index": 20,
+      "minute": 300,
+      "action": "开启",
+      "mode": "方式3",
+      "group": "BA11",
+      "rru": "",
+      "minutes": 766.18692994602,
+      "changed_from_baseline": -1.7996626411331818e-10
+    }
+  ]
+}
