@@ -1,0 +1,32 @@
+{
+  "original_minutes": 791.3345444802001,
+  "best_minutes": 791.5361971024801,
+  "gain_minutes": 0.20165262228001524,
+  "actions": 23,
+  "run_seconds": 362.651351889,
+  "scan_ceiling_seconds": 85,
+  "scan_elapsed_seconds": 43.688,
+  "independent_pass": true,
+  "counts": {
+    "tested": 1723,
+    "feasible": 672,
+    "ineligible": 1051,
+    "scan_complete_elapsed_seconds": 43.688,
+    "restarts": 14,
+    "accepted_down": 138,
+    "duplicate": 5
+  },
+  "iterations": 1515,
+  "improvements": [
+    {
+      "minute": 791.5361971024801,
+      "elapsed_seconds": 3.858859958,
+      "actions": 23,
+      "origin": "limited_scan:AC5"
+    }
+  ],
+  "min_coverage": 647,
+  "min_working_sources": 6,
+  "max_unserved_gb": 196.4596231975,
+  "termination": "working_sources_below_6"
+}
