@@ -1,0 +1,82 @@
+{
+  "start_minutes": 791.5361971024801,
+  "best_minutes": 794.03929201062,
+  "gain_minutes": 2.5030949081399285,
+  "actions": 23,
+  "elapsed_seconds": 542.468192613,
+  "counts": {
+    "evaluated": 1973,
+    "eligible": 772,
+    "ineligible": 1201,
+    "restarts": 16,
+    "downhill": 82
+  },
+  "iteration": 1434,
+  "improvements": [
+    {
+      "time_min": 791.56783537182,
+      "actions": 23,
+      "operator": "target:AR7",
+      "elapsed_seconds": 51.695337157000004
+    },
+    {
+      "time_min": 792.1619708295,
+      "actions": 23,
+      "operator": "feedback_save:AE",
+      "elapsed_seconds": 132.035593829
+    },
+    {
+      "time_min": 792.16705812438,
+      "actions": 23,
+      "operator": "feedback_save:AR",
+      "elapsed_seconds": 135.937520004
+    },
+    {
+      "time_min": 792.76628087718,
+      "actions": 23,
+      "operator": "feedback_save:AE",
+      "elapsed_seconds": 138.841417987
+    },
+    {
+      "time_min": 792.9433642829999,
+      "actions": 23,
+      "operator": "feedback_save:AD",
+      "elapsed_seconds": 410.47324012
+    },
+    {
+      "time_min": 793.10063142018,
+      "actions": 23,
+      "operator": "feedback_save:AD",
+      "elapsed_seconds": 412.21455368100004
+    },
+    {
+      "time_min": 793.41351828372,
+      "actions": 23,
+      "operator": "feedback_save:AR",
+      "elapsed_seconds": 459.77808444600004
+    },
+    {
+      "time_min": 793.5454591065,
+      "actions": 23,
+      "operator": "multi_structural",
+      "elapsed_seconds": 461.29632196800003
+    },
+    {
+      "time_min": 793.881454104,
+      "actions": 23,
+      "operator": "feedback_save:AC",
+      "elapsed_seconds": 470.21149520800003
+    },
+    {
+      "time_min": 794.03929201062,
+      "actions": 23,
+      "operator": "feedback_save:AD",
+      "elapsed_seconds": 484.733386513
+    }
+  ],
+  "starting_basins": 4,
+  "independently_verified": true,
+  "min_coverage": 647,
+  "min_working_sources": 6,
+  "final_reason": "working_sources_below_6"
+}
