@@ -1,0 +1,31 @@
+name: Task1 horizon MILP 780-800 trial
+on:
+  push:
+    branches: [experiment/task1-horizon-milp-20261113]
+    paths: ['.github/workflows/task1-horizon-milp.yml']
+permissions:
+  contents: write
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: experiment/task1-horizon-milp-20261113
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt highspy==1.16.0
+      - name: Build horizon-MILP candidates and independently replay
+        run: python -B tools/task1_horizon_milp.py
+      - name: Save all attempts and verified schedules
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f experiments/task1_horizon_milp/results/*.json experiments/task1_horizon_milp/results/*.csv || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Report target-horizon MILP experiment and independent validation"
+            git push
+          fi
