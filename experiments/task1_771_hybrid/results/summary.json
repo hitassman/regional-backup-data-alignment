@@ -1,0 +1,240 @@
+{
+  "start_minutes": 771.1140979593,
+  "best_minutes": 774.1260298632,
+  "gain_minutes": 3.0119319038999492,
+  "actions": 21,
+  "elapsed_seconds": 543.956943719,
+  "independent_pass": true,
+  "min_coverage": 654,
+  "min_working_sources": 6,
+  "max_unserved_gb": 251.4141779762,
+  "reason": "working_sources_below_6",
+  "counts": {
+    "tested": 2758,
+    "complete": 1166,
+    "rejected": 1592,
+    "accepted_down": 252,
+    "restarts": 18
+  },
+  "cleaned_actions": 21,
+  "ablations": [
+    {
+      "index": 0,
+      "minute": 0,
+      "action": "关闭",
+      "group": "AD6",
+      "rru": "AD6_1",
+      "duration_min": null
+    },
+    {
+      "index": 1,
+      "minute": 0,
+      "action": "关闭",
+      "group": "AK2",
+      "rru": "AK2_1",
+      "duration_min": null
+    },
+    {
+      "index": 2,
+      "minute": 0,
+      "action": "关闭",
+      "group": "AM1",
+      "rru": "AM1_1",
+      "duration_min": null
+    },
+    {
+      "index": 3,
+      "minute": 0,
+      "action": "关闭",
+      "group": "AO3",
+      "rru": "AO3_1",
+      "duration_min": null
+    },
+    {
+      "index": 4,
+      "minute": 0,
+      "action": "关闭",
+      "group": "AP9",
+      "rru": "AP9_1",
+      "duration_min": null
+    },
+    {
+      "index": 5,
+      "minute": 0,
+      "action": "关闭",
+      "group": "AQ6",
+      "rru": "AQ6_1",
+      "duration_min": null
+    },
+    {
+      "index": 6,
+      "minute": 190,
+      "action": "开启",
+      "group": "AO3",
+      "rru": "AO3_1",
+      "duration_min": null
+    },
+    {
+      "index": 7,
+      "minute": 305,
+      "action": "开启",
+      "group": "AA6",
+      "rru": "",
+      "duration_min": null
+    },
+    {
+      "index": 8,
+      "minute": 472,
+      "action": "开启",
+      "group": "AC5",
+      "rru": "",
+      "duration_min": null
+    },
+    {
+      "index": 9,
+      "minute": 392,
+      "action": "开启",
+      "group": "AD6",
+      "rru": "AD6_1",
+      "duration_min": null
+    },
+    {
+      "index": 10,
+      "minute": 545,
+      "action": "开启",
+      "group": "AM1",
+      "rru": "AM1_1",
+      "duration_min": null
+    },
+    {
+      "index": 11,
+      "minute": 350,
+      "action": "关闭",
+      "group": "AO3",
+      "rru": "AO3_1",
+      "duration_min": 771.1140979593
+    },
+    {
+      "index": 12,
+      "minute": 387,
+      "action": "开启",
+      "group": "BC2",
+      "rru": "",
+      "duration_min": null
+    },
+    {
+      "index": 13,
+      "minute": 447,
+      "action": "开启",
+      "group": "AP9",
+      "rru": "AP9_1",
+      "duration_min": null
+    },
+    {
+      "index": 14,
+      "minute": 713,
+      "action": "开启",
+      "group": "AR1",
+      "rru": "",
+      "duration_min": null
+    },
+    {
+      "index": 15,
+      "minute": 594,
+      "action": "开启",
+      "group": "AE3",
+      "rru": "",
+      "duration_min": null
+    },
+    {
+      "index": 16,
+      "minute": 259,
+      "action": "开启",
+      "group": "BF6",
+      "rru": "",
+      "duration_min": 771.1140979593
+    },
+    {
+      "index": 17,
+      "minute": 768,
+      "action": "开启",
+      "group": "AC3",
+      "rru": "",
+      "duration_min": 771.1140979593
+    },
+    {
+      "index": 18,
+      "minute": 670,
+      "action": "关闭",
+      "group": "AP9",
+      "rru": "AP9_1",
+      "duration_min": 771.1140979593
+    },
+    {
+      "index": 19,
+      "minute": 428,
+      "action": "开启",
+      "group": "BE1",
+      "rru": "",
+      "duration_min": null
+    },
+    {
+      "index": 20,
+      "minute": 340,
+      "action": "开启",
+      "group": "BA11",
+      "rru": "",
+      "duration_min": 771.11409795918
+    }
+  ],
+  "improvements": [
+    {
+      "tag": "coordinate:AR1",
+      "minutes": 771.3997496278799,
+      "actions": 21,
+      "elapsed": 8.360974936000005
+    },
+    {
+      "tag": "coordinate:AM1",
+      "minutes": 771.54437394552,
+      "actions": 21,
+      "elapsed": 19.936102537000004
+    },
+    {
+      "tag": "pair:AR1:AE3",
+      "minutes": 771.60227273532,
+      "actions": 21,
+      "elapsed": 47.267343148
+    },
+    {
+      "tag": "pair:AE3:AM1",
+      "minutes": 772.52240977578,
+      "actions": 21,
+      "elapsed": 84.76814009099999
+    },
+    {
+      "tag": "pair:AE3:AM1",
+      "minutes": 772.6148882721,
+      "actions": 21,
+      "elapsed": 87.41980980700001
+    },
+    {
+      "tag": "pair:AE3:AM1",
+      "minutes": 773.62750380888,
+      "actions": 21,
+      "elapsed": 88.649624889
+    },
+    {
+      "tag": "pair:AE3:AM1",
+      "minutes": 773.69575387692,
+      "actions": 21,
+      "elapsed": 89.89409211399999
+    },
+    {
+      "tag": "multi_shift",
+      "minutes": 774.1260298632,
+      "actions": 21,
+      "elapsed": 407.145258772
+    }
+  ]
+}
